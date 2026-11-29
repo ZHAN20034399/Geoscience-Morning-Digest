@@ -1,5 +1,495 @@
 [
   {
+    "id": "https://www.nature.com/articles/s41467-026-79847-1",
+    "title": "Genomic characterisation of <i>Mycoplasma genitalium</i> in Victoria, Australia, reveals lineage diversification and antimicrobial resistance drivers",
+    "link": "https://www.nature.com/articles/s41467-026-79847-1",
+    "authors": [
+      "Francesca Azzato",
+      "George Taiaroa",
+      "Janath Fernando",
+      "Mona L. Taouk",
+      "Vesna De Petra",
+      "Lenka A. Vodstrcil",
+      "Erica L. Plummer",
+      "Kerry Raios",
+      "Niamh Meagher",
+      "Jacqueline Prestedge",
+      "Eloise Williams",
+      "Leon Caly",
+      "Danielle J. Ingle",
+      "Benjamin P. Howden",
+      "Shivani Pasricha",
+      "Catriona S. Bradshaw",
+      "Deborah A. Williamson"
+    ],
+    "summary": "Nature Communications, Published online: 29 November 2026; <a href=\"https://www.nature.com/articles/s41467-026-79847-1\">doi:10.1038/s41467-026-79847-1</a>Gaining deeper understanding of antimicrobial resistant Mycoplasma genitalium has been challenging due to its difficulty growing in laboratory conditions. Here, they developed a new culture-independent sequencing method that enables detailed genetic analysis directly from clinical samples.",
+    "source": "Nature Communications",
+    "date": "2026-11-29",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79776-z",
+    "title": "TransRBP unravels m<sup>6</sup>A-RBP interaction and reveals its disease implications",
+    "link": "https://www.nature.com/articles/s41467-026-79776-z",
+    "authors": [
+      "Jianche Liu",
+      "Xinlu Zhu",
+      "Yao An",
+      "Yang Yin",
+      "Zhoutong Xu",
+      "Aowen Wang",
+      "Zexiang Zhou",
+      "Jialin He",
+      "Lei Xiong",
+      "Xiaoyu Li",
+      "Xushen Xiong"
+    ],
+    "summary": "Nature Communications, Published online: 28 November 2026; <a href=\"https://www.nature.com/articles/s41467-026-79776-z\">doi:10.1038/s41467-026-79776-z</a>RNA-binding proteins and m6A modifications are key regulators of RNA fate, but their interplay remains poorly understood. Here, the authors develop TransRBP, a deep-learning framework that predicts m6A-dependent RBP binding and reveals how disease-associated variants can disrupt RNA regulation in disorders including Alzheimer’s disease and cardiomyopathy.",
+    "source": "Nature Communications",
+    "date": "2026-11-28",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79743-8",
+    "title": "A pervasive but uneven loss of global natural forests under multi-risk exposures",
+    "link": "https://www.nature.com/articles/s41467-026-79743-8",
+    "authors": [
+      "Yansheng Li",
+      "Zheng Li",
+      "David L. Skole",
+      "Zhongbin B. Li",
+      "Sergey A. Bartalev",
+      "José Marcato Junior",
+      "Stanislav Shinkarenko",
+      "Yongjun Zhang"
+    ],
+    "summary": "Nature Communications, Published online: 28 November 2026; <a href=\"https://www.nature.com/articles/s41467-026-79743-8\">doi:10.1038/s41467-026-79743-8</a>Natural forests face diverse threats worldwide. Li et al. show that natural forest loss is widespread but uneven, with contrasting patterns across regions, forest structures and risk exposures.",
+    "source": "Nature Communications",
+    "date": "2026-11-28",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79739-4",
+    "title": "Carbon nucleophile-mediated pyridine ring-opening enables Polymethine-functionalized Cyanine 9",
+    "link": "https://www.nature.com/articles/s41467-026-79739-4",
+    "authors": [
+      "Jared Cason Head",
+      "Hailee McCulloch",
+      "Isabella Vasquez",
+      "Alyssa Kornegay",
+      "Isak David Matis",
+      "Stefan Nashawati",
+      "Lauren Wolff",
+      "Rabia Haque",
+      "Alexander Mdzinarishvili",
+      "Ulrich Bickel",
+      "Indrajit Srivastava",
+      "Syed Muhammad Usama"
+    ],
+    "summary": "Nature Communications, Published online: 28 November 2026; <a href=\"https://www.nature.com/articles/s41467-026-79739-4\">doi:10.1038/s41467-026-79739-4</a>Near-infrared fluorescence imaging requires fluorophores that combine long wavelength emission with tuneable design. The authors report a scalable route to diverse enneamethine cyanines, enabling previously inaccessible polymethine substitution patterns and yielding SAT-NIR fluorophores with enhanced NIR-II imaging performance",
+    "source": "Nature Communications",
+    "date": "2026-11-28",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79666-4",
+    "title": "Transpiration-driven solvent welding for extendable 3D soft strain sensing modules",
+    "link": "https://www.nature.com/articles/s41467-026-79666-4",
+    "authors": [
+      "Changchao Zhang",
+      "Qingsong Fan",
+      "Qingqing Dai",
+      "Shuai Guo",
+      "Songlin Zhang",
+      "Bo Li",
+      "Jinxing Chen",
+      "Meng Zou",
+      "Xiang Pi",
+      "Shichao Niu",
+      "Junqiu Zhang",
+      "Chaozong Liu",
+      "Zhiwu Han",
+      "Swee Ching Tan",
+      "Luquan Ren"
+    ],
+    "summary": "Nature Communications, Published online: 28 November 2026; <a href=\"https://www.nature.com/articles/s41467-026-79666-4\">doi:10.1038/s41467-026-79666-4</a>Authors connect soft strain sensing modules by applying a small amount of toluene that evaporates, enabling polymer interdiffusion and conductive particle penetration to rebuild a continuous interface, supporting durable, extendable three-dimensional sensor layouts for practical devices.",
+    "source": "Nature Communications",
+    "date": "2026-11-28",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79878-8",
+    "title": "Tailoring diet and temperature to enable sex-aware modelling of MASLD in mice",
+    "link": "https://www.nature.com/articles/s41467-026-79878-8",
+    "authors": [
+      "Benjamin A. H. Jensen",
+      "Sune K. Yang-Jensen",
+      "Thorben Sauer",
+      "Béatrice S.-Y. Choi",
+      "Ida S. Larsen",
+      "Marianne Agerholm",
+      "Bandik Foeh",
+      "Nazuk Gupta",
+      "Christina Christoffersen",
+      "Louis Koeninger",
+      "Jens Christian Brings Jacobsen",
+      "Felix Boel",
+      "Patricia L. Mitchell",
+      "Mathieu Laplante",
+      "Philip Hallenborg",
+      "Blagoy Blagoev",
+      "Christian Sina",
+      "Timo Gemoll",
+      "André Marette"
+    ],
+    "summary": "Nature Communications, Published online: 28 November 2026; <a href=\"https://www.nature.com/articles/s41467-026-79878-8\">doi:10.1038/s41467-026-79878-8</a>Mouse models often do not fully capture key features of human metabolic liver disease. Here, the authors show that a fast food–mimicking diet and thermoneutral housing promote progressive liver disease in mice, with molecular signatures shared with human MASH.",
+    "source": "Nature Communications",
+    "date": "2026-11-28",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79699-9",
+    "title": "Molecular mechanism of IF1- and IF2-driven translation initiation in bacteria",
+    "link": "https://www.nature.com/articles/s41467-026-79699-9",
+    "authors": [
+      "Gabriel Soares Guerra",
+      "Hassan Zafar",
+      "Xueliang Ge",
+      "Ritwika S. Basu",
+      "Chenhui Huang",
+      "Ahmed H. Hassan",
+      "Nicolette A. Valdez",
+      "Sylva Brabencova",
+      "Lucie Slamova",
+      "Chandra Sekhar Mandava",
+      "Howard Gamper",
+      "Ya-Ming Hou",
+      "Matthieu G. Gagnon",
+      "Suparna Sanyal",
+      "Gabriel Demo"
+    ],
+    "summary": "Nature Communications, Published online: 28 November 2026; <a href=\"https://www.nature.com/articles/s41467-026-79699-9\">doi:10.1038/s41467-026-79699-9</a>Protein synthesis begins when ribosomes assemble into an active initiation complex. Here, authors reveal how IF1 and IF2 coordinate ribosome assembly and how GTP hydrolysis drives the final steps that prepare the ribosome for protein synthesis in bacteria.",
+    "source": "Nature Communications",
+    "date": "2026-11-28",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S001282522600365X",
+    "title": "Holocene hydroclimate trend in Western Arid Central Asia: Evidence of coherent precipitation patterns from the Iranian Plateau to the western Tian Shan piedmonts",
+    "link": "https://www.sciencedirect.com/science/article/pii/S001282522600365X?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: Available online 27 November 2026<b>Source:</b> Earth-Science ReviewsAuthor(s): Lucas Dugerdil, Odile Peyron, Guillemette Ménot, Léa d’Oliveira, Qidi Wu, Reza Safaierad, Suzanne A.G. Leroy, Xiaozhong Huang, Jie Chen, Sébastien Joannin",
+    "source": "ScienceDirect Publication: Earth-Science Reviews",
+    "date": "2026-11-29",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL124507",
+    "title": "Linking Cloud‐Top Charge to Droplet Microphysical Variability in Layer Clouds",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124507?af=R",
+    "authors": [
+      "R. Giles Harrison, \nKeri A. Nicoll, \nClaire L. Ryder, \nSakina Alblooshi, \nCaleb S. Miller, \nNatalie G. Ratcliffe, \nHripsime Mkrtchyan"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-11-27",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2025GL121219",
+    "title": "Scales of Baroclinic Instability in a Submesoscale‐Permitting Simulation of the North Atlantic Ocean",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025GL121219?af=R",
+    "authors": [
+      "Guillaume Sérazin, \nAnne Marie Tréguier, \nJulien Le Sommer, \nAurélie Albert"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-11-27",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL124430",
+    "title": "Internal Variability Halts Winter‐Spring Snow Decline on the Tibetan Plateau in the Early 21st Century",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124430?af=R",
+    "authors": [
+      "Taotao Zhang, \nXiaoyi Wang, \nHaishan Chen"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-11-27",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126423",
+    "title": "Vadose Zone Storage and Hydraulic Transmission Govern Groundwater Drought Propagation",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126423?af=R",
+    "authors": [
+      "Haochen Yuan, \nXiuyu Liang, \nJianli Chen, \nChengyan Wen, \nYunqiu Zhou, \nChunmiao Zheng"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-11-27",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126728",
+    "title": "Structure of Energy Flux Densities in Earth's Magnetotail Reconnection Regions: Bridging Simulation and Observation",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126728?af=R",
+    "authors": [
+      "Cara L. Waters, \nJonathan P. Eastwood, \nHarry C. Lewis, \nNaïs Fargette, \nMarit Øieroset, \nTai D. Phan, \nDavid L. Newman, \nMartin V. Goldman"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-11-27",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL122787",
+    "title": "Single‐Digit‐Meter‐Scale Distribution of Lunar Surface Water Revealed by Chang'e‐6 In Situ Multispectral Imaging",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL122787?af=R",
+    "authors": [
+      "Feiyang Fang, \nBin Liu, \nDawei Liu, \nXingguo Zeng, \nShuai Li, \nRui Xu, \nJinning Li, \nWei Yan, \nXin Ren, \nJianjun Liu"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-11-27",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL122053",
+    "title": "Surface Warming‐Driven Changes in Stratiform Heating Structure Weaken and Accelerate Convectively Coupled Kelvin Waves: The Role of Melting‐Level Rise",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL122053?af=R",
+    "authors": [
+      "Mu‐Ting Chien, \nDaehyun Kim, \nSpencer Ressel"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-11-27",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL124616",
+    "title": "ENSO Circulation Changes Drive Uncertainty in Precipitation Projections",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124616?af=R",
+    "authors": [
+      "Dhruba J. Goswami, \nRobin Chadwick, \nMat Collins, \nRalph Trancoso, \nJozef Syktus, \nSarah Ineson"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-11-27",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL124434",
+    "title": "Crustal Modification Consistent With Slab‐Tearing Propagation Beneath the Sumatran Forearc",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124434?af=R",
+    "authors": [
+      "Yinglin Wang, \nYouqiang Yu, \nJiaji Xi, \nKaryono Karyono, \nMuzli Muzli, \nFrederik Tilmann, \nHongfeng Yang, \nStephen S. Gao, \nKelly H. Liu"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-11-27",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL127379",
+    "title": "Atmospheric Quasi‐Biweekly Oscillations Induce Marine Heatwaves in the Taiwan Strait",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL127379?af=R",
+    "authors": [
+      "Shihan Li, \nYun Qiu, \nShijian Hu, \nXinyu Lin"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-11-27",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026JB034417",
+    "title": "Microstructural Evolution of San Carlos Olivine Aggregates Deformed to High Strain in Torsion",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB034417?af=R",
+    "authors": [
+      "Cameron D. Meyers, \nDavid L. Kohlstedt"
+    ],
+    "summary": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "source": "Wiley: Journal of Geophysical Research: Solid Earth: Table of Contents",
+    "date": "2026-11-27",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2025JB033690",
+    "title": "Revealing a Doublet Moho Beneath the Songliao Basin Using a Physics‐Guided Deep Learning Approach for Passive Seismic Body Wave Detection",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JB033690?af=R",
+    "authors": [
+      "Xin Fang, \nZhongyuan Jin, \nMeiwen Chen"
+    ],
+    "summary": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "source": "Wiley: Journal of Geophysical Research: Solid Earth: Table of Contents",
+    "date": "2026-11-27",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026JB035380",
+    "title": "Pulsed Uplift and Southeastward Propagation of the Northeastern Tibetan Plateau During the Middle to Late Miocene",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB035380?af=R",
+    "authors": [
+      "Bingshuai Li, \nMaodu Yan, \nJunling Pei, \nWeilin Zhang, \nXiaomin Fang, \nYi Chen, \nJing Bao"
+    ],
+    "summary": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "source": "Wiley: Journal of Geophysical Research: Solid Earth: Table of Contents",
+    "date": "2026-11-27",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026JB035602",
+    "title": "Locating a Landslide at Ngauruhoe (New Zealand): Comparison of Seismic Amplitude‐Based Methods and Seismo‐Acoustic Arrival Times",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB035602?af=R",
+    "authors": [
+      "L. M. Watson, \nO. D. Lamb"
+    ],
+    "summary": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "source": "Wiley: Journal of Geophysical Research: Solid Earth: Table of Contents",
+    "date": "2026-11-27",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2025JB033207",
+    "title": "Finite‐Source Characterization of Small to Moderate Earthquakes: A Bayesian Inversion Framework for Full Apparent Source Spectra Beyond Corner‐Frequency Limitations",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JB033207?af=R",
+    "authors": [
+      "Zaiwang Liu, \nHaoran Meng, \nMin Zhou, \nFengjiang Ju, \nChunquan Yu, \nKejie Chen"
+    ],
+    "summary": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "source": "Wiley: Journal of Geophysical Research: Solid Earth: Table of Contents",
+    "date": "2026-11-27",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026JB034564",
+    "title": "Controls on the Tectonic Evolution of the Early Earth: 2. Contrasted Effects of Water",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB034564?af=R",
+    "authors": [
+      "Charitra Jain, \nStephan V. Sobolev"
+    ],
+    "summary": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "source": "Wiley: Journal of Geophysical Research: Solid Earth: Table of Contents",
+    "date": "2026-11-27",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026JB034493",
+    "title": "Spatiotemporal Stress Evolution During Utah FORGE Stage 3 Stimulation Using Focal Mechanisms",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB034493?af=R",
+    "authors": [
+      "Ahmad Mohammadi, \nXiaowei Chen, \nAhmad Ghassemi, \nNori Nakata"
+    ],
+    "summary": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "source": "Wiley: Journal of Geophysical Research: Solid Earth: Table of Contents",
+    "date": "2026-11-27",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026JB034281",
+    "title": "Multitechnique Deep Seismic Imaging of the Petit‐Spot Volcanoes Province in the Japan Trench Area From Wide‐Angle OBS Data",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB034281?af=R",
+    "authors": [
+      "Andrzej Górszczyk, \nYousef Amirzadeh, \nGou Fujie, \nSerge Sambolian"
+    ],
+    "summary": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "source": "Wiley: Journal of Geophysical Research: Solid Earth: Table of Contents",
+    "date": "2026-11-27",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026JB034559",
+    "title": "Controls on the Tectonic Evolution of the Early Earth: 1. Composite Rheology",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB034559?af=R",
+    "authors": [
+      "Charitra Jain, \nStephan V. Sobolev"
+    ],
+    "summary": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "source": "Wiley: Journal of Geophysical Research: Solid Earth: Table of Contents",
+    "date": "2026-11-27",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026JB034943",
+    "title": "Enhancement Flow for Ambient Noise Surface Waves and its Application to Unveil the Changbaishan Crustal Magmatic‐Hydrothermal Reservoirs",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB034943?af=R",
+    "authors": [
+      "Deng Pan, \nJi Gao, \nHaijiang Zhang"
+    ],
+    "summary": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "source": "Wiley: Journal of Geophysical Research: Solid Earth: Table of Contents",
+    "date": "2026-11-27",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026JB035072",
+    "title": "Mapping the Ivrea Geophysical Body Beneath the Western Alps Using Receiver Functions Analysis",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB035072?af=R",
+    "authors": [
+      "J. M. Confal, \nS. Pondrelli, \nS. Salimbeni, \nN. Piana Agostinetti"
+    ],
+    "summary": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "source": "Wiley: Journal of Geophysical Research: Solid Earth: Table of Contents",
+    "date": "2026-11-27",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026JB034846",
+    "title": "Measuring the Strength of an Intraslab Fault (II): Stress‐Field‐Based Estimates for the 2003 M7.1 Miyagi Sequence",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB034846?af=R",
+    "authors": [
+      "Lucile Costes, \nDavid Marsan, \nBlandine Gardonio"
+    ],
+    "summary": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "source": "Wiley: Journal of Geophysical Research: Solid Earth: Table of Contents",
+    "date": "2026-11-27",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026JB034845",
+    "title": "Measuring the Strength of an Intraslab Fault (I): Seismicity‐Based Estimates for the 2003 M7.1 Miyagi Sequence",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB034845?af=R",
+    "authors": [
+      "Lucile Costes, \nBlandine Gardonio, \nDavid Marsan"
+    ],
+    "summary": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "source": "Wiley: Journal of Geophysical Research: Solid Earth: Table of Contents",
+    "date": "2026-11-27",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0016703726007507",
+    "title": "Corrigendum to “Hydrogen in nominally anhydrous minerals from equilibrated ordinary chondrites and implications for the water budget of their parent bodies” [Geochimica et Cosmochimica Acta 430 (2026) 60–72]",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0016703726007507?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: Available online 28 November 2026<b>Source:</b> Geochimica et Cosmochimica ActaAuthor(s): S. Desikamani, L.D. Peterson, M.E. Newcombe, C.M.O’D. Alexander, J. Wang, R.D. Ash, S.G. Nielsen, P.M. Piccoli, E.S. Bullock",
+    "source": "ScienceDirect Publication: Geochimica et Cosmochimica Acta",
+    "date": "2026-11-29",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0016703726007660",
+    "title": "Textures, mineral chemistry and oxygen isotopic composition of the ungrouped pallasite Lieksa – complex collisional history in a previously unsampled parent body",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0016703726007660?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: Available online 27 November 2026<b>Source:</b> Geochimica et Cosmochimica ActaAuthor(s): Laura Kotomaa, Jussi S. Heinonen, Tomáš Kohout, Radoslaw M. Michallik, Ermei Mäkilä, Martin Whitehouse, Arto Luttinen",
+    "source": "ScienceDirect Publication: Geochimica et Cosmochimica Acta",
+    "date": "2026-11-29",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0016703726007672",
+    "title": "Pentlandite as a redox proxy across chondrite groups",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0016703726007672?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: Available online 27 November 2026<b>Source:</b> Geochimica et Cosmochimica ActaAuthor(s): Devin L. Schrader, Jemma Davidson, Thomas J. Zega, Timothy J. McCoy, Kenneth J. Domanik",
+    "source": "ScienceDirect Publication: Geochimica et Cosmochimica Acta",
+    "date": "2026-11-29",
+    "sent": true
+  },
+  {
     "id": "https://www.nature.com/articles/d41586-026-03885-4",
     "title": "The haunting loveliness of boglands: Books in brief",
     "link": "https://www.nature.com/articles/d41586-026-03885-4",
