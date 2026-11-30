@@ -1,5 +1,200 @@
 [
   {
+    "id": "https://www.nature.com/articles/s41467-026-79385-w",
+    "title": "CBX5 lactylation-driven phase separation promotes smooth muscle senescence in diabetic erectile dysfunction",
+    "link": "https://www.nature.com/articles/s41467-026-79385-w",
+    "authors": [
+      "Mengjun Huang",
+      "Ming Xiao",
+      "Ruilin Liu",
+      "Ruijiang Zeng",
+      "Wanyang Guo",
+      "Yuanqiao Zhao",
+      "Huaiyuan Liang",
+      "Zhihan Ouyang",
+      "Zhuo Xing",
+      "Dongzi Peng",
+      "Kun Ye",
+      "Shuiqing Wu",
+      "Yongbao Wei",
+      "Xin Jin"
+    ],
+    "summary": "Nature Communications, Published online: 29 November 2026; <a href=\"https://www.nature.com/articles/s41467-026-79385-w\">doi:10.1038/s41467-026-79385-w</a>CBX5 lactylation is a driver of corpus cavernosum smooth muscle cell aging in diabetic erectile dysfunction; blocking CBX5 lactylation or FOXO4 signaling can restore erectile function in mice.",
+    "source": "Nature Communications",
+    "date": "2026-11-29",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79778-x",
+    "title": "EI24 inhibits CD8 T cell aging and age-related disorders through suppressing ER stress and mitochondrial dysfunction",
+    "link": "https://www.nature.com/articles/s41467-026-79778-x",
+    "authors": [
+      "Yuwei Zhang",
+      "Yuting Cai",
+      "Xuran Chen",
+      "Yuanyuan Huang",
+      "Jun Pan",
+      "Yu Wang",
+      "Miya Su",
+      "Chenxi Tian",
+      "Qielan Wu",
+      "Shiyu Bai",
+      "Pingyong Xu",
+      "Wei Jiang",
+      "Zhi Zhang",
+      "Sicheng Fu",
+      "Huimin Zhang",
+      "Li Bai"
+    ],
+    "summary": "Nature Communications, Published online: 29 November 2026; <a href=\"https://www.nature.com/articles/s41467-026-79778-x\">doi:10.1038/s41467-026-79778-x</a>T cells have characteristics of aging in aged individuals. Here the authors show that reduction of etoposide-induced protein 2.4 (EI24) in T cells is associated with aging and frailty, and T cells lacking Ei24 show enhanced characteristics of aging and this is associated with enhanced ER stress and mitochondrial ROS production through increase of IRE1α.",
+    "source": "Nature Communications",
+    "date": "2026-11-29",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79074-8",
+    "title": "Structure-guided mapping identifies a cryptic epitope targeted by synergistic nanobodies against canine parvovirus",
+    "link": "https://www.nature.com/articles/s41467-026-79074-8",
+    "authors": [
+      "Jianing Wang",
+      "Hu Dong",
+      "Tianci Liu",
+      "Suyu Mu",
+      "Shuzhen Tan",
+      "Lingbo Chen",
+      "Manyuan Bai",
+      "Dahai Luo",
+      "Yun Zhang",
+      "Yaozhong Ding",
+      "Shiqi Sun",
+      "Huichen Guo"
+    ],
+    "summary": "Nature Communications, Published online: 29 November 2026; <a href=\"https://www.nature.com/articles/s41467-026-79074-8\">doi:10.1038/s41467-026-79074-8</a>In this work, two potent nanobodies targeting distinct epitopes on the canine parvovirus capsid were engineered into a bispecific antibody. This antibody achieves effective viral clearance in both mouse and canine infection models, offering a promising therapeutic strategy against antigenically diverse CPV variants.",
+    "source": "Nature Communications",
+    "date": "2026-11-29",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL124650",
+    "title": "Semi‐Automated Detection of Dynamically Triggered Coupling Changes: New Insights From Southern Cascadia",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124650?af=R",
+    "authors": [
+      "Angikar Roy, \nNoel M. Jackson"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-11-28",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL124374",
+    "title": "Beyond the Surface: Synergistic Assimilation of SWOT and In Situ Observations to Resolve a Small Mesoscale Intrathermocline Eddy",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124374?af=R",
+    "authors": [
+      "Jen‐Ping Peng, \nBaptiste Mourre, \nMaximo Garcia‐Jove, \nNikolaos D. Zarokanellos, \nAnanda Pascual"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-11-28",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL123665",
+    "title": "SWOT's High‐Resolution Observations Reveal Smaller, Stronger Eddies Across Multiple Ocean Regions",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL123665?af=R",
+    "authors": [
+      "G. Marechal, \nL. Renault, \nA. Laloue, \nA. Barboni"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-11-28",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126735",
+    "title": "Apparent Land‐Atmosphere Coupling Depends More on Soil Moisture Depth Than on Timescale",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126735?af=R",
+    "authors": [
+      "Angela J. Rigden, \nLucas R. Vargas Zeppetello, \nYan Zhang"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-11-28",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2025GL120784",
+    "title": "Sedimentary Evidence for Flood‐Driven Sediment Delivery From the Greenland Ice Sheet to Disko Bay Fjords",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025GL120784?af=R",
+    "authors": [
+      "Ian Delaney, \nSamuel Toucanne, \nJulia Wellner, \nIrina Overeem, \nMarjolein Gevers, \nBrahimsamba Bomou, \nJ. Paul Liu, \nEthan Pierce, \nBrandee Carlson, \nLoïc Biderbost, \nFaye Perchanok, \nJules Bredon, \nKristian K. Kjeldsen, \nSamuel L. Jaccard"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-11-28",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126882",
+    "title": "Retardation Can Transform Transport and Mixing in Unsteady Porous Media Flows",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126882?af=R",
+    "authors": [
+      "D. R. Lester, \nM. G. Trefry, \nG. Metcalfe"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-11-28",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL125912",
+    "title": "Magmatic Modifications of Impact Craters on the Moon, Mars and Venus",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125912?af=R",
+    "authors": [
+      "A. Le Contellec, \nC. Michaut, \nV. Pinel, \nF. Maccaferri"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-11-28",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL125195",
+    "title": "Topographic Confinement in the Western Pacific Creates a Vertical Conduit for Deep‐Ocean Oxygen and PMOC Closure",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125195?af=R",
+    "authors": [
+      "Yifei Tang, \nJianing Wang, \nFan Wang, \nYouyu Lu, \nShan Gao"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-11-28",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL127148",
+    "title": "Turbulence‐Like Behavior in a Fragmented Current Sheet: A Particle‐In‐Cell Study of Magnetotail Reconnection",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL127148?af=R",
+    "authors": [
+      "Jiaqi Li, \nYongli Ping, \nJiacheng Yu, \nQian Zhang, \nWeiyu Meng, \nWeiming An, \nJiayong Zhong"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-11-28",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL123309",
+    "title": "Even in Low‐Accumulation Dronning Maud Land, Antarctica, Stable Water Isotopes Record Interannual Temperature Variability",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL123309?af=R",
+    "authors": [
+      "Thomas Laepple, \nThomas Münch, \nJohannes Freitag, \nMaria Hörhold, \nMartin Werner, \nMelanie Behrens, \nNora Hirsch"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-11-28",
+    "sent": true
+  },
+  {
     "id": "https://www.nature.com/articles/s41467-026-79847-1",
     "title": "Genomic characterisation of <i>Mycoplasma genitalium</i> in Victoria, Australia, reveals lineage diversification and antimicrobial resistance drivers",
     "link": "https://www.nature.com/articles/s41467-026-79847-1",
