@@ -1,5 +1,787 @@
 [
   {
+    "id": "https://www.nature.com/articles/d41586-026-03909-z",
+    "title": "Protected areas must take future ecosystem change into account",
+    "link": "https://www.nature.com/articles/d41586-026-03909-z",
+    "authors": [
+      "Yitong Han",
+      "Yanhao Wang",
+      "Xilin She",
+      "Lianzhen Li"
+    ],
+    "summary": "Nature, Published online: 01 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03909-z\">doi:10.1038/d41586-026-03909-z</a>Protected areas must take future ecosystem change into account",
+    "source": "Nature",
+    "date": "2026-12-01",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03911-5",
+    "title": "Researchers need more transparency on philanthropic commitments",
+    "link": "https://www.nature.com/articles/d41586-026-03911-5",
+    "authors": [
+      "Zhangxin Liu"
+    ],
+    "summary": "Nature, Published online: 01 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03911-5\">doi:10.1038/d41586-026-03911-5</a>Researchers need more transparency on philanthropic commitments",
+    "source": "Nature",
+    "date": "2026-12-01",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03908-0",
+    "title": "AI could broaden the search for Nobel-worthy science",
+    "link": "https://www.nature.com/articles/d41586-026-03908-0",
+    "authors": [
+      "Toshio Yamagata"
+    ],
+    "summary": "Nature, Published online: 01 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03908-0\">doi:10.1038/d41586-026-03908-0</a>AI could broaden the search for Nobel-worthy science",
+    "source": "Nature",
+    "date": "2026-12-01",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03910-6",
+    "title": "Regulators must keep testing AI systems even after initial release",
+    "link": "https://www.nature.com/articles/d41586-026-03910-6",
+    "authors": [
+      "Petr Polak"
+    ],
+    "summary": "Nature, Published online: 01 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03910-6\">doi:10.1038/d41586-026-03910-6</a>Regulators must keep testing AI systems even after initial release",
+    "source": "Nature",
+    "date": "2026-12-01",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03913-3",
+    "title": "Anthropic releases quantum code-breaking algorithm — but the Internet is safe for now",
+    "link": "https://www.nature.com/articles/d41586-026-03913-3",
+    "authors": [
+      "Davide Castelvecchi"
+    ],
+    "summary": "Nature, Published online: 01 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03913-3\">doi:10.1038/d41586-026-03913-3</a>The breakthrough uncovers weaknesses in quantum cryptography, but requires computers far beyond today's capabilities.",
+    "source": "Nature",
+    "date": "2026-12-01",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03880-9",
+    "title": "Chinese scientists are flocking home: the transition isn’t always easy",
+    "link": "https://www.nature.com/articles/d41586-026-03880-9",
+    "authors": [
+      "Rachel Fieldhouse"
+    ],
+    "summary": "Nature, Published online: 01 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03880-9\">doi:10.1038/d41586-026-03880-9</a>Academics are returning to China at a higher rate than in the past. Although many find opportunities, some are struggling with the change.",
+    "source": "Nature",
+    "date": "2026-12-01",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03848-9",
+    "title": "What universities owe the academics they once needed",
+    "link": "https://www.nature.com/articles/d41586-026-03848-9",
+    "authors": [
+      "Dawei Yang"
+    ],
+    "summary": "Nature, Published online: 01 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03848-9\">doi:10.1038/d41586-026-03848-9</a>Universities are changing what they value faster than employees can adapt. Support for career transitions is needed.",
+    "source": "Nature",
+    "date": "2026-12-01",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03514-0",
+    "title": "Brain cells for hire: scientists are using computers that run on human neurons",
+    "link": "https://www.nature.com/articles/d41586-026-03514-0",
+    "authors": [
+      "Mohana Basu"
+    ],
+    "summary": "Nature, Published online: 01 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03514-0\">doi:10.1038/d41586-026-03514-0</a>Commercial hardware are making it easier for scientists to work on biocomputers.",
+    "source": "Nature",
+    "date": "2026-12-01",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03887-2",
+    "title": "AI-designed molecules look impressive. How often do they work?",
+    "link": "https://www.nature.com/articles/d41586-026-03887-2",
+    "authors": [
+      "Amalio Telenti",
+      "Jure Leskovec"
+    ],
+    "summary": "Nature, Published online: 01 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03887-2\">doi:10.1038/d41586-026-03887-2</a>The gap between computational prediction and how a molecule functions in a living system needs better measurement and reporting.",
+    "source": "Nature",
+    "date": "2026-12-01",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41586-026-11468-6",
+    "title": "Author Correction: A cell identity switch allows residual BCC to survive Hedgehog pathway inhibition",
+    "link": "https://www.nature.com/articles/s41586-026-11468-6",
+    "authors": [
+      "Brian Biehs",
+      "Gerrit J. P. Dijkgraaf",
+      "Robert Piskol",
+      "Bruno Alicke",
+      "Soufiane Boumahdi",
+      "Franklin Peale",
+      "Stephen E. Gould",
+      "Frederic J. de Sauvage"
+    ],
+    "summary": "Nature, Published online: 30 November 2026; <a href=\"https://www.nature.com/articles/s41586-026-11468-6\">doi:10.1038/s41586-026-11468-6</a>Author Correction: A cell identity switch allows residual BCC to survive Hedgehog pathway inhibition",
+    "source": "Nature",
+    "date": "2026-11-30",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41586-026-11472-w",
+    "title": "Author Correction: Assembly of functionally integrated human forebrain spheroids",
+    "link": "https://www.nature.com/articles/s41586-026-11472-w",
+    "authors": [
+      "Fikri Birey",
+      "Jimena Andersen",
+      "Christopher D. Makinson",
+      "Saiful Islam",
+      "Wu Wei",
+      "Nina Huber",
+      "H. Christina Fan",
+      "Kimberly R. Cordes Metzler",
+      "Georgia Panagiotakos",
+      "Nicholas Thom",
+      "Nancy A. O’Rourke",
+      "Lars M. Steinmetz",
+      "Jonathan A. Bernstein",
+      "Joachim Hallmayer",
+      "John R. Huguenard",
+      "Sergiu P. Paşca"
+    ],
+    "summary": "Nature, Published online: 30 November 2026; <a href=\"https://www.nature.com/articles/s41586-026-11472-w\">doi:10.1038/s41586-026-11472-w</a>Author Correction: Assembly of functionally integrated human forebrain spheroids",
+    "source": "Nature",
+    "date": "2026-11-30",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03882-7",
+    "title": "Biologists are learning to love quantum computers. Here’s why",
+    "link": "https://www.nature.com/articles/d41586-026-03882-7",
+    "authors": [
+      "Michael Brooks"
+    ],
+    "summary": "Nature, Published online: 30 November 2026; <a href=\"https://www.nature.com/articles/d41586-026-03882-7\">doi:10.1038/d41586-026-03882-7</a>Quantum computing is starting to assist developments in the life sciences — and might even have found its killer application.",
+    "source": "Nature",
+    "date": "2026-11-30",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03883-6",
+    "title": "How gaps in biology’s ‘infinite library’ inspired Frances Arnold’s winning work",
+    "link": "https://www.nature.com/articles/d41586-026-03883-6",
+    "authors": [
+      "Matthew Cobb"
+    ],
+    "summary": "Nature, Published online: 30 November 2026; <a href=\"https://www.nature.com/articles/d41586-026-03883-6\">doi:10.1038/d41586-026-03883-6</a>An unconventional account of the Nobel-prizewinning chemist’s life and career shows how literary ideas have driven biological discovery.",
+    "source": "Nature",
+    "date": "2026-11-30",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03886-3",
+    "title": "Fisheries are smarter — but will they be sustainable?",
+    "link": "https://www.nature.com/articles/d41586-026-03886-3",
+    "authors": [
+      "Lee Hannah",
+      "Zack Kass",
+      "Will O’Brien"
+    ],
+    "summary": "Nature, Published online: 30 November 2026; <a href=\"https://www.nature.com/articles/d41586-026-03886-3\">doi:10.1038/d41586-026-03886-3</a>Use of AI, satellite Internet and robotics can boost catches and protect species in a warming climate, if a balance is struck.",
+    "source": "Nature",
+    "date": "2026-11-30",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03898-z",
+    "title": "What 580,000 ChatGPT messages reveal about how scientists use AI",
+    "link": "https://www.nature.com/articles/d41586-026-03898-z",
+    "authors": [
+      "Sarah Wild"
+    ],
+    "summary": "Nature, Published online: 30 November 2026; <a href=\"https://www.nature.com/articles/d41586-026-03898-z\">doi:10.1038/d41586-026-03898-z</a>Study from OpenAI finds that scientists are using AI models to aid understanding, write papers, analyse results and develop software.",
+    "source": "Nature",
+    "date": "2026-11-30",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03889-0",
+    "title": "The Moon needs its own official time: scientists can’t agree on what it should be",
+    "link": "https://www.nature.com/articles/d41586-026-03889-0",
+    "authors": [
+      "Elizabeth Gibney"
+    ],
+    "summary": "Nature, Published online: 30 November 2026; <a href=\"https://www.nature.com/articles/d41586-026-03889-0\">doi:10.1038/d41586-026-03889-0</a>Space agencies and metrologists want a standardized lunar time but can't agree on how best to define it.",
+    "source": "Nature",
+    "date": "2026-11-30",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41586-026-11319-4",
+    "title": "Publisher Correction: Type 2 immune history trains lung macrophages for viral disease tolerance",
+    "link": "https://www.nature.com/articles/s41586-026-11319-4",
+    "authors": [
+      "Payal Damani-Yokota",
+      "Yavor Yordanov",
+      "Eduardo D. Bernier",
+      "Chaitra Sreenivasaiah",
+      "Alireza Khodadadi-Jamayran",
+      "Matthias C. Kugler",
+      "Stephen T. Yeung",
+      "Stacey Bartlett",
+      "Valeria Mezzano",
+      "Eric Bartnicki",
+      "Mingjun Liu",
+      "Fei Chen",
+      "William C. Gause",
+      "Aristotelis Tsirigos",
+      "Iannis Aifantis",
+      "Mila B. Ortigoza",
+      "Bettina Nadorp",
+      "Musa M. Mhlanga",
+      "Kamal M. Khanna"
+    ],
+    "summary": "Nature, Published online: 30 November 2026; <a href=\"https://www.nature.com/articles/s41586-026-11319-4\">doi:10.1038/s41586-026-11319-4</a>Publisher Correction: Type 2 immune history trains lung macrophages for viral disease tolerance",
+    "source": "Nature",
+    "date": "2026-11-30",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03884-5",
+    "title": "The history of peer review is messy and modern",
+    "link": "https://www.nature.com/articles/d41586-026-03884-5",
+    "authors": [
+      "Dan Garisto"
+    ],
+    "summary": "Nature, Published online: 30 November 2026; <a href=\"https://www.nature.com/articles/d41586-026-03884-5\">doi:10.1038/d41586-026-03884-5</a>Political battles over scientific independence thrust peer review onto its current pedestal. Will it stay there?",
+    "source": "Nature",
+    "date": "2026-11-30",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03771-z",
+    "title": "Science spies: researchers have long been at the centre of espionage",
+    "link": "https://www.nature.com/articles/d41586-026-03771-z",
+    "authors": [
+      "Elizabeth Gibney"
+    ],
+    "summary": "Nature, Published online: 30 November 2026; <a href=\"https://www.nature.com/articles/d41586-026-03771-z\">doi:10.1038/d41586-026-03771-z</a>Doubt has been cast on accusations regarding Nvidia, but theft of scientific knowledge has shaped wars, industries and global rivalries for centuries.",
+    "source": "Nature",
+    "date": "2026-11-30",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03904-4",
+    "title": "Daily briefing: Rumours fly that AI has cracked Internet encryption",
+    "link": "https://www.nature.com/articles/d41586-026-03904-4",
+    "authors": [
+      "Flora Graham"
+    ],
+    "summary": "Nature, Published online: 27 November 2026; <a href=\"https://www.nature.com/articles/d41586-026-03904-4\">doi:10.1038/d41586-026-03904-4</a>AI-generated algorithms could be about to break public-key cryptography. Plus, chromosome ‘glue’ could stabilize older eggs and tiny wires made of a quantum material.",
+    "source": "Nature",
+    "date": "2026-11-27",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03919-x",
+    "title": "Daily briefing: Spies versus science",
+    "link": "https://www.nature.com/articles/d41586-026-03919-x",
+    "authors": [
+      "Flora Graham"
+    ],
+    "summary": "Nature, Published online: 27 November 2026; <a href=\"https://www.nature.com/articles/d41586-026-03919-x\">doi:10.1038/d41586-026-03919-x</a>Science and tech have always been top targets for espionage. Plus, see a quasar from when the Universe was just a baby and how the microbiome might help diagnose brain injury in athletes.",
+    "source": "Nature",
+    "date": "2026-11-27",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79729-6",
+    "title": "Deciphering the substituent effect on charge transport in solid-state framework lattice",
+    "link": "https://www.nature.com/articles/s41467-026-79729-6",
+    "authors": [
+      "Mingyu Yang",
+      "Xinyi Zhou",
+      "Xiuxiu Zhang",
+      "Junjun Tan",
+      "Lizhou Yang",
+      "Chao Yang",
+      "Weiren Cheng",
+      "Wei Hu",
+      "Zheng Meng"
+    ],
+    "summary": "Nature Communications, Published online: 01 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-79729-6\">doi:10.1038/s41467-026-79729-6</a>A series of 2D conductive metal-organic frameworks reveals how substituents control charge transport in solid-state framework lattice, leading to a descriptor that links molecular structure to conductivity and enables more rational materials design.",
+    "source": "Nature Communications",
+    "date": "2026-12-01",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79670-8",
+    "title": "Postnatal antibiotic exposure and a NICU outbreak drive nasopharyngeal microbiota development in preterm infants",
+    "link": "https://www.nature.com/articles/s41467-026-79670-8",
+    "authors": [
+      "Polona Rajar",
+      "Achal Dhariwal",
+      "Gabriela Salvadori",
+      "Heidi Aarø Åmdal",
+      "Dag Berild",
+      "Ulf R. Dahle",
+      "Drude Fugelseth",
+      "Gorm Greisen",
+      "Ulrik Lausten-Thomsen",
+      "Ola Didrik Saugstad",
+      "Fernanda Cristina Petersen",
+      "Kirsti Haaland"
+    ],
+    "summary": "Nature Communications, Published online: 01 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-79670-8\">doi:10.1038/s41467-026-79670-8</a>Here, by tracking the nasopharyngeal microbiome of preterm infants, the authors capture an unexpected Serratia marcescens outbreak with persistent colonization in over 90% of post-outbreak infants at six months corrected age, while antibiotics reduced microbial diversity and stability.",
+    "source": "Nature Communications",
+    "date": "2026-12-01",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80256-7",
+    "title": "Harnessing endogenous tissue forces for self-powered electrical stimulation-driven maturation and therapeutic enhancement of spinal cord organoids",
+    "link": "https://www.nature.com/articles/s41467-026-80256-7",
+    "authors": [
+      "Xinzhao Jiang",
+      "Wei Wang",
+      "Qiangqiang Guo",
+      "Wenbo Wang",
+      "Jiannan Mao",
+      "Ziang Li",
+      "Liang Zhou",
+      "Jie Wu",
+      "Zhengxia Ni",
+      "Jie Meng",
+      "Changdong Cui",
+      "Yiwei Zhu",
+      "Guhao Cai",
+      "Zhengjie Tao",
+      "Mengze Cheng",
+      "Tianyi Li",
+      "Jincheng Tang",
+      "Kun Xi",
+      "Yong Gu",
+      "Liang Chen"
+    ],
+    "summary": "Nature Communications, Published online: 01 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80256-7\">doi:10.1038/s41467-026-80256-7</a>Human spinal cord organoids (hSCOs) have emerged as valuable models for studying spinal cord development and disease, but their translational applicability remains limited by high costs, extended culture times, and inefficient maturation. In this study, the authors introduce size-controllable piezoelectric hydrogel microbeads (PMBs) that convert mechanical forces generated during organoid growth into self-powered bioelectrical stimulation, thereby enhancing hSCO differentiation and maturation. Importantly, PMB-stimulated hSCOs exhibit superior graft integration and improve functional recovery following transplantation in a spinal cord injury model, highlighting their therapeutic potential.",
+    "source": "Nature Communications",
+    "date": "2026-12-01",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80007-8",
+    "title": "Hierarchical-structured metal–insulator framework with strong infrared emission for passive self-cooling electronics",
+    "link": "https://www.nature.com/articles/s41467-026-80007-8",
+    "authors": [
+      "Feng Gao",
+      "Zhiying Yin",
+      "Jiangtao Zhu",
+      "Wanjie Wang",
+      "Guangming Tao",
+      "Jianfeng Wang",
+      "Cheng-Wei Qiu"
+    ],
+    "summary": "Nature Communications, Published online: 01 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80007-8\">doi:10.1038/s41467-026-80007-8</a>To overcome the conductivity-emissivity trade-off, the authors develop a metal-insulator framework that simultaneously delivers high electrical conductivity, high infrared emissivity, and high solar reflectivity, enabling effective cooling and multifunctionality.",
+    "source": "Nature Communications",
+    "date": "2026-12-01",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80212-5",
+    "title": "Bio-inspired helical metamaterials with tunable properties",
+    "link": "https://www.nature.com/articles/s41467-026-80212-5",
+    "authors": [
+      "Jiayi Chen",
+      "Lei Zhang",
+      "Shiyu Zhong",
+      "Fanrong Ai",
+      "Bo Song",
+      "Yusheng Shi"
+    ],
+    "summary": "Nature Communications, Published online: 01 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80212-5\">doi:10.1038/s41467-026-80212-5</a>Researchers developed bio-inspired NiTi metamaterial scaffolds whose internal rotation tunes stiffness and permeability while preserving high recoverable deformation, offering a broader design space for multifunctional bone implants",
+    "source": "Nature Communications",
+    "date": "2026-12-01",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79641-z",
+    "title": "Taking the community’s pulse on Earth’s oxygenation and life’s evolution",
+    "link": "https://www.nature.com/articles/s41467-026-79641-z",
+    "authors": [
+      "Andy W. Heard"
+    ],
+    "summary": "Nature Communications, Published online: 01 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-79641-z\">doi:10.1038/s41467-026-79641-z</a>Uncertainties surround the timing, magnitude, and biological impacts of the progressive rise of oxygen on Earth. A study in Nature Communications reports responses of >100 experts to a questionnaire that assesses the prevailing views and open questions in this field.",
+    "source": "Nature Communications",
+    "date": "2026-12-01",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79643-x",
+    "title": "Prevailing views on the co-evolution of life and oxygen",
+    "link": "https://www.nature.com/articles/s41467-026-79643-x",
+    "authors": [
+      "Lewis J. Alcott",
+      "Heda Agić"
+    ],
+    "summary": "Nature Communications, Published online: 01 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-79643-x\">doi:10.1038/s41467-026-79643-x</a>A questionnaire reveals the community’s prevailing views on the co-evolution of Earth’s surface and biosphere. Intervals of uncertainty in the geological record on both Earth’s habitability through time and the evolution of eukaryotes are identified.",
+    "source": "Nature Communications",
+    "date": "2026-12-01",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79592-5",
+    "title": "Deep learning-driven inverse design of multi-material structures with tailored anisotropic mechanical responses",
+    "link": "https://www.nature.com/articles/s41467-026-79592-5",
+    "authors": [
+      "Zhengda Chen",
+      "Xiangjun Zha",
+      "Haocheng Yang",
+      "Lin Chen",
+      "Xianglei Li",
+      "Qingyi Qi",
+      "Jigang Huang"
+    ],
+    "summary": "Nature Communications, Published online: 30 November 2026; <a href=\"https://www.nature.com/articles/s41467-026-79592-5\">doi:10.1038/s41467-026-79592-5</a>This work presents a deep-learning framework for fast inverse design of multi-material unit-cell structures. The model produces material layouts matching target stress-strain behavior and tune anisotropic performance, offering an accessible tool for custom mechanical-response structure design.",
+    "source": "Nature Communications",
+    "date": "2026-11-30",
+    "sent": true
+  },
+  {
+    "id": "https://www.pnas.org/doi/abs/10.1073/pnas.2614799123?af=R",
+    "title": "Paleomagnetic evidence suggesting atmospheric Hadley Cells at 3.4 Ga",
+    "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2614799123?af=R",
+    "authors": [
+      "Alec R. BrennerEmily J. StollHannes StengelNadja DrabonDavid A. D. EvansAleksey V. Smirnovahttps://ror.org/03v76x132Department of Earth and Planetary Sciences, Yale University, New Haven, CT 06511bhttps://ror.org/04v7hvq31Scripps Institution of Oceanography, La Jolla, CA 92037chttps://ror.org/03vek6s52Department of Earth and Planetary Sciences, Harvard University, Cambridge, MA 02138dhttps://ror.org/0036rpn28Department of Geological and Mining Engineering and Sciences, Michigan Technological University, Houghton, MI 49931"
+    ],
+    "summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 49, December 2026. <br />SignificanceEarth’s atmosphere circulates in a distinctive pattern that includes sinking of dry air to the surface at subtropical latitudes. For at least the last two billion years, this dry air has created arid climates and deserts around 15 to 35° ...",
+    "source": "Proceedings of the National Academy of Sciences: Earth, Atmospheric, and Planetary Sciences",
+    "date": "2026-11-30",
+    "sent": true
+  },
+  {
+    "id": "https://www.pnas.org/doi/abs/10.1073/pnas.2621377123?af=R",
+    "title": "Apparent bistability masks resilience in the boreal forest",
+    "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2621377123?af=R",
+    "authors": [
+      "Lucia S. LayritzCarl BoettigerIlya PavlyukevichChristian KuehnAnja Rammigahttps://ror.org/02kkvpp62School of Life Sciences, Technical University of Munich, Freising 85354, Germanybhttps://ror.org/01an7q238Eric and Wendy Schmidt Center for Data Science and Environment, Department of Environmental Science, Policy & Management, University of California Berkeley, Berkeley, CA CA-94720chttps://ror.org/05qpz1x62Department of Stochastics, Institute of Mathematics, Friedrich Schiller University Jena, Jena 07743, Germanydhttps://ror.org/02kkvpp62Department of Mathematics, School of Computation Information and Technology, Technical University of Munich, Garching 85748, Germanyehttps://ror.org/023dz9m50Complexity Science Hub Vienna, Vienna 1030, Austriafhttps://ror.org/02kkvpp62Munich Data Science Institute, Technical University of Munich, Garching 85748, Germany"
+    ],
+    "summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 49, December 2026. <br />SignificanceBistable ecosystems can shift abruptly and persistently to a different state once a tipping point is crossed. Identifying such ecosystems is critical for conservation and climate policy, but relies on mathematical models whose assumptions are ...",
+    "source": "Proceedings of the National Academy of Sciences: Earth, Atmospheric, and Planetary Sciences",
+    "date": "2026-11-30",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012825226003922",
+    "title": "Bulk arc crust compositions through geological time: Implications for the formation and evolution of the continental crust at subduction zones",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012825226003922?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: Available online 1 December 2026<b>Source:</b> Earth-Science ReviewsAuthor(s): Paul Sotiriou",
+    "source": "ScienceDirect Publication: Earth-Science Reviews",
+    "date": "2026-12-01",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012825226003910",
+    "title": "Drainage reorganisation and the limits of detrital provenance in the Bengal–Nicobar Fan since the late Miocene: an integrated multi-proxy review",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012825226003910?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: Available online 1 December 2026<b>Source:</b> Earth-Science ReviewsAuthor(s): Tiago J. Girelli, Farid Chemale, Kevin T. Pickering, Andrew Carter, Christie H. Engelmann de Oliveira, Cristiano de C. Lana, Marly Babinski, Kitty L. Milliken, Hideki Mukoyoshi, Hugo Pouderoux, Steffen Kutterolf, Xixi Zhao",
+    "source": "ScienceDirect Publication: Earth-Science Reviews",
+    "date": "2026-12-01",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012825226002552",
+    "title": "High-severity wildfires and desertification: mechanisms, feedbacks, and management implications in Mediterranean ecosystems",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012825226002552?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: Available online 30 November 2026<b>Source:</b> Earth-Science ReviewsAuthor(s): Manuel Esteban Lucas-Borja, Asmae Amiri Ghanat Saman, Rocío Soria Martinez, Rafia Zainab, María Dolores Carmona-Yáñez, Pedro Antonio Plaza-Álvarez, José L. González-Jiménez, Juanma Cintas, Jaime Martínez-Valderrama, Demetrio Antonio Zema",
+    "source": "ScienceDirect Publication: Earth-Science Reviews",
+    "date": "2026-12-01",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012821X26006783",
+    "title": "Mass spectral evidence for iron sulfate in Venus’ cloud aerosols",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012821X26006783?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: 1 February 2027<b>Source:</b> Earth and Planetary Science Letters, Volume 699Author(s): Rakesh Mogul, Mikhail Yu Zolotov, Michael J. Way, Sanjay S. Limaye",
+    "source": "ScienceDirect Publication: Earth and Planetary Science Letters",
+    "date": "2026-12-01",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012821X26006631",
+    "title": "Pressure dependence of H<sub>2</sub>O solubility in dense Al-free silica as a major water carrier into the deep lower mantle",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012821X26006631?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: January 2027<b>Source:</b> Earth and Planetary Science Letters, Volume 698Author(s): Narangoo Purevjav, Fei Wang, Hongzhan Fei, Giacomo Criniti, Takayuki Ishii, Dmitry Bondar, Yanhao Lin, Ho-Kwang Mao, Sung Keun Lee, Konstantin Glazyrin, Hélène Bureau, Hicham Khodja, Tomoo Katsura",
+    "source": "ScienceDirect Publication: Earth and Planetary Science Letters",
+    "date": "2026-12-01",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012821X26006473",
+    "title": "Tectonic and sea-level controls of an Archean oxygen oasis at Steep Rock, Canada",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012821X26006473?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: January 2027<b>Source:</b> Earth and Planetary Science Letters, Volume 698Author(s): Lu Wang, Dian Zhang, Lei Zhang, Ting Li, S. Cloetingh, B.U. Haq, T.M. Kusky",
+    "source": "ScienceDirect Publication: Earth and Planetary Science Letters",
+    "date": "2026-12-01",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012821X26006801",
+    "title": "Crustal magnetization features suggest ancient subsurface magmatism at Olympus Mons",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012821X26006801?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: January 2027<b>Source:</b> Earth and Planetary Science Letters, Volume 698Author(s): Kuixiang Zhang, Can Huang, Jipeng Qin, Hao Luo, Yasong Ge, Aimin Du",
+    "source": "ScienceDirect Publication: Earth and Planetary Science Letters",
+    "date": "2026-12-01",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL127008",
+    "title": "Cloud‐Base Height Increases With Vertical Velocity: Evidence From High‐Resolution LiDAR Observations of a Stratiform Cloud",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL127008?af=R",
+    "authors": [
+      "Fan Yang, \nKatia Lamer, \nPei Hou, \nEdward Luke, \nZeen Zhu, \nYong Meng Sua, \nPavlos Kollias, \nGraham Feingold"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-11-30",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL125341",
+    "title": "Tidal Modulation of Microseismicity Increases With Seismic Coupling on Oceanic Transform Faults",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125341?af=R",
+    "authors": [
+      "Wenyuan Fan, \nVaibhav Vijay Ingale, \nRoss Parnell‐Turner"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-11-30",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL125103",
+    "title": "Amplified Path Variability of the Gulf Stream Extension Under Increased Stratification",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125103?af=R",
+    "authors": [
+      "Lennard Miller, \nAntoine Venaille, \nStéphane Popinet, \nBruno Deremble"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-11-30",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126800",
+    "title": "Direct Video Constraints on Slip‐Pulse Characteristics Across Surface‐Breaking Earthquakes",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126800?af=R",
+    "authors": [
+      "Jesse Kearse, \nYoshihiro Kaneko"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-11-30",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL125718",
+    "title": "Atlantic Multidecadal Oscillation Reorganizes La Niña Evolution Through Tropical–Extratropical Coupling",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125718?af=R",
+    "authors": [
+      "Wan‐Li Tsai, \nLi‐Chiao Wang, \nYong‐Fu Lin, \nJin‐Yi Yu, \nPei‐Jung He"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-11-30",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL127620",
+    "title": "Indispensable Role of Barents‐Kara Seas Atmospheric Processes in 2022 Record‐Breaking Yangtze River Heatwave",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL127620?af=R",
+    "authors": [
+      "Zongci Huang, \nChao Liu, \nRong Tian, \nMei Liu"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-11-30",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL124147",
+    "title": "Topographic Wavelength Controls Opposing Propagation Regimes of Gravity Currents Over Wavy Beds",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124147?af=R",
+    "authors": [
+      "Jian Zhou, \nYuqi Chen, \nHongwu Tang, \nJiaming Liu, \nCarlo Gualtieri, \nSubhas Karan Venayagamoorthy"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-11-30",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126624",
+    "title": "Evaluation of the Inhomogeneity Parameter During Chorus‐Driven Electron Acceleration in Earth's Inner Magnetosphere",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126624?af=R",
+    "authors": [
+      "S. Tokuda, \nS. Kurita, \nY. Kasahara, \nS. Matsuda, \nT. Zushi, \nH. Kojima, \nS. Kasahara, \nS. Yokota, \nK. Keika, \nT. Hori, \nA. Matsuoka, \nM. Teramoto, \nK. Yamamoto, \nY. Miyoshi, \nI. Shinohara"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-11-30",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126029",
+    "title": "Observational Evidence for Cross‐Mode Second‐Harmonic Generation by EMIC Waves in Magnetospheric Plasmas",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126029?af=R",
+    "authors": [
+      "Zuxiang Xue, \nZhigang Yuan, \nDan Deng, \nXiongdong Yu"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-11-30",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2025GL121464",
+    "title": "Wind‐Driven Zonal Jets in the Tropical Pacific and Atlantic Derived From Satellite Observation",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025GL121464?af=R",
+    "authors": [
+      "Xiaoluan Yan, \nLinlin Zhang, \nYuchao Hui"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-11-29",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL127565",
+    "title": "Recirculation Hierarchy Links Nonlinear Flow and Anomalous Transport in Fractured Media",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL127565?af=R",
+    "authors": [
+      "Shuai Zhang, \nXiaoli Liu"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-11-29",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL122978",
+    "title": "Multi‐Patch Faulting of the 2024 MW 4.8 Tewksbury, New Jersey, Earthquake and a Test of Reservoir‐Load Triggering",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL122978?af=R",
+    "authors": [
+      "Won‐Young Kim, \nEric Beaucé, \nFelix Waldhauser, \nFolarin Kolawole"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-11-29",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL124083",
+    "title": "Mid‐Latitude Wave Activity Shapes Six Distinct Heat Wave Regimes Across the Contiguous United States",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124083?af=R",
+    "authors": [
+      "Mostafa Rezaali, \nDavid Keellings, \nCorene Matyas, \nShuolin Li"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-11-29",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126118",
+    "title": "Improving Global Sea Level Prediction With Hard Physical Constraints in Neural Networks",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126118?af=R",
+    "authors": [
+      "Yi Li, \nYoumin Tang, \nXiaojing Li"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-11-29",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GC012929",
+    "title": "Activation of Rift Fault Arrays After Dike Intrusion: Kivu Rift, Africa",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GC012929?af=R",
+    "authors": [
+      "Cirus Kalugana, \nCynthia J. Ebinger, \nAlbert Kyambikwa, \nTite Niyitegeka, \nMartin Musila, \nEmma Knight, \nAline Uwasempabuka, \nDerrick Murekezi, \nAndrew Newman"
+    ],
+    "summary": "Geochemistry, Geophysics, Geosystems, Volume 27, Issue 12, December 2026.",
+    "source": "Wiley: Geochemistry, Geophysics, Geosystems: Table of Contents",
+    "date": "2026-11-30",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GC013293",
+    "title": "The Basalt–Picrite Association in Northeastern Iran Records a Permian Plume Event in the Paleo‐Tethyan Sub‐Oceanic Mantle",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GC013293?af=R",
+    "authors": [
+      "M. P. Manu Prasanth, \nKwan‐Nang Pang, \nSun‐Lin Chung, \nYoshiyuki Iizuka, \nLiang Qi, \nBen‐Xun Su, \nWei‐Qiang Ji, \nMohammad Hossein Zarrinkoub"
+    ],
+    "summary": "Geochemistry, Geophysics, Geosystems, Volume 27, Issue 12, December 2026.",
+    "source": "Wiley: Geochemistry, Geophysics, Geosystems: Table of Contents",
+    "date": "2026-11-29",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GC013349",
+    "title": "Tectonic Boundaries and Magmatic Underplating Beneath Greenland Identified With P‐ and S‐Wave Receiver Functions",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GC013349?af=R",
+    "authors": [
+      "Brian Liberato, \nSamantha E. Hansen"
+    ],
+    "summary": "Geochemistry, Geophysics, Geosystems, Volume 27, Issue 12, December 2026.",
+    "source": "Wiley: Geochemistry, Geophysics, Geosystems: Table of Contents",
+    "date": "2026-11-29",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026JB034651",
+    "title": "Shallow Subsidiary‐Fault Rupture Hazards in Thrust‐Fold Systems: Highlighted by the 2024 Wushi Earthquake (Southern Tian Shan)",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB034651?af=R",
+    "authors": [
+      "Li Qian, \nTao Li, \nBoxuan Zhang, \nZhuxin Chen, \nJianhong Xu, \nChao Xie, \nPengyu He, \nShuang Geng, \nXi Xi, \nJie Chen"
+    ],
+    "summary": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "source": "Wiley: Journal of Geophysical Research: Solid Earth: Table of Contents",
+    "date": "2026-11-30",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026JB034019",
+    "title": "A Reassessment of Post‐Breakup Cenozoic Igneous Volumes and Mantle Melt Mechanisms Between the Conjugate Margins of the NE Greenland and Vøring Plateau, NE Atlantic",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB034019?af=R",
+    "authors": [
+      "Pingchuan Tan, \nAsbjørn Breivik"
+    ],
+    "summary": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "source": "Wiley: Journal of Geophysical Research: Solid Earth: Table of Contents",
+    "date": "2026-11-29",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0016703726007696",
+    "title": "Fe(II) oxidation in a simulated Precambrian upwelling zone produces Fe(II,III)-silicates and secondary green rust",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0016703726007696?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: Available online 1 December 2026<b>Source:</b> Geochimica et Cosmochimica ActaAuthor(s): Alice Zhou, Leanne Rossi, Kaitlin Koshurba, Theodore M. Present, Jena E. Johnson",
+    "source": "ScienceDirect Publication: Geochimica et Cosmochimica Acta",
+    "date": "2026-12-01",
+    "sent": true
+  },
+  {
     "id": "https://www.nature.com/articles/s41467-026-79385-w",
     "title": "CBX5 lactylation-driven phase separation promotes smooth muscle senescence in diabetic erectile dysfunction",
     "link": "https://www.nature.com/articles/s41467-026-79385-w",
