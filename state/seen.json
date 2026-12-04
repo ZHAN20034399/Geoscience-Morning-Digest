@@ -1,5 +1,465 @@
 [
   {
+    "id": "https://www.nature.com/articles/s41586-026-11503-6",
+    "title": "Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
+    "link": "https://www.nature.com/articles/s41586-026-11503-6",
+    "authors": [
+      "Marcello Righetto",
+      "Debalina Banerjee",
+      "Zhenglin Jia",
+      "Joshua R. S. Lilly",
+      "Vincent J. -Y. Lim",
+      "Snigdha Lal",
+      "Siyu Yan",
+      "Jae Eun Lee",
+      "Jay B. Patel",
+      "Michael B. Johnston",
+      "Qianqian Lin",
+      "Marina R. Filip",
+      "Laura M. Herz"
+    ],
+    "summary": "Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11503-6\">doi:10.1038/s41586-026-11503-6</a>Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
+    "source": "Nature",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03915-1",
+    "title": "A rare runaway pulsar hurtles away from home",
+    "link": "https://www.nature.com/articles/d41586-026-03915-1",
+    "authors": [],
+    "summary": "Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03915-1\">doi:10.1038/d41586-026-03915-1</a>A supernova propelled the object at such a high speed that it escaped its stellar habitat — and earned the nickname Speedy.",
+    "source": "Nature",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-02726-8",
+    "title": "What the world’s biggest AI research conference reveals about the future of the field",
+    "link": "https://www.nature.com/articles/d41586-026-02726-8",
+    "authors": [
+      "Elizabeth Gibney"
+    ],
+    "summary": "Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-02726-8\">doi:10.1038/d41586-026-02726-8</a>As NeurIPS grows, giants such as OpenAI and Anthropic are changing the way cutting-edge work is shared.",
+    "source": "Nature",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03526-w",
+    "title": "The suns of Jupiter",
+    "link": "https://www.nature.com/articles/d41586-026-03526-w",
+    "authors": [
+      "J. L. Rifkin"
+    ],
+    "summary": "Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03526-w\">doi:10.1038/d41586-026-03526-w</a>Gas pressure.",
+    "source": "Nature",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79396-7",
+    "title": "Genome-wide mapping of transcription factor/DNA interactions reveals quantitative constraints on transcriptional regulation",
+    "link": "https://www.nature.com/articles/s41467-026-79396-7",
+    "authors": [
+      "Sadia Siddika Dima",
+      "Gregory T. Reeves"
+    ],
+    "summary": "Nature Communications, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-79396-7\">doi:10.1038/s41467-026-79396-7</a>Morphogen gradients provide positional information during development, but how they generate precise gene-expression patterns remains unclear. Here, the authors quantitatively map Bicoid-DNA interactions and show that passive competition with nucleosomes, coupled to enhancer and promoter dynamics, can explain the transcriptional response of the developmental target gene hunchback.",
+    "source": "Nature Communications",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80085-8",
+    "title": "Cryo-EM analysis of malignant hyperthermia RyR1 shows symmetry-breaking pore block by the 1,4-benzothiazepine S107",
+    "link": "https://www.nature.com/articles/s41467-026-80085-8",
+    "authors": [
+      "Yu Seby Chen",
+      "Maricela García-Castañeda",
+      "Rick B. Hu",
+      "Christine P. Diggle",
+      "Paul D. Allen",
+      "Filip Van Petegem"
+    ],
+    "summary": "Nature Communications, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80085-8\">doi:10.1038/s41467-026-80085-8</a>Mutations in the calcium channel RyR1 can cause malignant hyperthermia, a life-threatening reaction to anesthesia. Here, the authors uncover how a disease-causing mutation stabilizes the open state and how dantrolene and S107 modulate the channel through distinct mechanisms.",
+    "source": "Nature Communications",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79545-y",
+    "title": "First-order polarization process as an alternative to antiferroelectricity",
+    "link": "https://www.nature.com/articles/s41467-026-79545-y",
+    "authors": [
+      "Louis Bastogne",
+      "Lukas Korosec",
+      "Yuchuan Wang",
+      "Evgenios Stylianidis",
+      "Daniel G. Porter",
+      "Gareth Nisbet",
+      "Clémentine Thibault",
+      "Jean-Marc Triscone",
+      "Marios Hadjimichael",
+      "Philippe Ghosez"
+    ],
+    "summary": "Nature Communications, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-79545-y\">doi:10.1038/s41467-026-79545-y</a>Using strained CaTiO3 films as proof of concept, the authors show that field-induced first-order polarization process in ferroelectrics with competing polar states is a valuable alternative to antiferroelectricity to achieve double-hysteresis loops.",
+    "source": "Nature Communications",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79731-y",
+    "title": "Beta decay of potassium-54 reveals the role of two-body currents in neutron-rich nuclei",
+    "link": "https://www.nature.com/articles/s41467-026-79731-y",
+    "authors": [
+      "Z. Y. Xu",
+      "R. Grzywacz",
+      "M. Heinz",
+      "T. Papenbrock",
+      "W.-J. Ong",
+      "J. M. Allmond",
+      "B. C. Rasco",
+      "K. P. Rykaczewski",
+      "H. Schatz",
+      "B. M. Sherrill",
+      "O. B. Tarasov",
+      "P. Gysbers",
+      "G. Hagen",
+      "P. Navrátil",
+      "S. Ajayi",
+      "H. Arora",
+      "A. D. Ayangeakaa",
+      "H. C. Berg",
+      "J. M. Berkman",
+      "D. L. Bleuel",
+      "K. Bosmpotinis",
+      "N. Braukman",
+      "M. P. Carpenter",
+      "G. Cerizza",
+      "A. Chester",
+      "J. M. Christie",
+      "I. Cox",
+      "H. L. Crawford",
+      "B. P. Crider",
+      "J. Davis",
+      "A. A. Doetsch",
+      "J. G. Duarte",
+      "A. Estrade",
+      "A. Fijałkowska",
+      "C. Frantzis",
+      "K. Fukushima",
+      "T. Gaballah",
+      "T. J. Gray",
+      "E. C. Good",
+      "K. Haak",
+      "S. Hanai",
+      "J. T. Harke",
+      "C. M. Harris",
+      "A. C. Hartley",
+      "M. Hausmann",
+      "K. Hermansen",
+      "D. E. M. Hoff",
+      "D. Hoskins III",
+      "J. Huffman",
+      "R. Jain",
+      "M. Karny",
+      "T. T. King",
+      "N. Kitamura",
+      "K. Kolos",
+      "E. Kwan",
+      "S. N. Liddick",
+      "B. Longfellow",
+      "R. S. Lubna",
+      "S. Lyons",
+      "M. Madurga",
+      "M. J. Mogannam",
+      "S. Neupane",
+      "T. H. Ogunbeku",
+      "G. Owens-Fryar",
+      "J. R. Palomino",
+      "M. Portillo",
+      "M. M. Rajabali",
+      "A. L. Richard",
+      "I. Richardson",
+      "E. K. Ronning",
+      "G. E. Rose",
+      "T. Ruland",
+      "N. D. Scielzo",
+      "D. P. Scriven",
+      "D. Seweryniak",
+      "K. Siegl",
+      "M. K. Smith",
+      "A. Spyrou",
+      "M. Stepaniuk",
+      "A. Sweet",
+      "V. Tripathi",
+      "A. Tsantiri",
+      "S. Uthayakumaar",
+      "W. B. Walters",
+      "S. Watters",
+      "M. Wolińska-Cichocka",
+      "R. Yokoyama"
+    ],
+    "summary": "Nature Communications, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-79731-y\">doi:10.1038/s41467-026-79731-y</a>Despite its widespread use in nuclear structure studies and potential role in nucleosynthesis, nuclear β-decay of neutron rich nuclei is still not fully understood. Here, the authors report measurements of the Gamow-Teller β-decay of 54K at FRIB. These unveil the role of two-body currents in the Gamow-Teller transitions of exotic nuclei with large neutron excess.",
+    "source": "Nature Communications",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80241-0",
+    "title": "Tuning interlayer and intralayer interactions between zero‑dimensional building units to construct high‑porosity metal-organic frameworks",
+    "link": "https://www.nature.com/articles/s41467-026-80241-0",
+    "authors": [
+      "Yating Wang",
+      "Feifei Zhang",
+      "Yanan Yang",
+      "Yufei Dong",
+      "Xiaoqing Wang",
+      "Jinping Li",
+      "Jiangfeng Yang"
+    ],
+    "summary": "Nature Communications, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80241-0\">doi:10.1038/s41467-026-80241-0</a>By tuning substituents on 0D building units, attractive and repulsive interactions are balanced to regulate packing. This converts dense clusters into a porous framework, offering a new route for porous materials from 0D units.",
+    "source": "Nature Communications",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80228-x",
+    "title": "High-fidelity generalizable light-field reconstruction of biological dynamics with physics-informed meta neural representation",
+    "link": "https://www.nature.com/articles/s41467-026-80228-x",
+    "authors": [
+      "Chengqiang Yi",
+      "Jiahao Sun",
+      "Shiqi Mao",
+      "Minglu Sun",
+      "Yifan Ma",
+      "Sicen Wu",
+      "Mei Wu",
+      "Yuting Liu",
+      "Shangbang Gao",
+      "Meng Zhang",
+      "Yu-Hui Zhang",
+      "Zhaoqiang Wang",
+      "Tzung K. Hsiai",
+      "Peng Zou",
+      "Binbing Liu",
+      "Lanxin Zhu",
+      "Dongyu Li",
+      "Peng Fei"
+    ],
+    "summary": "Nature Communications, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80228-x\">doi:10.1038/s41467-026-80228-x</a>Light-field microscopy captures biological activity in 3D but has limited reconstruction quality. Here, the authors combine physics-informed neural representations and meta learning to improve reconstruction fidelity and accelerate dynamic image analysis without paired 3D training data.",
+    "source": "Nature Communications",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80294-1",
+    "title": "Axial multiplexed excitation for simultaneous high-speed and high-contrast 3D imaging in laser-scanning microscopy",
+    "link": "https://www.nature.com/articles/s41467-026-80294-1",
+    "authors": [
+      "Hongsen He",
+      "Minghui Shi",
+      "Xin Dong",
+      "Beth Wing Lam So",
+      "Qiyu Zheng",
+      "Cora S. W. Lai",
+      "Kevin K. Tsia",
+      "Kenneth K. Y. Wong"
+    ],
+    "summary": "Nature Communications, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80294-1\">doi:10.1038/s41467-026-80294-1</a>APEX, an optical microscopy technique, enables microscopes to capture 3D images of biological structures faster and with greater clarity, overcoming a longstanding trade-off between imaging speed and image quality by making more efficient use of light.",
+    "source": "Nature Communications",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79763-4",
+    "title": "Coupled phase transitions in crystalline solids with extreme chemical disorder",
+    "link": "https://www.nature.com/articles/s41467-026-79763-4",
+    "authors": [
+      "Subha Dey",
+      "Rukma Nevgi",
+      "Suresh Chandra Joshi",
+      "Sourav Chowdhury",
+      "Nandana Bhattacharya",
+      "Kashish Kapoor",
+      "Tinku Dan",
+      "Subhadip Chowdhury",
+      "Sabyasachi Karmakar",
+      "S. D. Kaushik",
+      "Shibabrata Nandi",
+      "Christoph Klewe",
+      "Manuel Valvidares",
+      "Moritz Hoesch",
+      "George E. Sterbinsky",
+      "Srimanta Middey"
+    ],
+    "summary": "Nature Communications, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-79763-4\">doi:10.1038/s41467-026-79763-4</a>The study demonstrates that compositionally complex spinel oxides sustain coupled structural and magnetic phase transitions despite extreme chemical disorder, revealing the role of both Jahn-Teller active ions and disorder for these transitions.",
+    "source": "Nature Communications",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.pnas.org/doi/abs/10.1073/pnas.2613736123?af=R",
+    "title": "Zinc isotopic similarity between the Earth and Moon: Implications for giant impact models",
+    "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2613736123?af=R",
+    "authors": [
+      "Josh WimpennyLars BorgJan RenderCorliss Kin I SioMatthew SanbornMagdalena HuyskensQing-Zhu Yinahttps://ror.org/041nk4h53Nuclear and Chemical Sciences Division, Lawrence Livermore National Laboratory, Livermore CA 94550bhttps://ror.org/03dbr7087Department of Earth Sciences, University of Toronto, Toronto, ON M5S 3B1, Canadachttps://ror.org/05rrcem69Department of Earth and Planetary Sciences, University of California, Davis, CA 95616dhttps://ror.org/01e41cf67Nuclear and Radiochemistry Group, Chemistry Division, Los Alamos National Laboratory, Los Alamos, NM 87545ehttps://ror.org/036dwbr90Geological Survey of Norway, PO Box 6315 Torgarden, 7491 Trondheim, Norway"
+    ],
+    "summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 49, December 2026. <br />SignificanceDifferences in the isotopic composition of Zn in rocks from the Moon and Earth were not primarily caused by the giant impact. Instead, they reflect secondary processes that occurred after the Moon’s formation. This includes the degassing and ...",
+    "source": "Proceedings of the National Academy of Sciences: Earth, Atmospheric, and Planetary Sciences",
+    "date": "2026-12-03",
+    "sent": true
+  },
+  {
+    "id": "https://www.pnas.org/doi/abs/10.1073/pnas.2633835123?af=R",
+    "title": "Cave deposits reveal an unprecedented July 2021 Henan flood in a 7,200-y context",
+    "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2633835123?af=R",
+    "authors": [
+      "Liangcheng TanXiang MiJianghu LanAshish Sinhaahttps://ror.org/034t30j35State Key Laboratory of Loess Science, Institute of Earth Environment, Chinese Academy of Sciences, Xi’an 710061, Chinabhttps://ror.org/05qbk4x57College of Earth and Planetary Sciences, University of Chinese Academy of Sciences, Beijing 100049, ChinacDepartment of Earth Science and Geography, California State University Dominguez Hills, Carson, CA 90747"
+    ],
+    "summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 49, December 2026. <br />The July 2021 Henan rainstorm produced one of the most severe flood disasters observed in central China during the instrumental era. Whether such an extreme event is exceptional over millennial timescales, however, remains difficult to assess from ...",
+    "source": "Proceedings of the National Academy of Sciences: Earth, Atmospheric, and Planetary Sciences",
+    "date": "2026-12-03",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012821X26006771",
+    "title": "On the quieting of glaciohydraulic tremor",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012821X26006771?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: 1 February 2027<b>Source:</b> Earth and Planetary Science Letters, Volume 699Author(s): Małgorzata Chmiel, Nicoletta Caldera, Florent Gimbert, Gerrit Olivier, Alberto Guadagnini, Dominik Gräff, Manuela Köpfli, Mauro A. Werder, Fabian Walter",
+    "source": "ScienceDirect Publication: Earth and Planetary Science Letters",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012821X26006837",
+    "title": "Glacier hydrology informed ocean circulation enhances channelised basal melting beneath the Petermann Ice Shelf, Northwest Greenland",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012821X26006837?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: 1 February 2027<b>Source:</b> Earth and Planetary Science Letters, Volume 699Author(s): Abhay Prakash, Ankit Pramanik, Nina Kirchner",
+    "source": "ScienceDirect Publication: Earth and Planetary Science Letters",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012821X26006953",
+    "title": "Wake-mediated upstream sediment transfer in double-barchan interaction",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012821X26006953?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: 1 February 2027<b>Source:</b> Earth and Planetary Science Letters, Volume 699Author(s): Nan He, Yang Zhang, Mengdi Yan, Bin Yang, Xin Gao, Andreas C.W. Baas, Dominic T. Robson, Yuanwei Lin",
+    "source": "ScienceDirect Publication: Earth and Planetary Science Letters",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012821X26006916",
+    "title": "Editorial Board",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012821X26006916?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: January 2027<b>Source:</b> Earth and Planetary Science Letters, Volume 698Author(s):",
+    "source": "ScienceDirect Publication: Earth and Planetary Science Letters",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL125548",
+    "title": "Anthropogenic Aerosols Modulate Pre‐Monsoon Extreme Heat in South Asia",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125548?af=R",
+    "authors": [
+      "Yue Meng, \nTom Matthews, \nHassaan F. Khan"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-03",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL125422",
+    "title": "Mass Loss From the Greenland Ice Sheet in Response to Ice Shelf Collapse",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125422?af=R",
+    "authors": [
+      "Joanna Zanker, \nJan De Rydt"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-03",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL124841",
+    "title": "Measuring Tropospheric Gravity Waves Over Stratocumulus Cloud Decks",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124841?af=R",
+    "authors": [
+      "M. Ratynski, \nB. Mapes"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-03",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GC013322",
+    "title": "Tracking Thermo‐Temporal Stability of Single‐Domain and Vortex‐State Magnetite (Fe3O4) Particles Using Micromagnetic Modeling",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GC013322?af=R",
+    "authors": [
+      "U. D. Bellon, \nW. Williams, \nL. Nagy, \nA. R. Muxworthy"
+    ],
+    "summary": "Geochemistry, Geophysics, Geosystems, Volume 27, Issue 12, December 2026.",
+    "source": "Wiley: Geochemistry, Geophysics, Geosystems: Table of Contents",
+    "date": "2026-12-03",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2025GC012802",
+    "title": "A Method for Measuring and Analyzing Four‐Dimensional Flow Fields in Viscous Rayleigh‐Bénard Convection",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025GC012802?af=R",
+    "authors": [
+      "Xiyuan Bao, \nCarolina Lithgow‐Bertelloni"
+    ],
+    "summary": "Geochemistry, Geophysics, Geosystems, Volume 27, Issue 12, December 2026.",
+    "source": "Wiley: Geochemistry, Geophysics, Geosystems: Table of Contents",
+    "date": "2026-12-03",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026JB035641",
+    "title": "Asymmetric Trans‐Crustal Magmatic‐Hydrothermal System Imaged With Magnetotellurics: Ubinas Volcano, Southern Peru",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB035641?af=R",
+    "authors": [
+      "Jose‐Luis Torres, \nSvetlana Byrdina, \nHernando Tavera, \nStéphane Garambois, \nYanet Antayhua, \nGonzalo Romero‐Beltran, \nMarco Milla, \nVolker Rath, \nAudrey Taillefer, \nAlain Burgisser, \nRosa Anccasi, \nYovana Alvarez, \nLi‐Yu Kan, \nMarco Rivera, \nBeto Ccallata, \nAdolfo Inza"
+    ],
+    "summary": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "source": "Wiley: Journal of Geophysical Research: Solid Earth: Table of Contents",
+    "date": "2026-12-03",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026JB034975",
+    "title": "Cross‐Station Hypocentral Tracking of Tectonic Tremor Wavefields",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB034975?af=R",
+    "authors": [
+      "Michael Bostock, \nCharles Sammis, \nNicolas Perez Estay"
+    ],
+    "summary": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "source": "Wiley: Journal of Geophysical Research: Solid Earth: Table of Contents",
+    "date": "2026-12-03",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2025JB033599",
+    "title": "Revealing the Oceanic‐to‐Continental Transition Beneath the Sunda–Banda Arc Using Finite‐Frequency P‐Wave Tomography",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JB033599?af=R",
+    "authors": [
+      "Angga Setiyo Prayogo, \nLiang Zhao, \nSupriyanto Rohadi, \nYuantong Mao, \nXiaobing Xu, \nLei Yang, \nXin Wang, \nRahmat Triyono, \nNelly Florida Riama, \nDina Asmaul Chusniyah, \nHuaiyu Yuan"
+    ],
+    "summary": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "source": "Wiley: Journal of Geophysical Research: Solid Earth: Table of Contents",
+    "date": "2026-12-03",
+    "sent": true
+  },
+  {
     "id": "https://www.nature.com/articles/s41586-026-11476-6",
     "title": "Editorial Expression of Concern: The prolyl isomerase Pin1 reveals a mechanism to control p53 functions after genotoxic insults",
     "link": "https://www.nature.com/articles/s41586-026-11476-6",
