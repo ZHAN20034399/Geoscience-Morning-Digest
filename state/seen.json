@@ -1,5 +1,927 @@
 [
   {
+    "id": "https://www.nature.com/articles/d41586-026-03989-x",
+    "title": "What’s going on with AI and Internet encryption?",
+    "link": "https://www.nature.com/articles/d41586-026-03989-x",
+    "authors": [
+      "Benjamin Thompson",
+      "Davide Castelvecchi"
+    ],
+    "summary": "Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03989-x\">doi:10.1038/d41586-026-03989-x</a>We round-up a week that has seen rumours, a quantum code-breaking algorithm, and calls urging the migration to post-quantum cryptography.",
+    "source": "Nature",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03930-2",
+    "title": "‘Exciting times’: stem-cell treatments for heart failure show promise",
+    "link": "https://www.nature.com/articles/d41586-026-03930-2",
+    "authors": [
+      "Rachel Fieldhouse"
+    ],
+    "summary": "Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03930-2\">doi:10.1038/d41586-026-03930-2</a>Race to develop engineered tissue for damaged hearts heats up.",
+    "source": "Nature",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03959-3",
+    "title": "Why AI alone can’t end language inequality in science",
+    "link": "https://www.nature.com/articles/d41586-026-03959-3",
+    "authors": [
+      "Tatsuya Amano"
+    ],
+    "summary": "Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03959-3\">doi:10.1038/d41586-026-03959-3</a>Language support should be treated as shared scientific infrastructure, not a privilege available only to those who can afford it.",
+    "source": "Nature",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03759-9",
+    "title": "‘Academic locusts’ are swarming conference lunch tables. But are they listening to the lectures?",
+    "link": "https://www.nature.com/articles/d41586-026-03759-9",
+    "authors": [
+      "Xiaoying You"
+    ],
+    "summary": "Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03759-9\">doi:10.1038/d41586-026-03759-9</a>Sweet and savoury treats can help graduate students to feel at ease in what can be an intimidating environment, according to a Chinese social-media trend.",
+    "source": "Nature",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03976-2",
+    "title": "The super El Niño is peaking — forecasts for 2027 are ominous",
+    "link": "https://www.nature.com/articles/d41586-026-03976-2",
+    "authors": [
+      "James Dinneen"
+    ],
+    "summary": "Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03976-2\">doi:10.1038/d41586-026-03976-2</a>The heat pouring out of the Pacific Ocean is driving global average temperatures to record highs.",
+    "source": "Nature",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/sciadv.aeh0530?af=R",
+    "title": "Entanglement distillation rates exceeding the direct transmission bound",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeh0530?af=R",
+    "authors": [
+      "Farzad Ghafari, Josephine Dias, L. Krister Shalm, Varun B. Verma, Sergei Slussarenko, Timothy C. Ralph, Geoff J. Pryde"
+    ],
+    "summary": "Science Advances, Volume 12, Issue 49, December 2026. <br />",
+    "source": "AAAS: Science Advances: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/sciadv.ady5506?af=R",
+    "title": "Medial prefrontal cortex serotonin input regulates cognitive flexibility in mice",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.ady5506?af=R",
+    "authors": [
+      "Ashlea A. Morgan, Nuno D. Alves, Saige Power, Emily Boltcreed, Gregory Stevens, Edgar Garcia, Stefano Cataldi, Eduardo Ortiz, Jasper Filardo, Alessia Manganaro, Tamanna T. Yeasmin, Alexandra Mackay, Liz Rajesh, Derya Sargin, Carla Hanna, Arwa L. Adib, Annette Ziolkowski-Blake, Evelyn K. Lambe, Mark S. Ansorge"
+    ],
+    "summary": "Science Advances, Volume 12, Issue 49, December 2026. <br />",
+    "source": "AAAS: Science Advances: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/sciadv.aed1843?af=R",
+    "title": "Nanoscale interfaces suppress fatigue damage in mineralized tissues",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aed1843?af=R",
+    "authors": [
+      "Riti Sharma, Stephen Ching, Luc N. Capaldi, Kailin Chen, Xianghui Xiao, Ottman A. Tertuliano"
+    ],
+    "summary": "Science Advances, Volume 12, Issue 49, December 2026. <br />",
+    "source": "AAAS: Science Advances: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/sciadv.aed2225?af=R",
+    "title": "Intrinsically rigid polymeric membranes enhance crude oil fractionation",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aed2225?af=R",
+    "authors": [
+      "Meng Tang, Ming Yong, Liangliang Sun, Weilai Zhang, Jianxun Wu, Yuxiang Wang, Kaiqiang He, Fanmengjing Wang, Zhouyou Wang, Ze-Xian Low, Huadong Tian, Lei Xie, Yang Liu, Daliang Zhang, Yu Han, Cara M. Doherty, Durga Acharya, Qinfen Gu, Jingsheng Jia, Lijun Zhang, Guoqing Wang, Jefferson Zhe Liu, Jun Lu, Quan Shi, Xiwang Zhang, Huanting Wang, Zhikao Li"
+    ],
+    "summary": "Science Advances, Volume 12, Issue 49, December 2026. <br />",
+    "source": "AAAS: Science Advances: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/sciadv.aef2120?af=R",
+    "title": "Insight into mechanism and vulnerability from structure of endogenous human noncanonical BAF bound to nucleosome",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aef2120?af=R",
+    "authors": [
+      "Cindy Arias Pinto, Yongsheng Guan, Alice Brion, Maximilien Werderer, Camilla Forciniti, Charlotte Schnitzler, Pascal Eberling, Corinne Crucifix, Arnaud Poterszman, Patrick Schultz, Jean-Paul Concordet, Gabor Papai, Adam Ben-Shem"
+    ],
+    "summary": "Science Advances, Volume 12, Issue 49, December 2026. <br />",
+    "source": "AAAS: Science Advances: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/sciadv.aef3505?af=R",
+    "title": "Insight into stigma longevity: The impact of FERONIA-mediated signaling on papilla cell senescence",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aef3505?af=R",
+    "authors": [
+      "Kai-Mei Zhang, Yong-Jun He, Yang Zhang, Shuo Xu, Jia-Li Huang, Yi-Xing Wei, Shuai Zhang, Wei Ying, Chen Liu"
+    ],
+    "summary": "Science Advances, Volume 12, Issue 49, December 2026. <br />",
+    "source": "AAAS: Science Advances: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/sciadv.aeg1020?af=R",
+    "title": "Piezomagnetic transport in van der Waals noncoplanar antiferromagnets",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeg1020?af=R",
+    "authors": [
+      "Abdul Ahad, Miuko Tanaka, Nguyen Duy Khanh, Riku Ishioka, Aki Kitaori, Tenta Kitamura, Hao Ou, Jiang Pu, Shinichiro Seki, Toshiya Ideue"
+    ],
+    "summary": "Science Advances, Volume 12, Issue 49, December 2026. <br />",
+    "source": "AAAS: Science Advances: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/sciadv.aeg1494?af=R",
+    "title": "Room-temperature continuous-wave polariton lasing in two-dimensional tin-halide perovskites",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeg1494?af=R",
+    "authors": [
+      "Linbao Yang, Yulong Ding, Lin Xiong, Kun Yang, Yifan Zhou, Zehua He, Peichen Qin, Shihui He, Jee Yung Park, Yan Wan, Jin Zhang, Letian Dou, Shuming Bai, Qiang Shi, Jiannian Yao, Kang Wang, Yong Sheng Zhao"
+    ],
+    "summary": "Science Advances, Volume 12, Issue 49, December 2026. <br />",
+    "source": "AAAS: Science Advances: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/sciadv.aeg2420?af=R",
+    "title": "Latitude-constrained low-18O magmatism links plate motion to Earth’s hydrosphere-lithosphere cycle",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeg2420?af=R",
+    "authors": [
+      "Yu Huang, Xiao-Lei Wang, Ilya N. Bindeman, Christopher J. Spencer, Ross N. Mitchell, Zhi-Qin Xu"
+    ],
+    "summary": "Science Advances, Volume 12, Issue 49, December 2026. <br />",
+    "source": "AAAS: Science Advances: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/sciadv.aeg3832?af=R",
+    "title": "The clonal and transcriptional architecture underlying human T cell diversity and memory",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeg3832?af=R",
+    "authors": [
+      "Emilia Malvicini, Roberto Semeraro, Cecilia Adragna, Valentina Ferrari, Luca Rotta, Mariacristina Crosti, David Jarrossay, Andrea Rinaldi, Federico Mele, Serena Curti, Valeria Bevilacqua, Francesco Annunziato, Federica Sallusto, Ludovica Bruno, Ganesh E. Phad, Antonio Lanzavecchia"
+    ],
+    "summary": "Science Advances, Volume 12, Issue 49, December 2026. <br />",
+    "source": "AAAS: Science Advances: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/sciadv.aeg4713?af=R",
+    "title": "Inhibiting nucleotide metabolism boosts CD8+ T cell fitness and potentiates immunotherapy response",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeg4713?af=R",
+    "authors": [
+      "Brian G. Morreale, Andrea M. Monell, Katharine Umphred-Wilson, Han Yu, Guangwei Yuan, Yuan Luo, Catherine C. Rono, Carly R. Cardello, Lucas E. Kruse, Pamela J. Sung, Jennifer Peresie, Spencer R. Rosario, Eduardo Cortes Gomez, Jianmin Wang, Prashant K. Singh, Aftab Alam, Prasenjit Dey, AJ Robert McGray, Sharon S. Evans, David B. Sykes, Jonathan F. Lovell, Michael J. Nemeth, Scott I. Abrams"
+    ],
+    "summary": "Science Advances, Volume 12, Issue 49, December 2026. <br />",
+    "source": "AAAS: Science Advances: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/sciadv.aeh2935?af=R",
+    "title": "Autonomous epitaxial atomic-layer synthesis via real-time computer vision of electron diffraction",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeh2935?af=R",
+    "authors": [
+      "Haotong Liang, Yunlong Sun, Ryan Paxson, Chih-Yu Lee, Alex T. Hall, Zoey Warecki, John Cumings, Hideomi Koinuma, Aaron Gilad Kusne, Mikk Lippmaa, Ichiro Takeuchi"
+    ],
+    "summary": "Science Advances, Volume 12, Issue 49, December 2026. <br />",
+    "source": "AAAS: Science Advances: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/sciadv.aeh4394?af=R",
+    "title": "Bioengineered nanovesicles potentiate CAR-T therapy in myeloma via antigen reinforcement, TIGIT blockade, and STING activation",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeh4394?af=R",
+    "authors": [
+      "Zhaoyun Liu, Lu Zhang, Jingtian Zhang, Juan Mu, Xianghong Zhao, Zhiwei Wang, Jia Song, Yihao Wang, Hui Liu, Kai Ding, Rong Fu, Wen Li, Dan Ding"
+    ],
+    "summary": "Science Advances, Volume 12, Issue 49, December 2026. <br />",
+    "source": "AAAS: Science Advances: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/sciadv.aeh4545?af=R",
+    "title": "Focused ultrasound–driven fiber robot for endoluminal intervention and targeted therapy",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeh4545?af=R",
+    "authors": [
+      "Zhengkun Chen, Weiquan Wang, Mingzhen Tian, Yucheng Luo, Keke Chen, Zhichao Ma, Guang-Zhong Yang"
+    ],
+    "summary": "Science Advances, Volume 12, Issue 49, December 2026. <br />",
+    "source": "AAAS: Science Advances: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/sciadv.aeh5862?af=R",
+    "title": "A spectra-based framework for fingerprinting grain boundaries",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeh5862?af=R",
+    "authors": [
+      "Jacob P. Tavenner and Garritt J. Tucker"
+    ],
+    "summary": "Science Advances, Volume 12, Issue 49, December 2026. <br />",
+    "source": "AAAS: Science Advances: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/sciadv.aeh6184?af=R",
+    "title": "Paleoproterozoic continental breakup triggered REE-rich Mt. Weld carbonatite magmatism",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeh6184?af=R",
+    "authors": [
+      "Arthur O. Vicentini, Denis Fougerouse, Uwe Kirscher, Hugo K. H. Olierook, Axel K. Schmitt, Dawid Szymanowski, Bruno V. Ribeiro, Luc S. Doucet, Peter D. Kinny, Anderson M. Santos, Artur P. Deditius"
+    ],
+    "summary": "Science Advances, Volume 12, Issue 49, December 2026. <br />",
+    "source": "AAAS: Science Advances: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/sciadv.aeh6502?af=R",
+    "title": "Differential requirements of predicted hMIC60 domains for MICOS assembly and mitochondrial function",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeh6502?af=R",
+    "authors": [
+      "Stephanie M. Rockfield, Krishnan Venkataraman, Chih-Hsuan Wu, Randall Wakefield, Alan Wu, Amit Budhraja, Ricardo Rodriguez-Enriquez, Ali Khalighifar, Camenzind G. Robinson, Cai Li, Alexandre F. Carisey, Joseph T. Opferman"
+    ],
+    "summary": "Science Advances, Volume 12, Issue 49, December 2026. <br />",
+    "source": "AAAS: Science Advances: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/sciadv.aeh9672?af=R",
+    "title": "Extracellular vesicles enable circRNA delivery via in situ biogenesis and sorting",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeh9672?af=R",
+    "authors": [
+      "Minchao Li, Yuxuan Pan, Mingting Cui, Junyao Deng, Fei Wang, Lanya Li, Rui Zhang, Caijun Sun, Zhenhua Li"
+    ],
+    "summary": "Science Advances, Volume 12, Issue 49, December 2026. <br />",
+    "source": "AAAS: Science Advances: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/sciadv.aei2100?af=R",
+    "title": "Depth-dependent root exudation strategy for bedrock phosphorus acquisition and uplift by sagebrush",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aei2100?af=R",
+    "authors": [
+      "Langlang Li, Nathalie Munoz Munoz, Dusan Velickovic, Jesse B. Trejo, Sharon E. Bone, Wenming Dong, Markus Bill, Yiming Zhang, Patrick Sorensen, Yarong Qi, Zhao Hao, Ulas Karaoz, John N. Christensen, Abigail Moreno-Pedraza, Marija Velickovic, Amanda Henderson, Curtis Beutler, Nicholas J. Bouskill, Kenneth H. Williams, Eoin L. Brodie, Benjamin Gilbert"
+    ],
+    "summary": "Science Advances, Volume 12, Issue 49, December 2026. <br />",
+    "source": "AAAS: Science Advances: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/sciadv.aei4547?af=R",
+    "title": "Aqueous anodic chemistry for alkaline vanadate redox flow batteries",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aei4547?af=R",
+    "authors": [
+      "Hongrun Jin, Wanhai Zhou, Chuankun Jia, Chao Ye, Xinran Li, Yanyan Zhang, Yutong Feng, Jinchi Li, Gaoyang Li, Zhihao Sun, Xiaoyu Yu, Junwei Zhang, Tengsheng Zhang, Shixiang Ding, Xia Wang, Lipeng Wang, Yucai Wu, Ningyu Wu, Hongpeng Li, Xin Liu, Chenyan Ma, Wei Li, Hong Jin Fan, Xiaodong Chen, Dongliang Chao, Dongyuan Zhao"
+    ],
+    "summary": "Science Advances, Volume 12, Issue 49, December 2026. <br />",
+    "source": "AAAS: Science Advances: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/sciadv.aei4817?af=R",
+    "title": "UV durability in perovskite solar cells via charge transfer from embedded inorganic phase",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aei4817?af=R",
+    "authors": [
+      "Duong Nguyen Minh, Margherita Taddei, Steven P. Harvey, Kelly Schutt, Nicholas P. Irvin, Tianran Liu, Robert Witteck, Steven C. Hayden, Fengjiu Yang, Chun-Sheng Jiang, Xinwen Zhang, Md Azimul Haque, Michael Owen-Bellini, Laura T. Schelhas, Matthew C. Beard, Joseph M. Luther"
+    ],
+    "summary": "Science Advances, Volume 12, Issue 49, December 2026. <br />",
+    "source": "AAAS: Science Advances: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/sciadv.aei5386?af=R",
+    "title": "Giant spontaneous Kerr effect and its self-doping dependence in altermagnetic MnTe",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aei5386?af=R",
+    "authors": [
+      "Weitung Yang, Choongjae Won, Cory D. Cress, Weihang Lu, Xiaochen Fang, Shelby Fields, Nicholas Combs, Shaofeng Han, Marshall Zachary Franklin, Steven P. Bennett, Sang-Wook Cheong, Jing Xia"
+    ],
+    "summary": "Science Advances, Volume 12, Issue 49, December 2026. <br />",
+    "source": "AAAS: Science Advances: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/sciadv.aei5702?af=R",
+    "title": "Revealing overlooked electrostatic interactions in polyamide nanofiltration membranes at ultrahigh salinity",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aei5702?af=R",
+    "authors": [
+      "Yuanmiaoliang Chen, Jishan Wu, Liting Pan, Xinlin Wang, Jacob B. Goodman, Jinlong He, Zhangxin Wang, Menachem Elimelech"
+    ],
+    "summary": "Science Advances, Volume 12, Issue 49, December 2026. <br />",
+    "source": "AAAS: Science Advances: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/sciadv.aei6092?af=R",
+    "title": "Interfacial engineering boosts ionic conductivity of biphasic polyelectrolyte elastomer by 5 × 105 times",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aei6092?af=R",
+    "authors": [
+      "Junli Shi, Xingxing Chen, Zhibin Li, Bojian Zhou, Jia Song, Yingkun Shi, Hanxin Wang, Chuan Fei Guo"
+    ],
+    "summary": "Science Advances, Volume 12, Issue 49, December 2026. <br />",
+    "source": "AAAS: Science Advances: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/sciadv.aej3160?af=R",
+    "title": "Nanosecond magnetic dynamics–enabled integration of neuron and dendrite functions in single VC-MTJ device for spiking neural networks",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aej3160?af=R",
+    "authors": [
+      "Puyang Huang, Qingyuan Shu, Hanyu Wang, Xinrui Wu, Zheng Zhu, Vinod Kurian Jacob, Yang Cheng, Di Wu, Sudhakar Pamarti, Shan X. Wang, Kang L. Wang"
+    ],
+    "summary": "Science Advances, Volume 12, Issue 49, December 2026. <br />",
+    "source": "AAAS: Science Advances: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/sciadv.aej6790?af=R",
+    "title": "A structure-trace framework for identifying neuromorphic computing advantages",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aej6790?af=R",
+    "authors": [
+      "James B. Aimone"
+    ],
+    "summary": "Science Advances, Volume 12, Issue 49, December 2026. <br />",
+    "source": "AAAS: Science Advances: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/sciadv.aem1977?af=R",
+    "title": "Wind-driven abiotic piezocatalytic CO2 conversion on desert sands",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aem1977?af=R",
+    "authors": [
+      "Jiaqing He, Feng Gao, Wanting Bu, Xiaoci Liang, Mingge Jin, Chunzhen Yang, Chuan Liu, Yang Chai, Mengye Wang"
+    ],
+    "summary": "Science Advances, Volume 12, Issue 49, December 2026. <br />",
+    "source": "AAAS: Science Advances: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/sciadv.aec1947?af=R",
+    "title": "Spin liquids in spin-1 pyrochlore magnets: Nematic Coulomb phase, intrinsic spin glass, and its realization in NaCaNi2F7",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aec1947?af=R",
+    "authors": [
+      "Rico Pohle and Nic Shannon"
+    ],
+    "summary": "Science Advances, Volume 12, Issue 49, December 2026. <br />",
+    "source": "AAAS: Science Advances: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/sciadv.aed8045?af=R",
+    "title": "Circuit compression for 2D quantum dynamics",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aed8045?af=R",
+    "authors": [
+      "Matteo D’Anna, Yuxuan Zhang, Roeland Wiersema, Manuel S. Rudolph, Juan Carrasquilla"
+    ],
+    "summary": "Science Advances, Volume 12, Issue 49, December 2026. <br />",
+    "source": "AAAS: Science Advances: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/sciadv.aee1203?af=R",
+    "title": "Bathymetric slope and tidal prism drive sediment loss in coastal bays under sea-level rise",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aee1203?af=R",
+    "authors": [
+      ", Yiyang Xu, Carmine Donatelli, Sergio Fagherazzi"
+    ],
+    "summary": "Science Advances, Volume 12, Issue 49, December 2026. <br />",
+    "source": "AAAS: Science Advances: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/sciadv.aej0992?af=R",
+    "title": "Anticipatory discovery of entry inhibitors against emerging viruses guided by viral phylogeny",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aej0992?af=R",
+    "authors": [
+      "Rodrigo Arce, Iván Andreu-Moreno, Jérémy Dufloo, Rafael Sanjuán"
+    ],
+    "summary": "Science Advances, Volume 12, Issue 49, December 2026. <br />",
+    "source": "AAAS: Science Advances: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/sciadv.aej2284?af=R",
+    "title": "Torque-optimized body morphing enables rapid surface to underwater diving in whirligig beetles",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aej2284?af=R",
+    "authors": [
+      "Yukun Sun, Emily Palmer, Lirong Xiang, Jena Shields, Aaron Quan, Sunghwan Jung, Chris Roh"
+    ],
+    "summary": "Science Advances, Volume 12, Issue 49, December 2026. <br />",
+    "source": "AAAS: Science Advances: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/sciadv.aei4559?af=R",
+    "title": "Autoreactive T cell engagers: A precision immunotherapy for antigen-specific elimination of pathogenic T cells in type 1 diabetes",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aei4559?af=R",
+    "authors": [
+      "Pengju Yao, Xiaowen Li, Dong Sun, Chenxi Cheng, Jie Wang, Zhaoming Ma, Ying Tian, Juanhua He, Siyuan Gong, Xunzi Guo, Yingxiu Kang, Danli Xie, Chao Zheng, Shuguang Tan"
+    ],
+    "summary": "Science Advances, Volume 12, Issue 49, December 2026. <br />",
+    "source": "AAAS: Science Advances: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/sciadv.aej0510?af=R",
+    "title": "Subcellularly compartmentalized tau tubulin kinase signaling at the axon initial segment",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aej0510?af=R",
+    "authors": [
+      "Andrew P. Anderson, Hongyan Ma, Sanghyun Kim, Jessye Trefny, Allison J. Melton, Alexander B. Saltzman, Anna Malovannaya, Matthew N. Rasband, Yudong Gao"
+    ],
+    "summary": "Science Advances, Volume 12, Issue 49, December 2026. <br />",
+    "source": "AAAS: Science Advances: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/sciadv.aek4545?af=R",
+    "title": "Morphing flight beyond miniature drones",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aek4545?af=R",
+    "authors": [
+      "Xinghua Zhou, Rui Huang, Zimin Fan, Haiyan Hu"
+    ],
+    "summary": "Science Advances, Volume 12, Issue 49, December 2026. <br />",
+    "source": "AAAS: Science Advances: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/sciadv.aed4947?af=R",
+    "title": "Nicotinic signaling drives silent synapse maturation in the developing prefrontal cortex",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aed4947?af=R",
+    "authors": [
+      "Luis E. Gomez Wulschner, Victoria M. Hoelscher, Won Chan Oh"
+    ],
+    "summary": "Science Advances, Volume 12, Issue 49, December 2026. <br />",
+    "source": "AAAS: Science Advances: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/sciadv.aee7174?af=R",
+    "title": "Extracellular ATP/P2X7R signaling drives early neuroinflammation and neuronal hyperexcitability in an Alzheimer’s disease mouse model",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aee7174?af=R",
+    "authors": [
+      "Nikita Arnst, Martina Bedetta, Nelly Redolfi, Simonetta Falzoni, Neha Kachappilly, Mario Tarantini, Emy Basso, Anna Lisa Giuliani, Dorianna Sandonà, Francesco Di Virgilio, \t\n\tAnnamaria Lia, Elisa Greotti, Paola Pizzo"
+    ],
+    "summary": "Science Advances, Volume 12, Issue 49, December 2026. <br />",
+    "source": "AAAS: Science Advances: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/sciadv.aeo1241?af=R",
+    "title": "Erratum for the Research Article “Digintel metasurface of extensive reprogrammable morphing”",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeo1241?af=R",
+    "authors": [],
+    "summary": "Science Advances, Volume 12, Issue 49, December 2026. <br />",
+    "source": "AAAS: Science Advances: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/sciadv.aeo1567?af=R",
+    "title": "Erratum for the Research Article “Trade-offs in mechanical performance influence the diversity of fangs, stingers, and spines”",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeo1567?af=R",
+    "authors": [],
+    "summary": "Science Advances, Volume 12, Issue 49, December 2026. <br />",
+    "source": "AAAS: Science Advances: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/sciadv.aeo0248?af=R",
+    "title": "Erratum for the Research Article “An antiswelling biodegradable hydrogel reshapes electro-microenvironment to drive endogenous neuroregeneration after brain defect”",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeo0248?af=R",
+    "authors": [],
+    "summary": "Science Advances, Volume 12, Issue 49, December 2026. <br />",
+    "source": "AAAS: Science Advances: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/sciadv.aeo0947?af=R",
+    "title": "Erratum for the Research Article “A decline in skeletal muscle NOX4 abrogates exercise-induced adaptive homeostasis and exacerbates biological aging”",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeo0947?af=R",
+    "authors": [],
+    "summary": "Science Advances, Volume 12, Issue 49, December 2026. <br />",
+    "source": "AAAS: Science Advances: Table of Contents",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41561-026-02144-5",
+    "title": "The decarbonizing challenge of ice core science",
+    "link": "https://www.nature.com/articles/s41561-026-02144-5",
+    "authors": [
+      "Alexis Lamothe",
+      "Pete Akers",
+      "Sandra Camara-Brugger",
+      "Rahul Dey",
+      "Romilly Harris Stuart",
+      "Carla Huber",
+      "Sarah Jackson",
+      "Kanon Kino",
+      "Etienne Legrain",
+      "Julia Marks-Peterson",
+      "Michaela Mühl",
+      "Delia Segato",
+      "Nicolas Stoll",
+      "Holly Winton",
+      "Alexandra Zuhr",
+      "Mathieu Casado"
+    ],
+    "summary": "Nature Geoscience, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/s41561-026-02144-5\">doi:10.1038/s41561-026-02144-5</a>Ice cores provide valuable insights into Earth’s past climate, although the fieldwork and laboratory work required to support this research have a substantial carbon footprint. The ice core research community has both an opportunity and a responsibility to help to pioneer more sustainable research practices.",
+    "source": "Nature Geoscience",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41561-026-02154-3",
+    "title": "Chromite: from mantle to metal",
+    "link": "https://www.nature.com/articles/s41561-026-02154-3",
+    "authors": [
+      "Pengjie Cai",
+      "Dongyang Lian",
+      "Huichao Rui"
+    ],
+    "summary": "Nature Geoscience, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/s41561-026-02154-3\">doi:10.1038/s41561-026-02154-3</a>Chromite is a rare mantle-derived mineral that underpins the world’s chromium industry. Dongyang Lian outlines how chromite deposits form and explains some of chromium’s ubiquity in modern manufacturing.",
+    "source": "Nature Geoscience",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41561-026-02165-0",
+    "title": "What it takes to deoxygenate the ocean",
+    "link": "https://www.nature.com/articles/s41561-026-02165-0",
+    "authors": [],
+    "summary": "Nature Geoscience, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/s41561-026-02165-0\">doi:10.1038/s41561-026-02165-0</a>Anthropogenic climate change is leading to an overall decline in dissolved oxygen in the ocean. Episodes of deoxygenation through Earth history reveal the biological and physical processes that dictate the pace and spatial patterns of marine oxygen variability.",
+    "source": "Nature Geoscience",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79950-3",
+    "title": "Metasurface-empowered polarization LiDAR for multi-dimensional perception",
+    "link": "https://www.nature.com/articles/s41467-026-79950-3",
+    "authors": [
+      "Jitao Ji",
+      "Junyi Wang",
+      "Chengting Shen",
+      "Chen Wang",
+      "Zhizhang Wang",
+      "Xueyun Li",
+      "Jiacheng Sun",
+      "Zhenxing Sun",
+      "Kelan Chen",
+      "Xian Long",
+      "Yuxin Ma",
+      "Xiangfei Chen",
+      "Weiji He",
+      "Shining Zhu",
+      "Tao Li"
+    ],
+    "summary": "Nature Communications, Published online: 05 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-79950-3\">doi:10.1038/s41467-026-79950-3</a>A metasurface-integrated polarization FMCW LiDAR simultaneously measures distance, velocity, and full-Stokes polarization information, enabling multidimensional perception and distinguishing real objects from virtual images.",
+    "source": "Nature Communications",
+    "date": "2026-12-05",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80175-7",
+    "title": "Heterogeneous oxygen intermediate coupling mechanism enables long-term seawater electrolysis",
+    "link": "https://www.nature.com/articles/s41467-026-80175-7",
+    "authors": [
+      "Li Shao",
+      "Qitong Ye",
+      "Tongzhou Wang",
+      "Xiaokun Sheng",
+      "Yipu Liu",
+      "Lei Shi",
+      "Jihong Li",
+      "Xiaopeng Han",
+      "Yida Deng"
+    ],
+    "summary": "Nature Communications, Published online: 05 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80175-7\">doi:10.1038/s41467-026-80175-7</a>Seawater electrolysis is limited by slow oxygen evolution and chloride corrosion. Here, the authors report a spin-state engineering strategy in cobalt oxides that suppresses chloride adsorption, enabling efficient and durable seawater electrolysis.",
+    "source": "Nature Communications",
+    "date": "2026-12-05",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-78737-w",
+    "title": "Axonal biomechanics regulates interstitial fluid and solute transport in brain white matter",
+    "link": "https://www.nature.com/articles/s41467-026-78737-w",
+    "authors": [
+      "Tian Yuan",
+      "Nicolò Pecco",
+      "Wenbo Zhan",
+      "Valentina Pieri",
+      "Stefano Galvan",
+      "Riccardo Secoli",
+      "Marco Riva",
+      "Lorenzo Bello",
+      "Andrea Falini",
+      "Ferdinando Rodriguez y. Baena",
+      "Antonella Castellano",
+      "Daniele Dini"
+    ],
+    "summary": "Nature Communications, Published online: 05 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-78737-w\">doi:10.1038/s41467-026-78737-w</a>How cellular-scale fluid-axon interactions shape fluid transport in the brain remains unclear. Here the authors show that axonal mechanics regulate white matter transport across scales and enable accurate in vivo prediction of the injected tracers.",
+    "source": "Nature Communications",
+    "date": "2026-12-05",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80070-1",
+    "title": "DNA residence time sets an upper size limit for Wadjet plasmid restriction",
+    "link": "https://www.nature.com/articles/s41467-026-80070-1",
+    "authors": [
+      "Hon Wing Liu",
+      "Biswajit Pradhan",
+      "Florian Roisné-Hamelin",
+      "Roel Oldenkamp",
+      "Rachel Hope",
+      "Alice Deshayes",
+      "Ophélie J. Gosselin",
+      "Andrea Vettiger",
+      "Eugene Kim",
+      "Stephan Gruber"
+    ],
+    "summary": "Nature Communications, Published online: 05 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80070-1\">doi:10.1038/s41467-026-80070-1</a>A bacterial defence system, known as ‘Wadjet’, scans and cleaves small circular DNAs such as plasmids. Here, Liu et al. show that limited DNA residence time sets the target-size range for plasmid restriction while protecting the host chromosome from being targeted.",
+    "source": "Nature Communications",
+    "date": "2026-12-05",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79831-9",
+    "title": "Large and strain-free perovskite wafers for low-dose and high-resolution CT imaging",
+    "link": "https://www.nature.com/articles/s41467-026-79831-9",
+    "authors": [
+      "Jinghui Han",
+      "Yuhong He",
+      "Xiangyu Ou",
+      "Mingbian Li",
+      "Chenglong Li",
+      "Haijing Hu",
+      "Weijun Li",
+      "Chao Wang",
+      "Guodong Xue",
+      "Hu Huang",
+      "Kaihui Liu",
+      "Feng Gao",
+      "Haotong Wei"
+    ],
+    "summary": "Nature Communications, Published online: 05 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-79831-9\">doi:10.1038/s41467-026-79831-9</a>Halide perovskites could enable next-generation X-ray detectors, but producing high-quality, strain-free wafers remains difficult. Han et al. used ultrasonic spray coating to create scalable wafers and integrated them with a transistor array for low-dose, high-resolution imaging.",
+    "source": "Nature Communications",
+    "date": "2026-12-05",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79724-x",
+    "title": "Diel rhythms shape marine viral community structure and activity across the host domains of life",
+    "link": "https://www.nature.com/articles/s41467-026-79724-x",
+    "authors": [
+      "Muhammad Zain Ul Arifeen",
+      "Songze Chen",
+      "Xiaomeng Wang",
+      "Shuaishuai Xu",
+      "Jianchang Tao",
+      "Yanlin Zhao",
+      "Chuanlun Zhang",
+      "Claudia Steglich",
+      "Shengwei Hou"
+    ],
+    "summary": "Nature Communications, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-79724-x\">doi:10.1038/s41467-026-79724-x</a>In this study, conducting a three-day meta-omics study in a marine bay, the authors reveal rhythmic viral activity including diel expression of viral auxiliary genes across host domains, from bacteria and archaea to protists, suggesting synchronization of viruses with environmental cues.",
+    "source": "Nature Communications",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.pnas.org/doi/abs/10.1073/pnas.2614874123?af=R",
+    "title": "Contrasting skewness and fattening of meander bends in alluvial and bedrock rivers: A wavelet-based analysis",
+    "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2614874123?af=R",
+    "authors": [
+      "Muhammad AsgharTakuya InoueGary Parkerahttps://ror.org/03t78wx29Graduate School of Advanced Science and Engineering, Civil and Environmental Engineering Program, Hiroshima University, Higashi-Hiroshima, Hiroshima 739-8527, Japanbhttps://ror.org/046fm7598Graduate School of Science and Technology, Civil and Environmental Engineering Program, Gunma University, Kiryu, Gunma 376-8515, Japanchttps://ror.org/047426m28Department of Civil and Environmental Engineering, University of Illinois, Urbana, IL 61801"
+    ],
+    "summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 49, December 2026. <br />SignificanceMeandering rivers are commonly understood as self-organizing systems in which channel curvature drives secondary flow, concentrates shear stress along outer banks, and promotes lateral migration in sediment-rich floodplains. However, sinuous ...",
+    "source": "Proceedings of the National Academy of Sciences: Earth, Atmospheric, and Planetary Sciences",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/msa/ammin/article/111/12/1989/800767/Unlocking-the-magmatic-origin-of-quartz-in",
+    "title": "Unlocking the magmatic origin of quartz in carbonatite via melt-rock interaction: Evidence from quartz Si-O isotopes and trace elements of the Lizhuang deposit, SW China",
+    "link": "https://pubs.geoscienceworld.org/msa/ammin/article/111/12/1989/800767/Unlocking-the-magmatic-origin-of-quartz-in",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>Carbonatites, the most silica-poor igneous rocks, host the world’s most significant rare earth element (REE) resources, but the occurrence of quartz within silica-depleted carbonatites poses a long-standing petrological enigma. To constrain the origin of quartz and advance the understanding of mineral assemblage evolution and REE mineralization in carbonatites, this study includes systematic in situ Si-O isotope and trace element analyses of quartz in the Lizhuang deposit of the Mianning-Dechang REE Belt, SW China. The results show that quartz in carbonatite coexists with antiskarn minerals and exhibits magmatic co-crystallization textures with primary calcite, showing significant Si isotopic fractionation relative to the syenite. Thermodynamic modeling and Ti-in-quartz thermometry indicate that this carbonatite-hosted quartz crystallized under relatively high temperature (∼650 °C) and high pressure (0.64–1.0 GPa). These findings indicate that quartz formation was linked to alkali metasomatism driven by high-temperature carbonatitic melts. Subsequent Rayleigh fractionation modeling reveals that ∼30% CO<sub>2</sub> degassing, coupled with the fractional removal of up to 90% of the dissolved Si budget via the crystallization of quartz and coexisting silicates, can account for the observed Si and O isotopic variations. Therefore, we propose that massive Si influx, decarbonation-induced transient overpressure (evidenced by brecciation), and severe alkali depletion during metasomatism triggered local silica oversaturation. These processes collectively created the unique conditions for quartz crystallization within primary silica-undersaturated carbonatites. Chemical perturbations in the melt driven by carbonatite melt-syenite reactions, along with the subsequent re-equilibration, are probably the triggers for REE mineralization.</span>",
+    "source": "American Mineralogist Current Issue",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/msa/ammin/article/111/12/2060/800763/Most-nakhlite-martian-meteorites-were-magmas-not",
+    "title": "“Most nakhlite martian meteorites were magmas, not crystal cumulates”—Reply",
+    "link": "https://pubs.geoscienceworld.org/msa/ammin/article/111/12/2060/800763/Most-nakhlite-martian-meteorites-were-magmas-not",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\">Treiman (<a class=\"reflinks\" href=\"https://pubs.geoscienceworld.org/rss/site_119/60.xml#r23\">2026</a>) proposed that all but three of the nakhlite martian meteorites represent magma compositions, products of varying degrees of partial melting of pyroxene-rich martian mantle. This hypothesis is alternative to the broadly accepted model of nakhlite genesis—that they are igneous cumulates, magmatic “sediments” of augite crystals in their parent melts (<a class=\"reflinks\" href=\"https://pubs.geoscienceworld.org/rss/site_119/60.xml#r22\">Treiman 2005</a>; <a class=\"reflinks\" href=\"https://pubs.geoscienceworld.org/rss/site_119/60.xml#r24\">Udry and Day 2018</a>). I am pleased to respond to Day (<a class=\"reflinks\" href=\"https://pubs.geoscienceworld.org/rss/site_119/60.xml#r4\">2026</a>)’s defense of the standard model, and thank Dr. Day and his colleagues for their extensive, self-consistent chemical analyses of nakhlite meteorites (<a class=\"reflinks\" href=\"https://pubs.geoscienceworld.org/rss/site_119/60.xml#r16\">Ramsey et al. 2024</a>; <a class=\"reflinks\" href=\"https://pubs.geoscienceworld.org/rss/site_119/60.xml#r24\">Udry and Day 2018</a>). Without that data, Treiman (<a class=\"reflinks\" href=\"https://pubs.geoscienceworld.org/rss/site_119/60.xml#r23\">2026</a>) would have been impossible.</span>",
+    "source": "American Mineralogist Current Issue",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/msa/ammin/article/111/12/2064/800762/Acceptance-of-the-Dana-Medal-of-the-Mineralogical",
+    "title": "Acceptance of the Dana Medal of the Mineralogical Society of America for 2025",
+    "link": "https://pubs.geoscienceworld.org/msa/ammin/article/111/12/2064/800762/Acceptance-of-the-Dana-Medal-of-the-Mineralogical",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\">Thank you so much, Shaunna, for saying all of those wonderful things about me and my career and for leading my nomination. Because I am a furloughed federal employee, I didn’t think I would come to GSA at all, but at the last minute, I decided to come as a private citizen, rather than a NASA employee, just for this lunch and to see friends and colleagues, because this is such an honor, and this community has been so supportive of me and my research. I am deeply humbled and profoundly grateful to accept the Dana Medal. Since learning I was the Dana Medal recipient, I’ve had some imposter syndrome feelings because I work with so many outstanding scientists on different projects that none of my research feels like it is truly mine alone. And so, while this recognition is a tremendous personal honor, it also reflects the collaborative spirit and collective achievement of a lot of scientists who have supported my journey and research.</span>",
+    "source": "American Mineralogist Current Issue",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/msa/ammin/article/111/12/2063/800760/Presentation-of-the-2025-Dana-Medal-of-the",
+    "title": "Presentation of the 2025 Dana Medal of the Mineralogical Society of America to Elizabeth B. Rampe",
+    "link": "https://pubs.geoscienceworld.org/msa/ammin/article/111/12/2063/800760/Presentation-of-the-2025-Dana-Medal-of-the",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\">Dr. Elizabeth Rampe, Exploration Mission Scientist in the Astromaterials Research and Exploration Science (ARES) Division at NASA Johnson Space Center, is an internationally recognized pioneer in mineralogical investigations of Mars. Her leadership in mission-based mineralogy, detailed laboratory synthesis and experimentation, remote sensing analyses, and trailblazing fieldwork has led to exceptional contributions in Earth and planetary mineralogy and has greatly shaped our understanding of Mars’s complex history. Dr. Rampe’s dedication to excellence in these many facets of scientific exploration embodies the pioneering spirit of James Dwight Dana, and she stands as a beacon within the MSA community.</span>",
+    "source": "American Mineralogist Current Issue",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/msa/ammin/article/111/12/2066/800759/Book-Review",
+    "title": "Book Review",
+    "link": "https://pubs.geoscienceworld.org/msa/ammin/article/111/12/2066/800759/Book-Review",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"></span>",
+    "source": "American Mineralogist Current Issue",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/msa/ammin/article/111/12/2058/800756/Discussion-of-Most-nakhlite-martian-meteorites",
+    "title": "Discussion of “Most nakhlite martian meteorites were magmas, not crystal cumulates” Treiman (2026)",
+    "link": "https://pubs.geoscienceworld.org/msa/ammin/article/111/12/2058/800756/Discussion-of-Most-nakhlite-martian-meteorites",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\">It has been argued that nakhlite meteorites represent magma compositions based on published bulk-rock incompatible trace element data (<a class=\"reflinks\" href=\"https://pubs.geoscienceworld.org/rss/site_119/60.xml#r15\">Treiman 2026</a>). Using the full range of compatible and incompatible trace element data, this claim is invalidated. The origin of nakhlites as cumulates is consistent with their cogenetic origin with dunite chassignite meteorites and explains variable crustal contamination evident from stable and radiogenic isotopes. The origin of nakhlites as cumulates is consistent with incompatible trace element enrichment within intercumulus melts.</span>",
+    "source": "American Mineralogist Current Issue",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/msa/ammin/article/111/12/1944/800755/Machine-learning-based-classification-of-granite",
+    "title": "Machine learning-based classification of granite-hosted tin fertility from zircon trace element signatures",
+    "link": "https://pubs.geoscienceworld.org/msa/ammin/article/111/12/1944/800755/Machine-learning-based-classification-of-granite",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>Most tin (Sn) deposits globally are associated with granitic intrusions, yet reliably identifying Sn-fertile granites remains a persistent challenge, hindering exploration efforts. This study integrates zircon trace element geochemistry with machine learning to construct robust classification models for evaluating the Sn mineralization potential of granites. We compiled a global dataset comprising 2281 zircon analyses from fertile granites and 4710 analyses from barren granites. After systematic data preprocessing, two machine learning algorithms, Random Forest (RF) and Extreme Gradient Boosting (XGBoost), were applied to construct predictive models. In terms of granite identification, the XGBoost model achieved a recall of 0.93 and an F1-score of 0.94 for fertile granites, and 0.99 and 0.98 for barren granites, respectively. By comparison, the RF model yielded a recall of 0.92 and an F1-score of 0.82 for fertile granites, along with 0.89 and 0.93 for barren granites. Overall, the XGBoost model outperforms RF in comprehensive performance and predictive stability for distinguishing Sn-fertile from barren granites. SHapley Additive exPlanations (SHAP) analysis identified P, Nb/Ta, HREE/LREE, ΔFMQ, and Hf as the most influential features contributing to the performance of both models. These parameters characterize the intense magmatic fractional crystallization and reduced magmatic oxygen fugacity of the magmatic system, both of which are widely acknowledged as key controlling factors in the formation of granite-related tin deposits. Blind tests based on granites from the Tengchong block, Baoshan block, and Lincang batholith in western Yunnan demonstrated that the XGBoost model had strong predictive performance and robust generalization ability. The prediction results suggest that Late Cretaceous–Paleogene granites in the Tengchong and Baoshan blocks are characterized by high-Sn fertility, whereas most Triassic granites in western Yunnan have low mineralization potential. These findings highlight the value of combining zircon geochemistry with machine learning to establish a data-driven, interpretable, and transferable framework for evaluating granite Sn fertility, thereby providing a practical tool for regional tin exploration and resource assessment.</span>",
+    "source": "American Mineralogist Current Issue",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/msa/ammin/article/111/12/1901/800754/Polymorphism-and-the-hydrogen-bond-Insights-from",
+    "title": "Polymorphism and the hydrogen bond: Insights from single-crystal neutron diffraction",
+    "link": "https://pubs.geoscienceworld.org/msa/ammin/article/111/12/1901/800754/Polymorphism-and-the-hydrogen-bond-Insights-from",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\">The study of hydrogen in Earth and planetary materials remains as vibrant today as it was more than a century ago, when the concept of the hydrogen bond was proposed (<a class=\"reflinks\" href=\"https://pubs.geoscienceworld.org/rss/site_119/60.xml#r8\">Latimer and Rodebush 1920</a>), followed, a few years later, by the proposal of the Bernal–Fowler (ice) rules (<a class=\"reflinks\" href=\"https://pubs.geoscienceworld.org/rss/site_119/60.xml#r1\">Bernal and Fowler 1933</a>). These concepts govern how water molecules and hydroxyl groups are incorporated into solids and, in turn, how they influence the material’s physical and chemical properties. Moreover, hydrogen, even in trace amounts, can substantially modify the structure, stability, and properties of minerals under the various pressure–temperature conditions in Earth’s crust and mantle.</span>",
+    "source": "American Mineralogist Current Issue",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/msa/ammin/article/111/12/1903/733828/Scandium-mineralogy-of-the-Bayan-Obo-deposit-North",
+    "title": "Scandium mineralogy of the Bayan Obo deposit, North China: Tracing magmatic to hydrothermal enrichment pathways",
+    "link": "https://pubs.geoscienceworld.org/msa/ammin/article/111/12/1903/733828/Scandium-mineralogy-of-the-Bayan-Obo-deposit-North",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>As a rare metal essential for aerospace and clean energy technologies, scandium (Sc) has a low abundance and dispersed occurrence in the Earth’s crust. The Bayan Obo carbonatite-hosted deposit, the world’s largest rare earth element (REE) deposit, hosts a significant Sc resource distributed across distinct types of Fe-Nb-REE ore, primarily disseminated, banded, massive, and vein-type ores. Previous studies attributed Sc enrichment at Bayan Obo dominantly to hydrothermal processes, as <span style=\"font-style: italic;\">direct</span> mineralogical evidence for magmatic-stage enrichment remained elusive. This study integrates whole-rock geochemistry, mineralogical characterization, and Th-Pb isotopic dating of these types of ore to unravel Sc speciation and enrichment mechanisms during magmatic to hydrothermal stages. Results demonstrate that Sc is primarily hosted in magmatic Sc-rich columbite-(Fe) and ixiolite (max. 22.59 wt% Sc<sub>2</sub>O<sub>3</sub>) and aegirine (max. 2.46 wt% Sc<sub>2</sub>O<sub>3</sub>), while hydrothermal processes generated thortveitite (max. 50.76 wt% Sc<sub>2</sub>O<sub>3</sub>) in fluorite-banded ores. Moreover, metasomatism associated with F-bearing fluids facilitated Sc enrichment in secondary aegirine-jervisite assemblages and altered columbite-(Fe). Late-stage vein-type mineralization incorporates minor Sc (∼1 wt% Sc<sub>2</sub>O<sub>3</sub>) in magnesio-arfvedsonite, chevkinite-(Ce), and samarskite-(Y). We propose a two-stage Sc mineralization model, where initial magmatic fractionation partitioned Sc into Nb-Fe oxides and primary aegirine, followed by the hydrothermal remobilization of Sc into discrete silicate phases at ca. 421 Ma. This work systematically establishes the foundational role of magmatism in Sc enrichment within carbonatite-hosted deposits. The genetic framework advances global understanding of Sc mineralizing processes in carbonatite-hosted deposits, providing a refined basis for exploration targeting in similar systems.</span>",
+    "source": "American Mineralogist Current Issue",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/msa/ammin/article/111/12/1960/732529/Numerical-modeling-of-rare-earth-elements-in",
+    "title": "Numerical modeling of rare earth elements in fluorite: A monitor for REE mineralization in magmatic-hydrothermal systems",
+    "link": "https://pubs.geoscienceworld.org/msa/ammin/article/111/12/1960/732529/Numerical-modeling-of-rare-earth-elements-in",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>Fluorite, a common gangue mineral in magmatic-hydrothermal ore systems and often a major component of rare earth element (REE) deposits, provides valuable insights into melt and fluid evolution as well as mineralization processes. This study investigates REE distributions within fluorite in the Bayan Obo deposit, Inner Mongolia, China, the world’s largest known REE resource. Combining field observations, petrographic analysis, high-resolution geochemistry (TESCAN integrated mineral analysis, cathodoluminescence imaging, and laser ablation inductively coupled-plasma mass spectrometry) with numerical modeling (lattice strain and REE fractionation models), we classify fluorite into five mineralization stages and seven ore types. Stage I fluorite is observed in dolomite-, magnetite-, and aegirine-type ores, and is followed by Stage II fluorite in richterite-biotite-type ore. Stage III fluorite is found in fluorite-REE vein-type ore; Stage IV is a late dark fluorite in veins; and Stage V consists of fluorite from quartz-fluorite vein assemblages. Modeling results indicate that REE patterns in fluorite are influenced by fractional crystallization caused by the precipitation of REE minerals simultaneously with fluorite, as well as decreasing temperature and salinity during later fluid evolution. Early-stage fluorite (Stage I) has the highest total REE concentrations, indicating primary REE mineralization associated with a magmatic fluid source. The middle stages (II–III) show a decrease in REE in Stage II, and particularly in light REE in Stage III, in response to fractional crystallization and fluid evolution. Late-stage fluorites (IV and V) have low total REE concentrations associated with cooling due to dilution from Si-rich fluid convection, resulting in fluorite ± quartz veins without REE mineralization. The results demonstrate the utility of fluorite as a dynamic tracer of magmatic-hydrothermal processes in the Bayan Obo deposit, providing new insights into REE mineralization in other fluorine-rich systems.</span>",
+    "source": "American Mineralogist Current Issue",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/msa/ammin/article/111/12/1920/731514/Revisiting-quantitative-infrared-analysis-of",
+    "title": "Revisiting quantitative infrared analysis of absorbing species in anisotropic media",
+    "link": "https://pubs.geoscienceworld.org/msa/ammin/article/111/12/1920/731514/Revisiting-quantitative-infrared-analysis-of",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>The abundance of volatiles profoundly impacts the interior evolution and surface habitability of Earth and other terrestrial planets. Infrared spectroscopy, with exceptional sensitivity, holds a central responsibility for such detection and quantification. Here, we revisit the physical principles and measurement methodologies of quantitative transmission infrared spectroscopy, and find that a commonly used mathematical formulation of absorption in arbitrarily oriented crystalline samples is subject to significant errors in non-principal planes. A new description of infrared absorption in crystals is derived from the concepts of electric dipole, optical indicatrix, and crystal symmetry. The model’s validity is examined through a case study of O–H stretching bands in a non-principal plane of olivine, using both polarized and unpolarized infrared analysis. Building on this foundation and performing Monte Carlo simulations, we evaluate the performance of established analytical strategies that employ unoriented sample grains under polarized or unpolarized radiation, highlighting their robustness, limitations, and uncertainties. We show that (1) measurements of maximum and minimum polarized absorbances in three perpendicular planes are equivalent to measuring principal polarized absorbances, regardless of crystal symmetry or refractive indices; (2) measuring three mutually perpendicular polarization directions, on the other hand, may introduce substantial systematic errors; (3) averaging unpolarized spectra consistently underestimates the total absorbance; (4) the latter two approaches yield greater potential errors for low-symmetry systems or for bands that are highly anisotropic or intense, whereas increasing the number of absorption peaks may mitigate these errors; and (5) two statistical inference methods are open to improvement. Our model holds for both high- and low-symmetry crystal systems and can provide guidance for accurately quantifying infrared-absorbing species in minerals.</span>",
+    "source": "American Mineralogist Current Issue",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/msa/ammin/article/111/12/1937/730963/Lithium-pyroxene-formation-threshold-predicted-by",
+    "title": "Lithium pyroxene formation threshold predicted by data-driven global bond valence",
+    "link": "https://pubs.geoscienceworld.org/msa/ammin/article/111/12/1937/730963/Lithium-pyroxene-formation-threshold-predicted-by",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>The bond valence (BV) method is a semiempirical description of bonding in ionic crystal structures based on Pauling’s second rule, the electrostatic valence principle. However, calculated (unitless) BV bond strengths are often uncorrelated with measured bond energies because conventional BV descriptors, <span style=\"font-style: italic;\">R</span><sub>0</sub> and <span style=\"font-style: italic;\">B</span>, are exquisitely sensitive to the structures and methods used for training. In this work, we show that global bond graph optimization of pyroxene-type compounds enables the prediction of their absolute formation energies. Furthermore, a threshold of −2.31 volts/atom of formation potential—the derivative of formation energy with respect to the standard deviation of the valence—is shown to delineate ambient-pressure from high-pressure phases for this class of structures. Experiments confirm that high pressures are required to form α-spodumene, a major mineral resource for lithium production, despite its thermodynamic stability under ambient conditions. All known α-spodumene-type clinopyroxene structures containing lithium, comprising 16 types of cation-anion pairs, exhibited two irreducible BV parameters. We show that <span style=\"font-style: italic;\">R</span><sub>0</sub>, which is unique to each structure, is the covalent bond radius and is nearly equal to the observed bond length when the coordination number equals the cation formal charge, such as in BO<sub>3</sub> and SiO<sub>4</sub> polyhedra. We derive a new parameter β and show that it depends on the formal charge, coordination number, and electron spin, capturing the effects of electronic interactions in ionic bonds. Our findings elucidate the physical underpinnings of valence in minerals and their role in defining thermochemical properties by extending Pauling’s second rule.</span>",
+    "source": "American Mineralogist Current Issue",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/msa/ammin/article/111/12/2039/728271/Shielding-of-periclase-by-bridgmanite-during",
+    "title": "Shielding of periclase by bridgmanite during compression of a polycrystalline mantle assemblage",
+    "link": "https://pubs.geoscienceworld.org/msa/ammin/article/111/12/2039/728271/Shielding-of-periclase-by-bridgmanite-during",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>Earth’s lower mantle consists predominantly of two minerals, bridgmanite and Fe-bearing periclase, forming polycrystalline aggregates. Interpretation of seismic observations to constrain mantle temperature and composition requires a detailed understanding of the elastic behavior of mantle rocks. While the elastic properties of single-phase bridgmanite and periclase have been studied extensively, the bulk elastic properties of multiphase materials depend on how stress and strain are partitioned between the constituent phases, a process poorly understood.Here, we present high-pressure synchrotron X-ray diffraction data on a sintered polycrystal of bridgmanite and periclase with estimated volume proportions of 7:3 and a bulk composition of (Mg<sub>0.91</sub>Fe<sub>0.09</sub>)<sub>2</sub>SiO<sub>4</sub>, approximating a lower-mantle rock. We compare the compression behavior of the two-phase assemblage in quasi-hydrostatic conditions with and without high-temperature stress annealing. We find that bridgmanite forms a load-bearing framework, partially shielding periclase from the external confining pressure. During compression without annealing, this results in the development of under-pressure in the more compressible periclase. Consequently, the pressure-volume curve appears shallower relative to single-phase periclase and the onset of the iron spin crossover is suppressed, occurring at about 8 GPa higher external pressure. In contrast, when the two-phase assemblage is heated at 1800 K for around 1 min, stresses are relaxed through plastic deformation and pressure is homogenized, producing compression curves consistent with single-phase measurements.Our results indicate that stress-strain partitioning in multiphase materials is highly temperature-dependent, with compression behavior moving from a regime close to the iso-strain bound toward the iso-stress bound with increasing temperature. The relative timescales of pressure variations and stress-relaxation likely determine the bulk elastic behavior of a multiphase mantle rock when a seismic wave passes. Future experimental investigations of temperature- and frequency-dependent stress-strain partitioning in bridgmanite-periclase aggregates are key to accurately modeling the seismic properties of lower-mantle rocks.</span>",
+    "source": "American Mineralogist Current Issue",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/msa/ammin/article/111/12/1977/728163/Oxide-coated-silicate-droplets-record-three",
+    "title": "Oxide-coated silicate droplets record three immiscible melts in sulfide-silicate emulsions",
+    "link": "https://pubs.geoscienceworld.org/msa/ammin/article/111/12/1977/728163/Oxide-coated-silicate-droplets-record-three",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>Emulsion textures between sulfide and silicate minerals provide insight into the complex mingling behaviors between immiscible sulfide and silicate melts. The Sora gabbroic intrusion in eastern Germany not only hosts exceptionally well-preserved emulsion textures but also displays previously undescribed spherical silicate droplets within a sulfide matrix. These droplets are completely enclosed by thin coats of partly skeletal magnetite, ilmenite, apatite and/or biotite. The mineral assemblage and crystal morphologies of these coats suggest the involvement of a third immiscible Fe-Ti-P-rich melt (besides silicate and sulfide melts) during the formation of the emulsion textures. Supporting evidence includes the absence of reaction textures at the droplet interfaces, the independence of the composition of hosting sulfides, and the enrichment of V and Cr in magnetite and Mn in ilmenite, hence elements that are generally incompatible in both sulfide and silicate melts. This dense, rapidly crystallized Fe-Ti-P melt enclosing silicate droplets could have acted as a geological emulsifier, increasing the effective density of the coated silicate melt and preventing its ascent through the hosting denser sulfide melt. This prevention of coalescence could have likely contributed to the exceptional preservation of emulsion textures at the Sora intrusion. This study provides new evidence for three-liquid immiscibility involving silicate, sulfide, and Fe-Ti-P melts in a natural example and highlights how their interaction can preserve complex multi-melt processes in magmatic systems.</span>",
+    "source": "American Mineralogist Current Issue",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/msa/ammin/article/111/12/2014/727853/In-situ-mineral-chemistry-sulfur-and-lead-isotopes",
+    "title": "In situ mineral chemistry, sulfur and lead isotopes, and paragenetic analysis to unravel the ore-forming processes in Qibaoshan Co-Ni-Cu-Pb-Zn deposit (Qin-Hang metallogenic belt, South China)",
+    "link": "https://pubs.geoscienceworld.org/msa/ammin/article/111/12/2014/727853/In-situ-mineral-chemistry-sulfur-and-lead-isotopes",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>Cobalt (Co) and nickel (Ni) are critical metals in high demand for clean energy technologies. Their occurrence in sediment-hosted deposits is mostly in association with Cu, but rarely in association with Pb-Zn mineralization. The Qibaoshan deposit, located in the Qin-Hang metallogenic belt of western Jiangxi, South China, presents a unique case of stratiform Zn-Pb-Co-Ni-Cu mineralization hosted in Devonian-Carboniferous clastic-carbonate strata, with no exposed magmatic rocks. This study integrates in situ mineral chemistry, S and Pb isotopes, and paragenetic analysis to unravel the ore-forming processes of this unusual polymetallic system. Results reveal two distinct mineralization events: (1) an earlier Pb-Zn stage driven by basin fluids heated by concealed magmatism, with metals and S sourced from the metamorphic basement; and (2) a later Co-Cu-Ni stage linked to intermediate-mafic magmatic-hydrothermal fluids, introducing magma-derived sulfur and metals. Co and Ni occur mainly as independent minerals, including the sulfarsenides cobaltite and gersdorffite, the diarsenide safflorite, rammelsbergite, löllingite, and the triarsenide skutterudite, with minor substitution in pyrite and arsenopyrite. This study highlights a rare example of superimposed sediment-hosted base metal and critical metal mineralization, driven by dual fluid systems with contrasting sources. The findings challenge traditional models of sediment-hosted deposits and offer new insights into the diversity of Co enrichment mechanisms. The Qibaoshan deposit serves as a key natural laboratory for understanding metal coexistence, fluid evolution, and exploration targeting in complex polymetallic systems.</span>",
+    "source": "American Mineralogist Current Issue",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/msa/ammin/article/111/12/2031/727852/Redox-induced-color-changes-in-Mn-bearing-elbaite",
+    "title": "Redox-induced color changes in Mn-bearing elbaite after electron irradiation and thermal treatments",
+    "link": "https://pubs.geoscienceworld.org/msa/ammin/article/111/12/2031/727852/Redox-induced-color-changes-in-Mn-bearing-elbaite",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>The variability of red hues in tourmaline is primarily governed by the presence and oxidation state of Mn and/or Fe. The present study explores the atomic-scale mechanisms responsible for color changes in Mn-bearing elbaite (achroite variety) from the Rosina pegmatite (Elba Island, Italy) following sequential electron irradiation and heat treatment. Initially colorless, the elbaite sample developed a pinkish-red color upon electron beam irradiation, attributed to the oxidation of Mn<sup>2+</sup> to Mn<sup>3+</sup>, as confirmed by optical absorption spectroscopy analysis. Subsequent heating at 500 °C in air reversed the color change, restoring the sample to its original colorless state. This reversal corresponded to the disappearance of the Mn<sup>3+</sup> absorption band at ∼19 000 cm<sup>−1</sup> and the recovery of the initial optical spectrum. Fourier-transform infrared spectroscopy showed that Mn oxidation occurred without deprotonation of the (OH) group, as indicated by the persistence of the ∼3662 cm<sup>−1</sup> (OH)-band. Electron paramagnetic resonance data further revealed that the electron ejected during Mn<sup>2+</sup> oxidation was transiently trapped on a newly formed H<sup>0</sup> species at the expense of the (OH) in the crystal structure and subsequently recaptured during the thermal reduction process. This evidence supports a reversible, charge-coupled mechanism in which Mn redox transitions are driven by irradiation and heating, with the (OH) acting as an electron trap that modulates color expression. At higher temperatures, however, the behavior changes again. Heating experiments above 700 °C promote irreversible Mn<sup>2+</sup> oxidation to Mn<sup>3+</sup>, accompanied by deprotonation and resulting in intensified red coloration.These processes can be described by the following reactions: (1) electron irradiation, Mn<sup>2+</sup> → Mn<sup>3+</sup> + e<sup>−</sup>; (2) heating at 500 °C, Mn<sup>3+</sup> + e<sup>−</sup> → Mn<sup>2+</sup>; (3) heating at 750 °C, Mn<sup>2+</sup> + (OH)<sup>−</sup> → Mn<sup>3+</sup> + O<sup>2–</sup> + ½H<sub>2</sub>(g). In reactions 1 and 2, the electrons are involved in the redox process in which (OH)<sup>−</sup> = O<sup>2–</sup> and H<sup>0</sup>, representing the reversible transfer between hydroxide and the O<sup>2–</sup>⋯H<sup>0</sup> intermediate.These findings provide new insights into the redox-driven chromatic behavior of tourmaline and highlight the relevance of these mechanisms for understanding natural color variations and for refining heat-treatment strategies in gemological applications. The identification of this charge-coupled process goes beyond mineralogical and gemological relevance. It, in fact, provides a framework for interpreting how hydrous minerals may respond to radiation and thermal fluctuations in geological and planetary environments, where proton-electron interactions influence color development, defect formation, and redox stability.</span>",
+    "source": "American Mineralogist Current Issue",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/msa/ammin/article/111/12/2050/727417/Experimental-evidence-shows-that-yttrium-does-not",
+    "title": "Experimental evidence shows that yttrium does not behave like a heavy rare earth element in chloride-bearing hydrothermal fluids",
+    "link": "https://pubs.geoscienceworld.org/msa/ammin/article/111/12/2050/727417/Experimental-evidence-shows-that-yttrium-does-not",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>Previous investigations of yttrium (Y) complexing in chloride-bearing hydrothermal fluids have produced contradictory results. To investigate these discrepancies, EXAFS and XANES analyses were carried out on synchrotron X-ray absorption spectroscopic data collected from Y(III)-chloride aqueous solutions at temperatures up to 500 °C and pressures up to 260 MPa in a hydrothermal diamond-anvil cell. Fitting of the EXAFS data indicates that the Y(H2O)73+ hydrated complex is predominant under ambient conditions, which is fully supported by the XANES modeling using a YO<sub>7</sub> cluster having C<sub>2v</sub> point group symmetry. The trend in the angular momentum projected density of states (<span style=\"font-style: italic;\">l</span>-DOS), obtained from modeling of the XANES spectra, indicates a shift in the distribution of the d-DOS toward lower energies with increasing temperature in the antibonding states associated with the white-line feature. This trend is attributed to increasing Cl association and decreasing H<sub>2</sub>O association with Y as the temperature of the aqueous sample is increased. Our results indicate that the onset of Cl association occurs at relatively low pressure-temperature conditions and that the number of Cl ligands of the Y(H<sub>2</sub>O)<sub>m</sub>Cln+3−n step-wise complexes increases with increasing temperature, with a trend toward neutral Y(III)–Cl species at 500 °C. Comparison of the temperature-dependent trends in the number of Cl ligands of Y(H<sub>2</sub>O)<sub>m</sub>Cln+3−n step-wise complexes to that of REE(H<sub>2</sub>O)<sub>m</sub>Cln+3−n complexes indicates that Y geochemical behavior mirrors that of LREE and thereby has greater mobility than HREE in chloride-bearing hydrothermal fluids. The Y–Cl complexing trends revealed in this study are entirely consistent with Y-Ho fractionation in hydrothermal environments where Y–ligand interactions are dominant factors over charge and ionic radius. X-ray absorption and X-ray fluorescence data were also collected from silica glass capillary tubes in which Y chloride solutions were held at 335 °C for 2, 5, and 20 h. Analysis of the opened glass tubes at ambient conditions after hydrothermal treatment shows that a significant amount of Y diffused into the surrounding glass during heating, which may account for the lack of Cl coordination reported in a previous study.</span>",
+    "source": "American Mineralogist Current Issue",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/msa/ammin/article/111/12/2004/725729/H-driven-lattice-gap-impurity-migration-in-quartz",
+    "title": "H + -driven lattice gap impurity migration in quartz polymorphs: A first-principles study with implications for high-purity quartz formation and purification",
+    "link": "https://pubs.geoscienceworld.org/msa/ammin/article/111/12/2004/725729/H-driven-lattice-gap-impurity-migration-in-quartz",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>High-purity quartz (SiO<sub>2</sub> purity &gt; 99.995%) is a critical basic material supporting the advancement of strategic emerging industries, including photovoltaics and semiconductors. The origin and efficient purification of high-purity quartz have been research hotspots in recent years. In hydrothermal mineralization systems, H<sup>+</sup> are key active components in hydrothermal fluids. They have a notable influence on the migration behavior of impurity ions within the quartz lattice and the purification of quartz crystals. However, the specific mechanisms are still unclear. Based on first-principles calculation methods, this study systematically explores the formation energy, charge transfer rules, and the regulation mechanism of migration barriers of H<sup>+</sup> on characteristic gap impurity ions (Li<sup>+</sup>, Na<sup>+</sup>, and K<sup>+</sup>) within the quartz lattice in a fluid. The study found that H<sup>+</sup> significantly changed the bonding state between impurity ions and the SiO<sub>2</sub> lattice through charge compensation, reducing the charge transfer between Li<sup>+</sup>, Na<sup>+</sup>, and K<sup>+</sup> and the SiO<sub>2</sub> lattice, changing the formation energy from negative to positive, significantly lowering the migration barriers, and effectively promoting the diffusion and migration of these alkali metal ions within the lattice. The crystal structure changes of quartz and the synergistic effect of H<sup>+</sup> further optimize the migration process of impurity ions: the channels along the <span style=\"font-style: italic;\">c</span>-axis in α-quartz and β-quartz lattices are the most favorable for impurity migration, while in the tridymite lattice, the channels along the <span style=\"font-style: italic;\">b</span>-axis are the optimal pathways for impurity migration. As the structure changes, the migration barrier of Li<sup>+</sup>, Na<sup>+</sup>, and K<sup>+</sup> shows a gradual decreasing trend. In the lattice of tridymite, the intervention of H<sup>+</sup> reduces the maximum migration barriers of the three ions to 0.25, 0.48, and 0.94 eV, respectively, achieving the optimal migration efficiency, which is closely related to the differences in lattice structures of different crystal phases. This study reveals the regulation mechanism of the migration of impurity ions in the quartz lattice by H<sup>+</sup> in hydrothermal fluids at the atomic scale, providing theoretical support for elucidating the hydrothermal ore-forming mechanism of high-purity quartz and artificial purification technologies.</span>",
+    "source": "American Mineralogist Current Issue",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
     "id": "https://www.nature.com/articles/s41586-026-11503-6",
     "title": "Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
     "link": "https://www.nature.com/articles/s41586-026-11503-6",
