@@ -1,5 +1,712 @@
 [
   {
+    "id": "https://www.nature.com/articles/d41586-026-03901-7",
+    "title": "Versatile antibody defangs two types of snake-venom toxins",
+    "link": "https://www.nature.com/articles/d41586-026-03901-7",
+    "authors": [],
+    "summary": "Nature, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03901-7\">doi:10.1038/d41586-026-03901-7</a>Immune molecule protects mice against lethal compounds made by some species of cobra and mamba.",
+    "source": "Nature",
+    "date": "2026-12-07",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03739-z",
+    "title": "<i>Nature</i>’s 10: Ten people who helped to shape science in 2026",
+    "link": "https://www.nature.com/articles/d41586-026-03739-z",
+    "authors": [],
+    "summary": "Nature, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03739-z\">doi:10.1038/d41586-026-03739-z</a>A mathematician taking on AI giants, a glacier scientist trying to save lives, and an oncologist scoring a victory against one of the deadliest forms of cancer; these are a few of the people who made a mark on science in 2026.",
+    "source": "Nature",
+    "date": "2026-12-07",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-04002-1",
+    "title": "Amoebas as big as cauliflowers and bright night skies: Books in brief",
+    "link": "https://www.nature.com/articles/d41586-026-04002-1",
+    "authors": [
+      "Andrew Robinson"
+    ],
+    "summary": "Nature, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04002-1\">doi:10.1038/d41586-026-04002-1</a>Andrew Robinson reviews five of the best science picks.",
+    "source": "Nature",
+    "date": "2026-12-07",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41586-026-11502-7",
+    "title": "Photochemical deconstruction of alkenes into alkylating reagents",
+    "link": "https://www.nature.com/articles/s41586-026-11502-7",
+    "authors": [
+      "Xiaohua Luo",
+      "Cheng-Long Ji",
+      "Jianhua Wu",
+      "Chen-Fei Liu",
+      "Songge Li",
+      "Kian Ping Loh",
+      "Ming Joo Koh"
+    ],
+    "summary": "Nature, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11502-7\">doi:10.1038/s41586-026-11502-7</a>Photochemical deconstruction of alkenes into alkylating reagents",
+    "source": "Nature",
+    "date": "2026-12-07",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03990-4",
+    "title": "Cracked — researchers solve the paradox of egg shells",
+    "link": "https://www.nature.com/articles/d41586-026-03990-4",
+    "authors": [],
+    "summary": "Nature, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03990-4\">doi:10.1038/d41586-026-03990-4</a>Strong but breakable bird eggs give up their secrets.",
+    "source": "Nature",
+    "date": "2026-12-07",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41586-026-11515-2",
+    "title": "Author Correction: Structure and mechanism of the human bile acid transporter OSTα–OSTβ",
+    "link": "https://www.nature.com/articles/s41586-026-11515-2",
+    "authors": [
+      "Ke Wang",
+      "Junping Fan",
+      "Huiwen Chen",
+      "Bo Huang",
+      "Cheng Chi",
+      "Rui Yan",
+      "Di Wu",
+      "Feng Zhou",
+      "Wenhua Zhang",
+      "Juquan Jiang",
+      "Xiaoguang Lei",
+      "Daohua Jiang"
+    ],
+    "summary": "Nature, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11515-2\">doi:10.1038/s41586-026-11515-2</a>Author Correction: Structure and mechanism of the human bile acid transporter OSTα–OSTβ",
+    "source": "Nature",
+    "date": "2026-12-07",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03814-5",
+    "title": "Will vibe-coded software help your research?",
+    "link": "https://www.nature.com/articles/d41586-026-03814-5",
+    "authors": [
+      "Dhruv Shenai"
+    ],
+    "summary": "Nature, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03814-5\">doi:10.1038/d41586-026-03814-5</a>Scientists are using large language models to create open-source software programs, including free versions of existing commercial tools.",
+    "source": "Nature",
+    "date": "2026-12-07",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03960-w",
+    "title": "Beyond big pharma: these innovative routes can transform drug development",
+    "link": "https://www.nature.com/articles/d41586-026-03960-w",
+    "authors": [
+      "Suerie Moon"
+    ],
+    "summary": "Nature, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03960-w\">doi:10.1038/d41586-026-03960-w</a>Alternative models provide more reliable ways to develop medicines so that they are available around the world.",
+    "source": "Nature",
+    "date": "2026-12-07",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03734-4",
+    "title": "The oncologist who helped to develop a treatment for ‘undruggable’ pancreatic cancer",
+    "link": "https://www.nature.com/articles/d41586-026-03734-4",
+    "authors": [
+      "Heidi Ledford"
+    ],
+    "summary": "Nature, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03734-4\">doi:10.1038/d41586-026-03734-4</a>Brian Wolpin is part of Nature’s 10, a list of people who shaped science in 2026.",
+    "source": "Nature",
+    "date": "2026-12-07",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03737-1",
+    "title": "The queen’s secret: this neuroscientist unlocked a major mystery of naked mole rat society",
+    "link": "https://www.nature.com/articles/d41586-026-03737-1",
+    "authors": [
+      "Jacob Smith"
+    ],
+    "summary": "Nature, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03737-1\">doi:10.1038/d41586-026-03737-1</a>Mohammed Khallaf is part of Nature’s 10, a list of people who shaped science in 2026.",
+    "source": "Nature",
+    "date": "2026-12-07",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03928-w",
+    "title": "Stunning first images from NASA’s Roman telescope bring some astronomers to tears",
+    "link": "https://www.nature.com/articles/d41586-026-03928-w",
+    "authors": [
+      "Jenna Ahart",
+      "Alexandra Witze"
+    ],
+    "summary": "Nature, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03928-w\">doi:10.1038/d41586-026-03928-w</a>The Nancy Grace Roman Space Telescope will soon begin hunting for exoplanets and mapping the Universe to better understand dark matter.",
+    "source": "Nature",
+    "date": "2026-12-07",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03732-6",
+    "title": "This physicist found incredibly rare ‘glueball’ particles after a two-decade hunt",
+    "link": "https://www.nature.com/articles/d41586-026-03732-6",
+    "authors": [
+      "Mohana Basu"
+    ],
+    "summary": "Nature, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03732-6\">doi:10.1038/d41586-026-03732-6</a>Yanping Huang is part of Nature’s 10, a list of people who shaped science in 2026.",
+    "source": "Nature",
+    "date": "2026-12-07",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03963-7",
+    "title": "How secret work by female programmers laid the foundations for computing",
+    "link": "https://www.nature.com/articles/d41586-026-03963-7",
+    "authors": [
+      "Jean J. Ryoo"
+    ],
+    "summary": "Nature, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03963-7\">doi:10.1038/d41586-026-03963-7</a>Stories of women at the US National Security Agency raise questions about who controls technology today.",
+    "source": "Nature",
+    "date": "2026-12-07",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41586-026-11504-5",
+    "title": "Modular, portable, high-end microscopy inside and outside the lab",
+    "link": "https://www.nature.com/articles/s41586-026-11504-5",
+    "authors": [
+      "Michael Weber",
+      "Rory M. Power",
+      "Joe Li",
+      "Todd Bakken",
+      "Kurt R. Weiss",
+      "Paul L. Maier",
+      "Gesine F. Müller",
+      "Mostafa Aakhte",
+      "Tabea Quilitz",
+      "Carsten Wolff",
+      "Kana Ishimatsu",
+      "Elizabeth M. Haynes",
+      "Ani Michaud",
+      "Mette Handberg-Thorsager",
+      "Torben Göpel",
+      "Jiaye He",
+      "Olivier Pourquié",
+      "Michel Bagnat",
+      "Caroline B. Albertin",
+      "Mary C. Halloran",
+      "William M. Bement",
+      "Kevin W. Eliceiri",
+      "Jan Huisken"
+    ],
+    "summary": "Nature, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11504-5\">doi:10.1038/s41586-026-11504-5</a>Modular, portable, high-end microscopy inside and outside the lab",
+    "source": "Nature",
+    "date": "2026-12-07",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03978-0",
+    "title": "<i>Nature</i>’s 10 is a celebration of science for humanity",
+    "link": "https://www.nature.com/articles/d41586-026-03978-0",
+    "authors": [],
+    "summary": "Nature, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03978-0\">doi:10.1038/d41586-026-03978-0</a>In 2026, Nature recognizes people who informed and inspired, who persevered with difficult problems and who didn’t flinch when faced with danger.",
+    "source": "Nature",
+    "date": "2026-12-07",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03735-3",
+    "title": "This doctor is fighting the deadliest Ebola outbreak on record",
+    "link": "https://www.nature.com/articles/d41586-026-03735-3",
+    "authors": [
+      "Abdullahi Tsanni"
+    ],
+    "summary": "Nature, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03735-3\">doi:10.1038/d41586-026-03735-3</a>Marie-Roseline Darnycka Bélizaire is part of Nature’s 10, a list of people who shaped science in 2026.",
+    "source": "Nature",
+    "date": "2026-12-07",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03966-4",
+    "title": "Cancer vaccines: how to achieve access for all",
+    "link": "https://www.nature.com/articles/d41586-026-03966-4",
+    "authors": [
+      "Vinod P. Balachandran",
+      "Erin Patterson",
+      "Selwyn M. Vickers"
+    ],
+    "summary": "Nature, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03966-4\">doi:10.1038/d41586-026-03966-4</a>Astonishing results for a personalized melanoma vaccine could signal a new era for cancer medicine. But cancer vaccines must be developed, made and tested in a different way if they are to reach all those who stand to benefit.",
+    "source": "Nature",
+    "date": "2026-12-07",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03730-8",
+    "title": "The mathematician at the centre of the AI storm",
+    "link": "https://www.nature.com/articles/d41586-026-03730-8",
+    "authors": [
+      "Davide Castelvecchi"
+    ],
+    "summary": "Nature, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03730-8\">doi:10.1038/d41586-026-03730-8</a>Tristan Buckmaster is part of Nature’s 10, a list of people who shaped science in 2026.",
+    "source": "Nature",
+    "date": "2026-12-07",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03738-0",
+    "title": "The vaccine champion who filled a science void left by the US government",
+    "link": "https://www.nature.com/articles/d41586-026-03738-0",
+    "authors": [
+      "Mariana Lenharo"
+    ],
+    "summary": "Nature, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03738-0\">doi:10.1038/d41586-026-03738-0</a>Michael Osterholm is part of Nature’s 10, a list of people who shaped science in 2026.",
+    "source": "Nature",
+    "date": "2026-12-07",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03733-5",
+    "title": "The rock-star NASA geologist who sparked ‘Moon joy’ during the historic Artemis II mission",
+    "link": "https://www.nature.com/articles/d41586-026-03733-5",
+    "authors": [
+      "Alexandra Witze"
+    ],
+    "summary": "Nature, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03733-5\">doi:10.1038/d41586-026-03733-5</a>Kelsey Young is part of Nature’s 10, a list of people who shaped science in 2026.",
+    "source": "Nature",
+    "date": "2026-12-07",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03964-6",
+    "title": "Music to Einstein’s ears, snow leopards at twilight and detestable odours: 2026’s best Books in brief",
+    "link": "https://www.nature.com/articles/d41586-026-03964-6",
+    "authors": [],
+    "summary": "Nature, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03964-6\">doi:10.1038/d41586-026-03964-6</a>Reviewer extraordinaire Andrew Robinson highlights ten great reads from this year’s Books in brief column.",
+    "source": "Nature",
+    "date": "2026-12-07",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03740-6",
+    "title": "The science sleuth who made a fortune by flagging thousands of errors",
+    "link": "https://www.nature.com/articles/d41586-026-03740-6",
+    "authors": [
+      "Holly Else"
+    ],
+    "summary": "Nature, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03740-6\">doi:10.1038/d41586-026-03740-6</a>Sholto David is part of Nature’s 10, a list of people who shaped science in 2026.",
+    "source": "Nature",
+    "date": "2026-12-07",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03736-2",
+    "title": "The glacier detective that uncovered the cause of Nepal’s killer avalanche",
+    "link": "https://www.nature.com/articles/d41586-026-03736-2",
+    "authors": [
+      "Subhra Priyadarshini"
+    ],
+    "summary": "Nature, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03736-2\">doi:10.1038/d41586-026-03736-2</a>Mohan Bahadur Chand is part of Nature’s 10, a list of people who shaped science in 2026.",
+    "source": "Nature",
+    "date": "2026-12-07",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03764-y",
+    "title": "I moved from San Francisco to Southeast Asia to pivot towards HIV research",
+    "link": "https://www.nature.com/articles/d41586-026-03764-y",
+    "authors": [
+      "Sima Barmania"
+    ],
+    "summary": "Nature, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03764-y\">doi:10.1038/d41586-026-03764-y</a>Annette Sohn explains how being open to opportunities led her to switch from a focus in paediatrics.",
+    "source": "Nature",
+    "date": "2026-12-07",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03967-3",
+    "title": "Five joys and four frustrations of a life in science",
+    "link": "https://www.nature.com/articles/d41586-026-03967-3",
+    "authors": [
+      "Linda Nordling"
+    ],
+    "summary": "Nature, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03967-3\">doi:10.1038/d41586-026-03967-3</a>From the thrill of discovery to being asked whether they ‘have a second’, scientists around the world explain what makes their work days better — or worse.",
+    "source": "Nature",
+    "date": "2026-12-07",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-04003-0",
+    "title": "Nine books to help shape your science career in 2027",
+    "link": "https://www.nature.com/articles/d41586-026-04003-0",
+    "authors": [
+      "Elliot Yates"
+    ],
+    "summary": "Nature, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04003-0\">doi:10.1038/d41586-026-04003-0</a>Must-reads for busy researchers who want to pace themselves, understand the barriers faced by female scientists or learn how to mentor first-generation students.",
+    "source": "Nature",
+    "date": "2026-12-07",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03731-7",
+    "title": "This climate scientist provided cool guidance amid record heat",
+    "link": "https://www.nature.com/articles/d41586-026-03731-7",
+    "authors": [
+      "James Dinneen"
+    ],
+    "summary": "Nature, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03731-7\">doi:10.1038/d41586-026-03731-7</a>Samantha Burgess is part of Nature’s 10, a list of people who shaped science in 2026.",
+    "source": "Nature",
+    "date": "2026-12-07",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-04001-2",
+    "title": "Daily briefing: NIH rule could transform academic publishing",
+    "link": "https://www.nature.com/articles/d41586-026-04001-2",
+    "authors": [
+      "Flora Graham"
+    ],
+    "summary": "Nature, Published online: 04 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04001-2\">doi:10.1038/d41586-026-04001-2</a>The move could see all NIH-funded research published as a preprint before peer review. Plus, get to grips with the maths system Lean and how eggs can be easy to get out of, but hard to break.",
+    "source": "Nature",
+    "date": "2026-12-04",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03988-y",
+    "title": "Daily briefing: How tardigrades survive total dehydration",
+    "link": "https://www.nature.com/articles/d41586-026-03988-y",
+    "authors": [
+      "Jacob Smith"
+    ],
+    "summary": "Nature, Published online: 03 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03988-y\">doi:10.1038/d41586-026-03988-y</a>When water bears aren’t wet, the best science images and Gaia data reveal hidden black holes and a host of new planets.",
+    "source": "Nature",
+    "date": "2026-12-03",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03974-4",
+    "title": "Daily briefing: Super El Niño linked to mass animal die-offs",
+    "link": "https://www.nature.com/articles/d41586-026-03974-4",
+    "authors": [
+      "Flora Graham"
+    ],
+    "summary": "Nature, Published online: 02 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03974-4\">doi:10.1038/d41586-026-03974-4</a>The weather event is disrupting marine food webs on a huge scale. Plus, why biologists are learning to love quantum and how eavesdropping seabirds could spot covert shipping activity.",
+    "source": "Nature",
+    "date": "2026-12-02",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41561-026-02146-3",
+    "title": "Nitrogen and iron redox coupling altered iron formation composition in a cooling Precambrian ocean",
+    "link": "https://www.nature.com/articles/s41561-026-02146-3",
+    "authors": [
+      "Liuqin Huang",
+      "Yanlong Dong",
+      "Li Ma",
+      "Linxin Li",
+      "Nicole X. Nie",
+      "Geng Wu",
+      "Hongchen Jiang",
+      "Hailiang Dong"
+    ],
+    "summary": "Nature Geoscience, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/s41561-026-02146-3\">doi:10.1038/s41561-026-02146-3</a>As the Precambrian ocean cooled, redox coupling of iron and nitrogen may have enabled a switch from high-temperature magnetite-rich banded iron formation to a haematite-dominated mineralogy at low temperature, according to a hot spring analogue study.",
+    "source": "Nature Geoscience",
+    "date": "2026-12-07",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79840-8",
+    "title": "Single-cell atlas reveals reactivation of chronic toxoplasmosis proceeds through a sequential developmental cascade",
+    "link": "https://www.nature.com/articles/s41467-026-79840-8",
+    "authors": [
+      "Jing Xia",
+      "L. David Sibley"
+    ],
+    "summary": "Nature Communications, Published online: 08 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-79840-8\">doi:10.1038/s41467-026-79840-8</a>Single-cell RNA-Seq studies reveal that semi-dormant Toxoplasma gondii bradyzoites reactivate through a sequential developmental pathway that is driven by multiple regulatory factors.",
+    "source": "Nature Communications",
+    "date": "2026-12-08",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80493-w",
+    "title": "The origin of electro-bending deformation in piezoceramics via defect dipole engineering",
+    "link": "https://www.nature.com/articles/s41467-026-80493-w",
+    "authors": [
+      "Jiamin Lin",
+      "Junze Jin",
+      "Mengxiang Liu",
+      "Bing Liu",
+      "Sa Ma",
+      "Xiangwei Guo",
+      "Tulai Sun",
+      "Jialiang Liao",
+      "Juan Li",
+      "Jie Chen",
+      "Delin Wu",
+      "Hongyuan Wang",
+      "Hengda Zhang",
+      "Zijian Hong",
+      "Xingyan Yu",
+      "Yongjun Wu",
+      "Yuhui Huang"
+    ],
+    "summary": "Nature Communications, Published online: 08 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80493-w\">doi:10.1038/s41467-026-80493-w</a>Aging alters the electromechanical response of piezoceramics, but how defects drive the transition from longitudinal to bending deformation remains unclear. Here, the authors show that aging-induced defect polarization reconstruction makes bending account for 98.7% of strains exceeding 1.4% in potassium sodium niobate ceramics.",
+    "source": "Nature Communications",
+    "date": "2026-12-08",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79811-z",
+    "title": "A mesoscale phase in water-in-salt electrolytes",
+    "link": "https://www.nature.com/articles/s41467-026-79811-z",
+    "authors": [
+      "Xingyi Lyu",
+      "Dewen Hou",
+      "Lucas Trojanowski",
+      "Yuan Zhang",
+      "Xinyi Liu",
+      "Xiaobing Zuo",
+      "Soenke Seifert",
+      "Byeongdu Lee",
+      "Jan Ilavsky",
+      "Lilin He",
+      "Y Z",
+      "Yuzi Liu",
+      "Tao Li"
+    ],
+    "summary": "Nature Communications, Published online: 08 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-79811-z\">doi:10.1038/s41467-026-79811-z</a>Authors show that highly concentrated aqueous electrolytes form mesoscale aggregates approaching 100 nm, providing insights into structural organization and ion transport in concentrated electrolytes.",
+    "source": "Nature Communications",
+    "date": "2026-12-08",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79998-1",
+    "title": "High-temperature humidity sensing enabled by phosphide-sulfide interfacial coupling",
+    "link": "https://www.nature.com/articles/s41467-026-79998-1",
+    "authors": [
+      "Yu Liu",
+      "Zhiyong Liu",
+      "Guoshun Wang",
+      "Chuanyu Guo",
+      "Huimin Zhang",
+      "Yijing Fan",
+      "Xianfa Zhang",
+      "Xiaoli Cheng",
+      "Lihua Huo",
+      "Yingming Xu",
+      "Minghui Yang"
+    ],
+    "summary": "Nature Communications, Published online: 08 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-79998-1\">doi:10.1038/s41467-026-79998-1</a>The phosphorus-sulfur electronically modulated Ni2P-NiS composite enables stable humidity sensing at temperatures up to 200 oC via interfacial electron transfer and optimized water adsorption, and exhibits outstanding performance in practical industrial scenarios",
+    "source": "Nature Communications",
+    "date": "2026-12-08",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79972-x",
+    "title": "Toward scalable and bias-stable optical phased arrays on lithium tantalate",
+    "link": "https://www.nature.com/articles/s41467-026-79972-x",
+    "authors": [
+      "Gongcheng Yue",
+      "Xuqiang Wang",
+      "Yangming Zhan",
+      "Yihan Miao",
+      "Bowen Chen",
+      "Weiran Zhou",
+      "Phatham Loahavilai",
+      "Jiachen Cai",
+      "Siyuan Yu",
+      "Chengli Wang",
+      "Xin Ou",
+      "Yang Li"
+    ],
+    "summary": "Nature Communications, Published online: 08 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-79972-x\">doi:10.1038/s41467-026-79972-x</a>The phase drift of a ferroelectric waveguide under a constant voltage prevents the ferroelectric optical phased array from focusing the light to a specific direction over a long time. Here, the authors show that a lithium tantalate optical phased array can focus the light to a certain direction for over 100 hours.",
+    "source": "Nature Communications",
+    "date": "2026-12-08",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79787-w",
+    "title": "Humidity-driven nonlinear modulation of graphene reflectivity via interfacial wetting behavior",
+    "link": "https://www.nature.com/articles/s41467-026-79787-w",
+    "authors": [
+      "Yang Liu",
+      "Cheng Li",
+      "Zhen Wan",
+      "Tiantian Ma",
+      "Wei Zhou",
+      "Shangchun Fan"
+    ],
+    "summary": "Nature Communications, Published online: 08 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-79787-w\">doi:10.1038/s41467-026-79787-w</a>A fiber-optic Fabry–Perot probe in situ reveals humidity-driven nonlinear modulation of graphene reflectivity. Wetting experiments and finite element simulations reveal that this effect arises from Mie scattering governed by droplet diameter.",
+    "source": "Nature Communications",
+    "date": "2026-12-08",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80313-1",
+    "title": "Dimeric architecture and membrane thinning govern substrate recognition by human signal peptide peptidase",
+    "link": "https://www.nature.com/articles/s41467-026-80313-1",
+    "authors": [
+      "Owain J. Bryant",
+      "Nikita Sergejevs",
+      "Giacomo Fiorin",
+      "Jacob Robson-Tull",
+      "Justin C. Deme",
+      "Lucy R. Forrest",
+      "Pedro Carvalho",
+      "Susan M. Lea"
+    ],
+    "summary": "Nature Communications, Published online: 08 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80313-1\">doi:10.1038/s41467-026-80313-1</a>Signal peptide peptidase (SPP) is an intramembrane protease involved in protein quality control and immune regulation. Here, authors determine structures of human SPP to show how membrane remodelling, substrate-induced conformational changes and steric exclusion govern substrate recognition and cleavage.",
+    "source": "Nature Communications",
+    "date": "2026-12-08",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80190-8",
+    "title": "Molecular basis of enfumafungin inhibition and resistance in <i>Candida glabrata</i> β−1,3-Glucan synthase FKS1",
+    "link": "https://www.nature.com/articles/s41467-026-80190-8",
+    "authors": [
+      "Ping Yang",
+      "Chu Qi",
+      "Shuchang Du",
+      "Xinlin Hu",
+      "Zhengkang Hua",
+      "Yizheng Yang",
+      "Di Zhang",
+      "Yan Ke",
+      "Mingjie Zhang",
+      "Xiaotian Liu",
+      "Tao Chen",
+      "Min Zhang",
+      "Hongjun Yu"
+    ],
+    "summary": "Nature Communications, Published online: 08 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80190-8\">doi:10.1038/s41467-026-80190-8</a>Enfumafungin is a new antifungal scaffold targeting FKS1. Here, the authors trap multiple states of pathogenic C. glabrata FKS1, revealing the molecular basis of enfumafungin inhibition and resistance via a binding mode different from echinocandins.",
+    "source": "Nature Communications",
+    "date": "2026-12-08",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s43017-026-00860-5",
+    "title": "Distributions and impacts of light-absorbing particles in the cryosphere",
+    "link": "https://www.nature.com/articles/s43017-026-00860-5",
+    "authors": [
+      "Donghang Shao",
+      "Wenzheng Ji",
+      "Shichang Kang",
+      "Nikolaos Evangeliou",
+      "Yun Qian",
+      "Alexander A. Kokhanovsky",
+      "Raul R. Cordero",
+      "Sarah Feron",
+      "Guoqing Zhang",
+      "Zhen Zhang",
+      "Hongyi Li",
+      "Haojie Li",
+      "Tianwen Feng",
+      "Biagio Di Mauro",
+      "Xufeng Wang",
+      "Guanghui Huang",
+      "Xinyue Zhong",
+      "Xintong Chen",
+      "Xiaohua Hao",
+      "Tao Che"
+    ],
+    "summary": "Nature Reviews Earth &amp; Environment, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/s43017-026-00860-5\">doi:10.1038/s43017-026-00860-5</a>Light-absorbing particles darken snow and ice, accelerating cryosphere melt and influencing the climate. This Review examines the sources, distribution, radiative effects and climate impacts of LAPs in the cryosphere, examines their future trajectories, and identifies priorities for observations, modelling and monitoring.",
+    "source": "Nature Reviews Earth & Environment",
+    "date": "2026-12-07",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s43017-026-00857-0",
+    "title": "Impacts of climate change on urban trees and forests",
+    "link": "https://www.nature.com/articles/s43017-026-00857-0",
+    "authors": [
+      "Xue Feng",
+      "Xiating Chen",
+      "Alicia F. Coleman",
+      "Sally Donovan",
+      "Sarah E. Hobbie",
+      "Diana Karwan",
+      "Adrienne Keller",
+      "Vinicius Marcilio-Silva",
+      "Rebecca H. Walker",
+      "Jean V. Wilkening"
+    ],
+    "summary": "Nature Reviews Earth &amp; Environment, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/s43017-026-00857-0\">doi:10.1038/s43017-026-00857-0</a>Urban forests can provide wide-ranging environmental benefits to support climate adaptation. This Review examines the mechanisms underlying climate change impacts on urban forests, modifiers of urban forest functioning and ecosystem services, and adaptation strategies that improve resilience to climate change.",
+    "source": "Nature Reviews Earth & Environment",
+    "date": "2026-12-07",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s43017-026-00852-5",
+    "title": "Emerging perspectives on microbially derived organic matter in soil carbon persistence",
+    "link": "https://www.nature.com/articles/s43017-026-00852-5",
+    "authors": [
+      "Chao Liang",
+      "Joshua P. Schimel",
+      "Xiaoyue Wang",
+      "Rainer G. Jörgensen",
+      "Baorong Wang",
+      "Keqing Xiao",
+      "Xiaolong Liang",
+      "Xuefeng Zhu",
+      "Shaoshan An",
+      "Laurel Lynch",
+      "Anja Miltner"
+    ],
+    "summary": "Nature Reviews Earth &amp; Environment, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/s43017-026-00852-5\">doi:10.1038/s43017-026-00852-5</a>The persistence of soil organic carbon is central to its long-term sequestration and contribution to climate mitigation. This Perspective presents an updated soil microbial carbon pump framework that integrates trophic and viral interactions, extracellular carbon pathways, autotrophic carbon fixation, and mineral stabilization mechanisms to better characterize soil organic carbon persistence under global change.",
+    "source": "Nature Reviews Earth & Environment",
+    "date": "2026-12-07",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012821X26006825",
+    "title": "Mesozoic thermal imprints on crustal heterogeneity of Cathaysia, South China",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012821X26006825?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: 1 February 2027<b>Source:</b> Earth and Planetary Science Letters, Volume 699Author(s): Jiashuo Liu, Bo Wang, Hugues Raimbourg, Romain Augier, Bryan Cochelin, Tingting Cao, Yiyi Chen, Guoqing Jia, Yan Chen, Charles Gumiaux, Liangshu Shu, Hongsheng Liu, Aurélien Canizarés",
+    "source": "ScienceDirect Publication: Earth and Planetary Science Letters",
+    "date": "2026-12-08",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GC013377",
+    "title": "Extending pyGMT Into Deep Time With GPlately",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GC013377?af=R",
+    "authors": [
+      "R. Dietmar Müller, \nSimon E. Williams, \nJonathon Leonard, \nAndrew Merdith, \nSamuel C. Boone, \nJianping Zhou, \nBen R. Mather, \nEhsan Farahbakhsh, \nChristian Heine, \nSascha Brune, \nNicolas Flament, \nSantosh Dhungana, \nAndreas Fichtner, \nDaven Quinn, \nShanan E. Peters, \nÁdám T. Kocsis, \nZhen Xu, \nBenjamin J. W. Mills, \nUtpal Singh, \nSatyam Singh, \nHojat Shirmard, \nDongchuan Jian, \nBram Vaes, \nD. Rhodri Davies, \nSia Ghelichkhan, \nNicky M. Wright, \nXiaodong Qin, \nJohn Cannon"
+    ],
+    "summary": "Geochemistry, Geophysics, Geosystems, Volume 27, Issue 12, December 2026.",
+    "source": "Wiley: Geochemistry, Geophysics, Geosystems: Table of Contents",
+    "date": "2026-12-06",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0016703726007775",
+    "title": "Metasomatism-induced cratonic lithospheric mantle stratification and vertical heterogeneity",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0016703726007775?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: Available online 6 December 2026<b>Source:</b> Geochimica et Cosmochimica ActaAuthor(s): Yinbiao Peng, Fang-Zhen Teng, Angus Fitzpayne, Sanzhong Li, Winnie X. Fan, Dingyi Zhao, Shengyao Yu",
+    "source": "ScienceDirect Publication: Geochimica et Cosmochimica Acta",
+    "date": "2026-12-08",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0016703726007787",
+    "title": "Resolving an apparent imbalance in seawater stable strontium isotopes and implications for the history of the marine carbonate factory",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0016703726007787?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: Available online 6 December 2026<b>Source:</b> Geochimica et Cosmochimica ActaAuthor(s): Matthew D. Nadeau, Lucien Nana Yobo, Chris Holmden, Anais Mobarak, Emily C. Geyman, Stacey Edmonsond, Adam C. Maloof, Blair Schoene, John A. Higgins",
+    "source": "ScienceDirect Publication: Geochimica et Cosmochimica Acta",
+    "date": "2026-12-08",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0016703726007994",
+    "title": "Accumulation, transformation and immobilization of atmospheric mercury in karst soil–water systems revealed by Hg isotope signatures",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0016703726007994?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: Available online 6 December 2026<b>Source:</b> Geochimica et Cosmochimica ActaAuthor(s): Wei Yuan, Fei Wu, Xun Wang, Che-Jen Lin, Longyu Jia, Jinglun Zhou, Nantao Liu, Xueying Zhu, Weibin Ma, Yiyuan Xu, Hui Zhang, Qiang Pu, Ming Lei, Zhiyong Fu, Kunping Liu, Hu Du, Kelin Wang, Xinbin Feng",
+    "source": "ScienceDirect Publication: Geochimica et Cosmochimica Acta",
+    "date": "2026-12-08",
+    "sent": true
+  },
+  {
     "id": "https://www.nature.com/articles/s41467-026-79859-x",
     "title": "Tumor-selective mRNA translation of mRNA drugs for targeted tumor therapy",
     "link": "https://www.nature.com/articles/s41467-026-79859-x",
