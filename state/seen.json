@@ -1,5 +1,592 @@
 [
   {
+    "id": "https://www.nature.com/articles/d41586-026-04017-8",
+    "title": "AI’s water use is colossal — scientists are now revealing just how big",
+    "link": "https://www.nature.com/articles/d41586-026-04017-8",
+    "authors": [
+      "Miryam Naddaf"
+    ],
+    "summary": "Nature, Published online: 09 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04017-8\">doi:10.1038/d41586-026-04017-8</a>AI data centres already devour vast quantities of water. Precisely how much is an open question, but consumption is only going to increase.",
+    "source": "Nature",
+    "date": "2026-12-09",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03727-3",
+    "title": "Festive wishes from <i>Nature</i>",
+    "link": "https://www.nature.com/articles/d41586-026-03727-3",
+    "authors": [],
+    "summary": "Nature, Published online: 08 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03727-3\">doi:10.1038/d41586-026-03727-3</a>A special seasonal message for News & Views readers, and biting insects turn their nose up at one Nature reader.",
+    "source": "Nature",
+    "date": "2026-12-08",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-04008-9",
+    "title": "Research careers should extend beyond university walls",
+    "link": "https://www.nature.com/articles/d41586-026-04008-9",
+    "authors": [
+      "Muhammed Burak Yücel"
+    ],
+    "summary": "Nature, Published online: 08 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04008-9\">doi:10.1038/d41586-026-04008-9</a>Research careers should extend beyond university walls",
+    "source": "Nature",
+    "date": "2026-12-08",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-04006-x",
+    "title": "We should plan for the possibility of AI suffering",
+    "link": "https://www.nature.com/articles/d41586-026-04006-x",
+    "authors": [
+      "Morten Overgaard"
+    ],
+    "summary": "Nature, Published online: 08 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04006-x\">doi:10.1038/d41586-026-04006-x</a>We should plan for the possibility of AI suffering",
+    "source": "Nature",
+    "date": "2026-12-08",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03923-1",
+    "title": "Seafood farms breed a boom in rivers’ drug-resistant microbes",
+    "link": "https://www.nature.com/articles/d41586-026-03923-1",
+    "authors": [],
+    "summary": "Nature, Published online: 08 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03923-1\">doi:10.1038/d41586-026-03923-1</a>Genes that can cause resistance to the class of antibiotics that includes penicillin were found in almost 80% of samples taken from global water bodies.",
+    "source": "Nature",
+    "date": "2026-12-08",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41586-026-11516-1",
+    "title": "One-step azetidine synthesis by C(sp<sup>3</sup>)–H amination of free amines",
+    "link": "https://www.nature.com/articles/s41586-026-11516-1",
+    "authors": [
+      "Yu-Kun Lin",
+      "Mike Donohoe",
+      "Jin-Quan Yu"
+    ],
+    "summary": "Nature, Published online: 08 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11516-1\">doi:10.1038/s41586-026-11516-1</a>One-step azetidine synthesis by C(sp<sup>3</sup>)–H amination of free amines",
+    "source": "Nature",
+    "date": "2026-12-08",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-04007-w",
+    "title": "Clinical guidelines should flag pivotal trials",
+    "link": "https://www.nature.com/articles/d41586-026-04007-w",
+    "authors": [
+      "Ruoquan Zheng"
+    ],
+    "summary": "Nature, Published online: 08 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04007-w\">doi:10.1038/d41586-026-04007-w</a>Clinical guidelines should flag pivotal trials",
+    "source": "Nature",
+    "date": "2026-12-08",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03983-3",
+    "title": "Found: supervolcano’s secret magma stash",
+    "link": "https://www.nature.com/articles/d41586-026-03983-3",
+    "authors": [],
+    "summary": "Nature, Published online: 08 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03983-3\">doi:10.1038/d41586-026-03983-3</a>Scientists estimate that the reservoir beneath the Toba supervolcano holds roughly 180 cubic kilometres of molten rock, which could fuel future eruptions.",
+    "source": "Nature",
+    "date": "2026-12-08",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-04005-y",
+    "title": "AI should free workers, not overburden them",
+    "link": "https://www.nature.com/articles/d41586-026-04005-y",
+    "authors": [
+      "Yaqi Hu"
+    ],
+    "summary": "Nature, Published online: 08 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04005-y\">doi:10.1038/d41586-026-04005-y</a>AI should free workers, not overburden them",
+    "source": "Nature",
+    "date": "2026-12-08",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03977-1",
+    "title": "AI’s dangers were exposed in 2026 — but they are not inevitable",
+    "link": "https://www.nature.com/articles/d41586-026-03977-1",
+    "authors": [],
+    "summary": "Nature, Published online: 08 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03977-1\">doi:10.1038/d41586-026-03977-1</a>In the first of a three-part series on artificial intelligence and science, Nature explains why the world must mitigate the dangers of AI.",
+    "source": "Nature",
+    "date": "2026-12-08",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41586-026-11510-7",
+    "title": "A universal log for medical AI",
+    "link": "https://www.nature.com/articles/s41586-026-11510-7",
+    "authors": [
+      "Ayush Noori",
+      "Aaron E. Boussina",
+      "Hai Ho Bich",
+      "James Anibal",
+      "Julia Maslinski",
+      "Manuel Burger",
+      "Martin Faltys",
+      "Adam Rodman",
+      "Alan Karthikesalingam",
+      "Alessandro Blasimme",
+      "Annelia Itwaru",
+      "Ben Kaplan",
+      "Bilal A. Mateen",
+      "Christopher A. Longhurst",
+      "Daniel Yang",
+      "Dave deBronkart",
+      "Effy Vayena",
+      "Fedor Sergeev",
+      "Gauden Galea",
+      "Ha Thi Hai Duong",
+      "Harold F. Wolf III",
+      "Jacob Waxman",
+      "Joerg C. Schefold",
+      "Joshua C. Mandel",
+      "Juliana Rotich",
+      "Kenneth D. Mandl",
+      "Lily Poursoltan",
+      "Maryam Mustafa",
+      "Melissa Miles",
+      "Nigam H. Shah",
+      "Noa Dagan",
+      "Pavan Bodanki",
+      "Peter Lee",
+      "Philipp Koralus",
+      "Prathamesh Parchure",
+      "Prem Timsina",
+      "Ran D. Balicer",
+      "Robert Korom",
+      "Scott Mahoney",
+      "Seth Hain",
+      "Tien Yin Wong",
+      "Trevor Mundel",
+      "Vivek Natarajan",
+      "Ankit Sakhuja",
+      "Benjamin S. Glicksberg",
+      "C. Louise Thwaites",
+      "Gunnar Rätsch",
+      "Karandeep Singh",
+      "David A. Clifton",
+      "Isaac S. Kohane",
+      "Marinka Zitnik"
+    ],
+    "summary": "Nature, Published online: 08 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11510-7\">doi:10.1038/s41586-026-11510-7</a>A universal log for medical AI",
+    "source": "Nature",
+    "date": "2026-12-08",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03965-5",
+    "title": "How to advance universal health coverage in the poorest countries",
+    "link": "https://www.nature.com/articles/d41586-026-03965-5",
+    "authors": [
+      "Fabian Moser",
+      "Kalipso Chalkidou",
+      "Polydor Kabila",
+      "Anurag Kumar",
+      "Catherine Kyobutungi",
+      "Kelechi Ohiri",
+      "Kumanan Rasanathan",
+      "Beck Smith",
+      "John-Arne Røttingen"
+    ],
+    "summary": "Nature, Published online: 08 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03965-5\">doi:10.1038/d41586-026-03965-5</a>Aid donors should redirect global health funding from fragmented single-disease programmes towards boosting primary care in low-income countries.",
+    "source": "Nature",
+    "date": "2026-12-08",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-04018-7",
+    "title": "Fast-warming Arctic sets record for greenness in 2026",
+    "link": "https://www.nature.com/articles/d41586-026-04018-7",
+    "authors": [
+      "James Dinneen"
+    ],
+    "summary": "Nature, Published online: 08 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04018-7\">doi:10.1038/d41586-026-04018-7</a>The Arctic Report Card, which lost US government support this year, also describes the first acidified ocean basin.",
+    "source": "Nature",
+    "date": "2026-12-08",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03970-8",
+    "title": "The NSF has never gone this long without a permanent leader — and there’s no end in sight",
+    "link": "https://www.nature.com/articles/d41586-026-03970-8",
+    "authors": [
+      "Dan Garisto"
+    ],
+    "summary": "Nature, Published online: 08 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03970-8\">doi:10.1038/d41586-026-03970-8</a>National Science Foundation staff members told Nature that the agency will appoint another temporary director when the current one leaves at the end of the year.",
+    "source": "Nature",
+    "date": "2026-12-08",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03961-9",
+    "title": "The world is facing a critical shortage of metals — these rock-eating microbes could help",
+    "link": "https://www.nature.com/articles/d41586-026-03961-9",
+    "authors": [
+      "James Dinneen"
+    ],
+    "summary": "Nature, Published online: 08 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03961-9\">doi:10.1038/d41586-026-03961-9</a>Bioengineers are developing specialized microbes to extract key metals from ore leftover from mining.",
+    "source": "Nature",
+    "date": "2026-12-08",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03618-7",
+    "title": "Accelerating extinction risk for reef-building corals",
+    "link": "https://www.nature.com/articles/d41586-026-03618-7",
+    "authors": [
+      "Helen F. Yan",
+      "Nicholas K. Dulvy"
+    ],
+    "summary": "Nature, Published online: 08 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03618-7\">doi:10.1038/d41586-026-03618-7</a>One-quarter of a century’s worth of extinction-risk assessments reveal a growing threat to corals worldwide, redoubling the impetus to lower carbon dioxide levels.",
+    "source": "Nature",
+    "date": "2026-12-08",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41586-026-11508-1",
+    "title": "Author Correction: Estimation and mapping of the missing heritability of human phenotypes",
+    "link": "https://www.nature.com/articles/s41586-026-11508-1",
+    "authors": [
+      "Pierrick Wainschtein",
+      "Yuanxiang Zhang",
+      "Jeremy Schwartzentruber",
+      "Irfahan Kassam",
+      "Julia Sidorenko",
+      "Petko P. Fiziev",
+      "Huanwei Wang",
+      "Jeremy McRae",
+      "Richard Border",
+      "Noah Zaitlen",
+      "Sriram Sankararaman",
+      "Michael E. Goddard",
+      "Jian Zeng",
+      "Peter M. Visscher",
+      "Kyle Kai-How Farh",
+      "Loic Yengo"
+    ],
+    "summary": "Nature, Published online: 08 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11508-1\">doi:10.1038/s41586-026-11508-1</a>Author Correction: Estimation and mapping of the missing heritability of human phenotypes",
+    "source": "Nature",
+    "date": "2026-12-08",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-04011-0",
+    "title": "Daily briefing: How to create an unpoppable bubble",
+    "link": "https://www.nature.com/articles/d41586-026-04011-0",
+    "authors": [
+      "Flora Graham"
+    ],
+    "summary": "Nature, Published online: 07 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04011-0\">doi:10.1038/d41586-026-04011-0</a>A vibrating surface keeps bubbles stable for days. Plus, OpenAI has claimed to have disproved the last open question of the Poincaré conjecture.",
+    "source": "Nature",
+    "date": "2026-12-07",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80012-x",
+    "title": "Experimental observation of milliradian-resolved metasurface angular multiplexing",
+    "link": "https://www.nature.com/articles/s41467-026-80012-x",
+    "authors": [
+      "Yanjun Bao",
+      "Zhijun Tang",
+      "Zehao Dong",
+      "Zhengjie Liang",
+      "Baojun Li"
+    ],
+    "summary": "Nature Communications, Published online: 09 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80012-x\">doi:10.1038/s41467-026-80012-x</a>Using two cascaded metasurfaces, researchers switch holographic images with incidence angle steps of about 2 milliradians and encode 121 independent images within a narrow angular window, greatly expanding angle-multiplexed optical capacity.",
+    "source": "Nature Communications",
+    "date": "2026-12-09",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80156-w",
+    "title": "DYRK1A lactylation-driven feedback loop promotes chemotherapy resistance in esophageal cancer",
+    "link": "https://www.nature.com/articles/s41467-026-80156-w",
+    "authors": [
+      "Simin Zhao",
+      "Xiangyu Wang",
+      "Chengjuan Zhang",
+      "Haibo Sun",
+      "Yanzhi Mi",
+      "Zhuo Pan",
+      "Ting Wang",
+      "Feifei Liu",
+      "Zihan Zhang",
+      "Rui Wang",
+      "Xiaodan Shi",
+      "Yueming He",
+      "Qingxin Xia",
+      "Kangdong Liu",
+      "Zigang Dong"
+    ],
+    "summary": "Nature Communications, Published online: 09 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80156-w\">doi:10.1038/s41467-026-80156-w</a>Metabolic changes can enable esophageal tumors to resist neoadjuvant chemotherapy. Here, the authors show that lactylation of the kinase DYRK1A promotes glycolysis and treatment resistance, while targeting this pathway improve therapeutic response in mouse models and help predict patient outcomes.",
+    "source": "Nature Communications",
+    "date": "2026-12-09",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79868-w",
+    "title": "Kinetic stabilization of weakly-coordinating inks toward industrial-scale fabrication of lead halide perovskites",
+    "link": "https://www.nature.com/articles/s41467-026-79868-w",
+    "authors": [
+      "Hongyu Wang",
+      "Chong Liu",
+      "Qing Zhang",
+      "Lingyuan Wang",
+      "Yu Zhao",
+      "Hengyu Zhang",
+      "Wei Gong",
+      "Yiping Li",
+      "Lin Gui",
+      "Hongxing Tian",
+      "Shijian Chen",
+      "Shaohang Wu",
+      "Qian Chen",
+      "Shangshang Chen",
+      "Zhenyi Ni",
+      "Biwei Xiao",
+      "Antonio Abate",
+      "Yaohua Mai",
+      "Yehao Deng"
+    ],
+    "summary": "Nature Communications, Published online: 09 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-79868-w\">doi:10.1038/s41467-026-79868-w</a>Perovskite solar cells benefit from solution processing, but precursor colloids are unstable in weakly coordinating solvents. Wang et al. used trace polyvinylpyrrolidone to prevent aggregation, enabling stable solutions for efficient large modules with better flexibility in manufacturing.",
+    "source": "Nature Communications",
+    "date": "2026-12-09",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80250-z",
+    "title": "Electrochemical switching of infrared radiative rectification for dynamic unidirectional thermoregulation films",
+    "link": "https://www.nature.com/articles/s41467-026-80250-z",
+    "authors": [
+      "Qingchao Fan",
+      "Zhuwang Shao",
+      "Zaiyuan Zhang",
+      "Yongqiang Guo",
+      "Bingwei Bao",
+      "Xilu Wu",
+      "Yingying Hao",
+      "Yaogang Li",
+      "Qinghong Zhang",
+      "Chengyi Hou",
+      "Kerui Li",
+      "Hongzhi Wang"
+    ],
+    "summary": "Nature Communications, Published online: 09 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80250-z\">doi:10.1038/s41467-026-80250-z</a>The authors develop films that use electrochemical switching to control infrared radiative rectification. The films enable dynamic unidirectional thermoregulation by changing the preferred direction of radiative heat transfer.",
+    "source": "Nature Communications",
+    "date": "2026-12-09",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79777-y",
+    "title": "Structural mechanisms of monoamine reuptake inhibition by three classes of antidepressants",
+    "link": "https://www.nature.com/articles/s41467-026-79777-y",
+    "authors": [
+      "Huiwen Chen",
+      "Di Wu",
+      "Yaohua Li",
+      "Bowen Zhang",
+      "Cheng Chi",
+      "Ke Wang",
+      "Juquan Jiang",
+      "Bingxing Pan",
+      "Daohua Jiang",
+      "Wenhua Zhang"
+    ],
+    "summary": "Nature Communications, Published online: 09 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-79777-y\">doi:10.1038/s41467-026-79777-y</a>Monoamine reuptake transporters are major targets of antidepressants. Here, authors report cryo-EM structures of human monoamine transporters bound to three classes of antidepressants, revealing the molecular basis of drug inhibition and selectivity.",
+    "source": "Nature Communications",
+    "date": "2026-12-09",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79911-w",
+    "title": "DSCAM preserves neuronal order during radial migration by antagonizing N-cadherin adhesion and UNC5c repulsion",
+    "link": "https://www.nature.com/articles/s41467-026-79911-w",
+    "authors": [
+      "Tao Yang",
+      "Ty Hergenreder",
+      "Macy W. Veling",
+      "Wei-Chih Chang",
+      "Elaine J. Cui",
+      "Yu Wang",
+      "Peter G. Fuerst",
+      "Roman J. Giger",
+      "Xiao-Feng Zhao"
+    ],
+    "summary": "Nature Communications, Published online: 09 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-79911-w\">doi:10.1038/s41467-026-79911-w</a>In the developing mammalian neocortex, precise neuronal positioning relies on orderly radial migration of pyramidal neurons. DSCAM maintains orderly radial migration by regulating inter-neuronal spacing and limiting overtaking, thereby preserving radial migration queues and proper neuronal distribution.",
+    "source": "Nature Communications",
+    "date": "2026-12-09",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80196-2",
+    "title": "Dimeric arsenic-sulfur prodrug nanoassemblies maximize stability and antitumor activity",
+    "link": "https://www.nature.com/articles/s41467-026-80196-2",
+    "authors": [
+      "Mengyu Liu",
+      "Xinyu Cui",
+      "Hao Zhang",
+      "Mengze Gao",
+      "Mengyuan Duan",
+      "Jingzhe Sheng",
+      "Jiang Yu",
+      "Shengyao Xu",
+      "Yingjie Zhao",
+      "Chengde Jiang",
+      "Yiming Lu",
+      "Lianwen Qi",
+      "Zhonggui He",
+      "Bingjun Sun",
+      "Qikun Jiang",
+      "Tian Liu",
+      "Jin Sun"
+    ],
+    "summary": "Nature Communications, Published online: 09 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80196-2\">doi:10.1038/s41467-026-80196-2</a>Tumour-targeted prodrug nanoassemblies often face trade-offs between stability, activation and therapeutic efficacy. Here, the authors show that arsenic-sulfur hybrid linkers enable redox-responsive nanoassemblies, with dimeric prodrugs outperforming monomeric and trimeric counterparts in vivo.",
+    "source": "Nature Communications",
+    "date": "2026-12-09",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80465-0",
+    "title": "Mechanism of the hydrated-electron generation from organic chromophores in bulk and at the air-water interface",
+    "link": "https://www.nature.com/articles/s41467-026-80465-0",
+    "authors": [
+      "Hui Dong",
+      "Hongyang Wang",
+      "Ruisi Chang",
+      "Xiufang Song",
+      "Xinyu Song",
+      "Yuxiang Bu"
+    ],
+    "summary": "Nature Communications, Published online: 08 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80465-0\">doi:10.1038/s41467-026-80465-0</a>Hydrated electrons drive various chemical reactions, but how organic chromophores generate them remains unclear. This study reveals that coupled solute-solvent dynamics governs the delayed charge-transfer-to-solvent and hydrated-electron formation.",
+    "source": "Nature Communications",
+    "date": "2026-12-08",
+    "sent": true
+  },
+  {
+    "id": "https://www.pnas.org/doi/abs/10.1073/pnas.2614968123?af=R",
+    "title": "Cryptic species in the dinosaur fossil record",
+    "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2614968123?af=R",
+    "authors": [
+      "James G. NapoliMark J. PowersAlexander A. RuebenstahlJared T. VorisMeghan R. ForcellatiTsogtbaatar ChinzorigBhart-Anjan S. BhullarPeter J. MakovickyAlan H. TurnerPhilip J. CurrieJohn J. FlynnMark A. Norellahttps://ror.org/05qghxh33Department of Anatomical Sciences, Stony Brook University, Stony Brook, NY 11794bhttps://ror.org/03thb3e06Division of Paleontology, American Museum of Natural History, New York, NY 10024chttps://ror.org/01bqnjh41Paleontology, North Carolina Museum of Natural Sciences, Raleigh, NC 27601dhttps://ror.org/0160cpw27Department of Biological Sciences, University of Alberta, Edmonton, AB T6G 2R3, Canadaehttps://ror.org/03v76x132Department of Earth and Planetary Sciences, Yale University, New Haven, CT 06511fhttps://ror.org/03yjb2x39Department of Geoscience, University of Calgary, Calgary, AB T2N 1N4, Canadaghttps://ror.org/03thb3e06Richard Gilder Graduate School, American Museum of Natural History, New York, NY 10024hhttps://ror.org/04tj63d06Department of Biological Sciences, North Carolina State University, Raleigh, NC 27695ihttps://ror.org/04qfh2k37Institute of Paleontology, Mongolian Academy of Sciences, Ulaanbaatar 13330, Mongoliajhttps://ror.org/017zqws13Department of Earth and Environmental Sciences, University of Minnesota-Twin Cities, Minneapolis, MN 55455"
+    ],
+    "summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 51, December 2026. <br />SignificanceDrawing boundaries between species is a fundamental aspect of evolutionary biology, but it can be difficult to determine when differences between fossils indicate that they belonged to different species, or whether these differences were ...",
+    "source": "Proceedings of the National Academy of Sciences: Earth, Atmospheric, and Planetary Sciences",
+    "date": "2026-12-07",
+    "sent": true
+  },
+  {
+    "id": "https://www.pnas.org/doi/abs/10.1093/pnasnexus/pgag405?af=R",
+    "title": "Hydrothermal minerals expand the accessible prebiotic chemical space: Insights from computational reaction networks",
+    "link": "https://www.pnas.org/doi/abs/10.1093/pnasnexus/pgag405?af=R",
+    "authors": [
+      "Chunjiang LiJincheng GuoSiyu AnXiangzhi BaiYan LiBarbara Romanowicz"
+    ],
+    "summary": "PNAS Nexus, Volume 5, Issue 12, November 2026. <br />Hydrothermal systems have long been proposed as plausible cradles for the chemical origin of life, yet how hydrothermal minerals shape the synthetic potential of prebiotic chemical networks remains poorly understood. Here, we construct a six-layered ...",
+    "source": "Proceedings of the National Academy of Sciences: Earth, Atmospheric, and Planetary Sciences",
+    "date": "2026-11-23",
+    "sent": true
+  },
+  {
+    "id": "https://www.pnas.org/doi/abs/10.1093/pnasnexus/pgag411?af=R",
+    "title": "High-flux subduction and volatile recycling linked to porphyry copper formation over 1.8 billion years",
+    "link": "https://www.pnas.org/doi/abs/10.1093/pnasnexus/pgag411?af=R",
+    "authors": [
+      "R Dietmar MüllerEhsan FarahbakhshBrent McInnesMaria SetonAdriana DutkiewiczFabian KohlmannXiyuan BaoBarbara Romanowicz"
+    ],
+    "summary": "PNAS Nexus, Volume 5, Issue 12, November 2026. <br />Porphyry copper deposits supply more than 60% of the world's copper, yet their occurrence through geological time is highly uneven despite the long-lived presence of subduction. Existing models emphasize magmatic fluid evolution and host rock properties, ...",
+    "source": "Proceedings of the National Academy of Sciences: Earth, Atmospheric, and Planetary Sciences",
+    "date": "2026-11-21",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012825226004046",
+    "title": "A review of the petrology, phase equilibria, geochemistry, and selenodynamic significance of the ferroan anorthosite suite and the early differentiation of the Moon",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012825226004046?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: February 2027<b>Source:</b> Earth-Science Reviews, Volume 285Author(s): Shantanu Keshav",
+    "source": "ScienceDirect Publication: Earth-Science Reviews",
+    "date": "2026-12-09",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S001282522600406X",
+    "title": "Australasian tektites in China",
+    "link": "https://www.sciencedirect.com/science/article/pii/S001282522600406X?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: Available online 7 December 2026<b>Source:</b> Earth-Science ReviewsAuthor(s): Qing Pan, Zhiyong Xiao, Pan Yan, Yizhen Ma, Hejiu Hui, Yang Li, Xiyao Li, Yichen Wang, Rui Xu, Yunhua Wu, Zhi Cao",
+    "source": "ScienceDirect Publication: Earth-Science Reviews",
+    "date": "2026-12-09",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL122906",
+    "title": "Constraining the Distribution and Evolution of Surface Rock Populations Across the Lunar Maria",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL122906?af=R",
+    "authors": [
+      "C. A. Nypaver, \nG. A. Morgan"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-07",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL125599",
+    "title": "A Scale‐Consistent Reference‐Free Framework for Earth Observation Data Evaluation and Fusion: Application to Surface Solar Radiation",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125599?af=R",
+    "authors": [
+      "Yutian Hou, \nHongrong Shi, \nChunlin Huang, \nJiangjiang Xia, \nDisong Fu, \nDazhi Yang, \nZipeng Dong, \nChuang Sun, \nXiangao Xia"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-07",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL125035",
+    "title": "Slab‐Driven Three‐Stage Lithospheric Thinning and Mesozoic Magmatism in South China",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125035?af=R",
+    "authors": [
+      "Ya‐Nan Shi, \nZeng‐Qian Hou, \nJason P. Morgan"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 23, 16 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-07",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0016703726008008",
+    "title": "Lunar aqueous activity revealed by magnetite veinlets in Chang’e-6 soil",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0016703726008008?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: Available online 7 December 2026<b>Source:</b> Geochimica et Cosmochimica ActaAuthor(s): Tian-Ran Du, Lang Zhang, Han-Bin Gao, Yan-Jun Guo, Ru-Cheng Wang, Qiang Zheng, Ai-Cheng Zhang",
+    "source": "ScienceDirect Publication: Geochimica et Cosmochimica Acta",
+    "date": "2026-12-09",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0016703726007982",
+    "title": "Experimental investigation of sulfur-releasing behaviors during diapir melting of carbonaceous pelites under subarc conditions",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0016703726007982?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: Available online 7 December 2026<b>Source:</b> Geochimica et Cosmochimica ActaAuthor(s): Wenqing Sun, Renbiao Tao, Jintao Zhu, ZengLi Guo, Rixang Wang, Lidong Dai, Vincenzo Stagno",
+    "source": "ScienceDirect Publication: Geochimica et Cosmochimica Acta",
+    "date": "2026-12-09",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0016703726007970",
+    "title": "Multi-element partitioning into nanocrystalline vaterite and implications for foraminieral vital effects",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0016703726007970?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: Available online 7 December 2026<b>Source:</b> Geochimica et Cosmochimica ActaAuthor(s): Chen Zhu, Qianyuan Sun, Cheng Cao, Liang Zhao, Tianyu Chen",
+    "source": "ScienceDirect Publication: Geochimica et Cosmochimica Acta",
+    "date": "2026-12-09",
+    "sent": true
+  },
+  {
     "id": "https://www.nature.com/articles/d41586-026-03901-7",
     "title": "Versatile antibody defangs two types of snake-venom toxins",
     "link": "https://www.nature.com/articles/d41586-026-03901-7",
