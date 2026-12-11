@@ -1,5 +1,1053 @@
 [
   {
+    "id": "https://www.nature.com/articles/d41586-026-03914-2",
+    "title": "Three maths problems AI is yet to crack: ‘twin primes’, polynomials and well-behaved shapes",
+    "link": "https://www.nature.com/articles/d41586-026-03914-2",
+    "authors": [
+      "Davide Castelvecchi"
+    ],
+    "summary": "Nature, Published online: 11 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03914-2\">doi:10.1038/d41586-026-03914-2</a>Artificial intelligence has torn through some of the toughest problems in mathematics — but there will always be questions left to answer.",
+    "source": "Nature",
+    "date": "2026-12-11",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03530-0",
+    "title": "The last famous astronaut",
+    "link": "https://www.nature.com/articles/d41586-026-03530-0",
+    "authors": [
+      "June Emerson Gray"
+    ],
+    "summary": "Nature, Published online: 11 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03530-0\">doi:10.1038/d41586-026-03530-0</a>Reality check.",
+    "source": "Nature",
+    "date": "2026-12-11",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-04061-4",
+    "title": "‘Almost all important scientific discoveries will involve AI’: Anthropic co-founder on what’s coming",
+    "link": "https://www.nature.com/articles/d41586-026-04061-4",
+    "authors": [
+      "Nisha Gaind",
+      "Davide Castelvecchi"
+    ],
+    "summary": "Nature, Published online: 11 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04061-4\">doi:10.1038/d41586-026-04061-4</a>Anthropic’s chief scientist Jared Kaplan talks about the company’s focus on biomedical research — and how the firm never planned to ‘solve’ mathematics.",
+    "source": "Nature",
+    "date": "2026-12-11",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-04041-8",
+    "title": "This ‘immortal’ jellyfish can escape death — now biologists know how",
+    "link": "https://www.nature.com/articles/d41586-026-04041-8",
+    "authors": [
+      "Gemma Conroy"
+    ],
+    "summary": "Nature, Published online: 10 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04041-8\">doi:10.1038/d41586-026-04041-8</a>A tiny jellyfish that can return to a youthful state might offer clues about how to reverse ageing.",
+    "source": "Nature",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03850-1",
+    "title": "What’s a Nobel prize really worth?",
+    "link": "https://www.nature.com/articles/d41586-026-03850-1",
+    "authors": [
+      "Elliot Yates"
+    ],
+    "summary": "Nature, Published online: 10 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03850-1\">doi:10.1038/d41586-026-03850-1</a>Inflation, taxation and adjustments by the Nobel Foundation mean that science’s most famous prize is not always as valuable as it seems.",
+    "source": "Nature",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-04063-2",
+    "title": "AI researchers’ big fear: being responsible for a technology they do not control",
+    "link": "https://www.nature.com/articles/d41586-026-04063-2",
+    "authors": [
+      "Elizabeth Gibney"
+    ],
+    "summary": "Nature, Published online: 10 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04063-2\">doi:10.1038/d41586-026-04063-2</a>At the NeurIPS AI conference, scientists are grappling with the feeling that they are losing grip on the most powerful forms of the technology they helped to create.",
+    "source": "Nature",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41586-026-11471-x",
+    "title": "Author Correction: Discovery of WRN inhibitor HRO761 with synthetic lethality in MSI cancers",
+    "link": "https://www.nature.com/articles/s41586-026-11471-x",
+    "authors": [
+      "Stephane Ferretti",
+      "Jacques Hamon",
+      "Ruben de Kanter",
+      "Clemens Scheufler",
+      "Rita Andraos-Rey",
+      "Stephanie Barbe",
+      "Elisabeth Bechter",
+      "Jutta Blank",
+      "Vincent Bordas",
+      "Ernesta Dammassa",
+      "Andrea Decker",
+      "Noemi Di Nanni",
+      "Marion Dourdoigne",
+      "Elena Gavioli",
+      "Marc Hattenberger",
+      "Alisa Heuser",
+      "Christelle Hemmerlin",
+      "Jürgen Hinrichs",
+      "Grainne Kerr",
+      "Laurent Laborde",
+      "Isabel Jaco",
+      "Eloísa Jiménez Núñez",
+      "Hans-Joerg Martus",
+      "Cornelia Quadt",
+      "Markus Reschke",
+      "Vincent Romanet",
+      "Fanny Schaeffer",
+      "Joseph Schoepfer",
+      "Maxime Schrapp",
+      "Ross Strang",
+      "Hans Voshol",
+      "Markus Wartmann",
+      "Sarah Welly",
+      "Frédéric Zécri",
+      "Francesco Hofmann",
+      "Henrik Möbitz",
+      "Marta Cortés-Cros"
+    ],
+    "summary": "Nature, Published online: 10 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11471-x\">doi:10.1038/s41586-026-11471-x</a>Author Correction: Discovery of WRN inhibitor HRO761 with synthetic lethality in MSI cancers",
+    "source": "Nature",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-04009-8",
+    "title": "Brains co-opted by cancer can unleash damage across the body",
+    "link": "https://www.nature.com/articles/d41586-026-04009-8",
+    "authors": [
+      "Elie Dolgin"
+    ],
+    "summary": "Nature, Published online: 10 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04009-8\">doi:10.1038/d41586-026-04009-8</a>A single mutation sparks tumour–brain communication that helps cancer to grow.",
+    "source": "Nature",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-04030-x",
+    "title": "What the world’s fastest growing bacteria are teaching biologists about evolution",
+    "link": "https://www.nature.com/articles/d41586-026-04030-x",
+    "authors": [
+      "Ewen Callaway"
+    ],
+    "summary": "Nature, Published online: 10 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04030-x\">doi:10.1038/d41586-026-04030-x</a>Bacteria growing continuously in specialized vessels have become remarkably fast at cell replication.",
+    "source": "Nature",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-04042-7",
+    "title": "New AlphaFold model maps hidden chemical signals in cells",
+    "link": "https://www.nature.com/articles/d41586-026-04042-7",
+    "authors": [
+      "Ewen Callaway"
+    ],
+    "summary": "Nature, Published online: 10 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04042-7\">doi:10.1038/d41586-026-04042-7</a>The tool predicts the activity of ‘kinase’ enzymes and could be a component of a future virtual cell.",
+    "source": "Nature",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41586-026-11529-w",
+    "title": "Author Correction: Food systems transformation would reshape global agriculture",
+    "link": "https://www.nature.com/articles/s41586-026-11529-w",
+    "authors": [
+      "Matthew Gibson",
+      "Marina Sundiang",
+      "Daniel Mason-D’Croz",
+      "Thais Diniz Oliveira",
+      "Felicitas Beier",
+      "Lauren Benavidez",
+      "Astrid Bos",
+      "Maksym Chepeliev",
+      "Jonathan Doelman",
+      "Shahnila Dunston",
+      "Shinichiro Fujimori",
+      "Tomoko Hasegawa",
+      "Petr Havlik",
+      "Jordan Hristov",
+      "Jonas Jägermeyr",
+      "Marta Kozicka",
+      "Marijke Kuiper",
+      "Ipsita Kumar",
+      "Page Kyle",
+      "Thijs de Lange",
+      "Benjamin Leon Bodirsky",
+      "Hermann Lotze-Campen",
+      "Hermen Luchtenbelt",
+      "David Meng-Chuen Chen",
+      "Abhijeet Mishra",
+      "Christoph Müller",
+      "Gerald Nelson",
+      "Amanda Palazzo",
+      "Ignacio Perez Dominguez",
+      "Alexander Popp",
+      "Ronald Sands",
+      "Marco Springmann",
+      "Elke Stehfest",
+      "Timothy B. Sulser",
+      "Kiyoshi Takahashi",
+      "Gianmaria Tassinari",
+      "Ferike Thom",
+      "Philip Thornton",
+      "Kazuaki Tsuchiya",
+      "Willem-Jan van Zeist",
+      "Hans van Meijl",
+      "Dominique van der Mensbrugghe",
+      "Detlef Van Vuuren",
+      "Hannah H. E. van Zanten",
+      "Isabelle Weindl",
+      "Keith Wiebe",
+      "Xin Zhao",
+      "Mario Herrero"
+    ],
+    "summary": "Nature, Published online: 10 December 2026; <a href=\"https://www.nature.com/articles/s41586-026-11529-w\">doi:10.1038/s41586-026-11529-w</a>Author Correction: Food systems transformation would reshape global agriculture",
+    "source": "Nature",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.ael6226?af=R",
+    "title": "Simulation theory goes to space",
+    "link": "https://www.science.org/doi/abs/10.1126/science.ael6226?af=R",
+    "authors": [
+      "Matthew Kleban"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1194-1194, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aej0110?af=R",
+    "title": "Animating Earth",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aej0110?af=R",
+    "authors": [
+      "Nathaniel Comfort"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1193-1193, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.adz5646?af=R",
+    "title": "A martian meteorite that formed ≳4.1 billion years ago samples Mars’ early crust and mantle",
+    "link": "https://www.science.org/doi/abs/10.1126/science.adz5646?af=R",
+    "authors": [
+      "Yang Liu, Lee M. Saper, Elizabeth Ann Bell, Chi Ma, Haoyu Li, Jinping Hu, Yunbin Guan, Hayward Melton, Alicia M. Cruz-Uribe, Teng Ee Yap, François L. H. Tissot, Claire E. Bucholz, Karen Ziegler, Carl B. Agee"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1232-1237, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-10-29",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aed1271?af=R",
+    "title": "A tumor-to-brainstem circuit drives sympathetic outflow and myelopoiesis in BAP1-deficient cancers",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aed1271?af=R",
+    "authors": [
+      "Xupeng Yang, Chen Yang, Yingcheng Wu, Wenying Xu, Haoyu Zhang, Bozhi Luo, Xifu Cheng, Jiaqiang Ma, Yanan Xu, Yuanzhou Zhang, Jingying Hu, Ningzhe Li, Dan Zhao, Zheng Gao, Jian Zhou, Rutao Cui, Daming Gao, Wenxin Qin, Wei Hua, Jia Fan, Cun Wang, Qiang Gao"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aed2894?af=R",
+    "title": "Cytoplasmic NLP7 nitrate sensor activates Ca2+-CPK-TOR circuitry to remodel shoot growth",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aed2894?af=R",
+    "authors": [
+      "Yongqi Yu, Ziwei Lin, Aping Guo, Zhuoran Lin, Di Liu, Ruiyuan Zhang, Jinwoo Shin, Lin Shi, Yue Wu, Matthew McCormack, Lei Li, Jen Sheen, Kun-hsiang Liu"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aed6509?af=R",
+    "title": "Early-life conditions shape lifetime reproductive outcomes in a wild mammal",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aed6509?af=R",
+    "authors": [
+      "Lauren Petrullo, David M. Delaney, Stan Boutin, Jeffrey E. Lane, Andrew G. McAdam, Ben Dantzer"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1243-1247, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aee1827?af=R",
+    "title": "Uniformly strained stable phase-pure FAPbI3 perovskite photovoltaics",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aee1827?af=R",
+    "authors": [
+      "Mostafa Othman, Austin G. Kuba, Madhubanti Mukherjee, Victor Boureau, Deniz Türkay, Chiara Ongaro, Vladislav Slama, Anaël Jaffrès, Virginia Carnevali, Julian A. Steele, Eduardo Solano, Jonathan S. Austin, Pascal Schouwink, Andrea Vezzosi, Nikolaos Lempesis, Hugo James André Quest, Kerem Artuk, Jonas Lasse Diekmann, Hilal Aybike Can, Daniel A. Jacobs, Michele De Bastiani, Adriana Paracchino, Lisa Champault, Huygen J. Jöbsis, Maartje van der Meer, Mounir D. Mensi, Amit Kumar Sachan, Muzhi Li, Stefan Zeiske, Bin Chen, Sandra Jenatsch, Mark Khenkin, Steven Melendez, Marko Remec, Carolin Ulbrich, Wolfgang Tress, Sascha Feldmann, Nicholas Rolston, Fan Fu, Tom J. Savenije, Nicolas Blondiaux, Edward H. Sargent, Ursula Rothlisberger, Quentin Jeangros, Christophe Ballif, Aïcha Hessler-Wyser, Christian M. Wolff"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aee9865?af=R",
+    "title": "Multidisciplinary approach reveals archaeological Indigenous breads in the Amazon",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aee9865?af=R",
+    "authors": [
+      "Laura Pereira Furquim, Kelly Brandão, Deepak Kumar Jha, Daniel Cangussu, Jennifer Watling, Sadie Weber, Ximena Villagran, André Strauss, Carlos Augusto da Silva, Valérie F. Schwab, Gerd Gleixner, Ricardo Fernandes, Gilton Mendes dos Santos, Eduardo Neves, Patrick Roberts"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1220-1225, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aef3421?af=R",
+    "title": "CO2-driven chemical recycling of dynamic polymers",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aef3421?af=R",
+    "authors": [
+      "Ru Qiao, Hongxi Luo, Zhi-Qiang Wang, Yuanxin Deng, Da-Hui Qu, He Tian, Ben L. Feringa, Qi Zhang"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1248-1253, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aeh5125?af=R",
+    "title": "Neural correlates of combinatorial reasoning in the dorsolateral prefrontal cortex",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aeh5125?af=R",
+    "authors": [
+      "Tao Hong and William R. Stauffer"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1226-1231, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aei0873?af=R",
+    "title": "Coupling of electron-bifurcation modules powers aromatic ring reduction",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aei0873?af=R",
+    "authors": [
+      "Lena Appel, Anuj Kumar, Davide Tamborrini, Tomas C. Pascoa, Kanwal Kayastha, Ulrich Ermler, Tim Kettler, Stefan Bohn, Tristan Reif-Trauttmansdorff, Benjamin D. Engel, Jan M. Schuller, Matthias Boll"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aei8587?af=R",
+    "title": "Androgen deprivation induces prostate epithelial ferroptosis",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aei8587?af=R",
+    "authors": [
+      "Weiping Li, Jing-Bo Zhou, Zejian Wang, Fereshteh Zandkarimi, Sviatlana N. Samovich, Tal Hirschhorn, Teresa A. Milner, Shouhong Xuan, John R. Christin, Caroline J. Laplaca, Andrew S. Greenberg, John P. Chute, Hanina Hibshoosh, Hülya Bayir, Valerian E. Kagan, Brent R. Stockwell, Michael M. Shen"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aej0828?af=R",
+    "title": "Decoupling the molecular origins of epilepsy and cognitive dysfunction in mTORC1-mediated disease",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aej0828?af=R",
+    "authors": [
+      "James T. Okoh, Jacqunae L. Mays, Dasol Han, Emily Brumley, Jin Park, Sudha Janaki-Raman, Edward D. Kantz, Isabella Biscocho, Lingjie He, Ping J. Zhu, Jillian L. Waters, Sean W. Dooling, Hongyi Zhou, Nicolas A. DeBeaubien, Lynnette N. Jackson, Vasiliki Karalis, Santosh Kumar Kuncha, Yuwei Liu, Lucas C. Reineke, Advait Subramanian, Paymaan Jafar-Nejad, Peter Walter, Jeannie Chin, Mauro Costa-Mattioli"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aej9101?af=R",
+    "title": "Geometric-phase resonators",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aej9101?af=R",
+    "authors": [
+      "Daria Smirnova, Yuma Kawaguchi, Filipp Komissarenko, Daria Kafeeva, Dmitry Yasnov, Svetlana Kiriushechkina, Anton Vakulenko, Andrea Alù, Jeffery Allen, Monica Allen, Alexander B. Khanikaev"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1254-1258, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aeg1460?af=R",
+    "title": "Meta–decision-making in hierarchical planning",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aeg1460?af=R",
+    "authors": [
+      "Tianyuan Teng and Peter Dayan"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1259-1264, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aeg6262?af=R",
+    "title": "Mechanically assisted symmetry reconstruction for extraordinary piezoelectricity",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aeg6262?af=R",
+    "authors": [
+      "Jinhui Fan, Xiaoyan Lu, Chonghe Wang, Yunpeng Ma, Zijian Hong, Yuzhao Qi, Yanzhe Dong, Xiaoyue Zhang, Chuchu Yang, Yongchun Zou, Xu Zheng, Jiemei Yang, Xiaolong Li, Qian Li, Xiang Xu, Si-Young Choi, Jiyan Dai, Wenwu Cao, Dragan Damjanovic, Hui Li"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1214-1219, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aeg9760?af=R",
+    "title": "Petroseismic evidence for eruptible magma underneath Toba",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aeg9760?af=R",
+    "authors": [
+      "F. Magrini, L. De Siena, F. Forni, G. Diaferia, N. Riel, B. J. P. Kaus"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1238-1242, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-03",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aea1196?af=R",
+    "title": "Ancient evolution of human pathogens",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aea1196?af=R",
+    "authors": [
+      "Charlotte J. Houldcroft and Christina Warinner"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1197-1204, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aeo8539?af=R",
+    "title": "In Other Journals",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aeo8539?af=R",
+    "authors": [
+      "Corinne Simonti, and Jesse Smith, Mattia Maroso, Stella M. Hurtley, Marc S. Lavine, Madeleine Seale, Brad Wible, and Jesse Smith"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1206-1207, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aeo8540?af=R",
+    "title": "Without a permission slip",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aeo8540?af=R",
+    "authors": [
+      "Navid B. Saleh"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1266-1266, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aen2301?af=R",
+    "title": "The X-factor for breaking down carbon rings",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aen2301?af=R",
+    "authors": [
+      "John W. Peters and Nishya Mohamed-Raseek"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1184-1185, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aen2719?af=R",
+    "title": "GATOR aid to the rescue",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aen2719?af=R",
+    "authors": [
+      "David M. Feliciano"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1183-1184, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aen3292?af=R",
+    "title": "Prostate cancer death by ferroptosis",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aen3292?af=R",
+    "authors": [
+      "Sophia Manukian and Scott J. Dixon"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1186-1187, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aen3852?af=R",
+    "title": "How cancer recruits the brain",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aen3852?af=R",
+    "authors": [
+      "Frank Winkler"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1187-1188, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aem8406?af=R",
+    "title": "Add Arctic amphibians to conservation plans",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aem8406?af=R",
+    "authors": [
+      "Amaël Borzée and Irina V. Maslova"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1196-1196, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aek8712?af=R",
+    "title": "Closing the HBCU research capacity gap",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aek8712?af=R",
+    "authors": [
+      "M. C. Brown"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1195-1196, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aem6771?af=R",
+    "title": "Upgrade tiger corridors in India",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aem6771?af=R",
+    "authors": [
+      "Sandeep Sharma and Trishna Dutta"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1195-1195, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aeo7235?af=R",
+    "title": "Erratum for the Research Article “Height does not impair the hydraulic system of the tallest tropical Dipterocarp trees”",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aeo7235?af=R",
+    "authors": [],
+    "summary": "Science, Volume 394, Issue 6829, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aeo7900?af=R",
+    "title": "Erratum for the Report “Lacking control increases illusory pattern perception”",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aeo7900?af=R",
+    "authors": [],
+    "summary": "Science, Volume 394, Issue 6829, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aeo8962?af=R",
+    "title": "Power struggle",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aeo8962?af=R",
+    "authors": [
+      "Catherine Offord"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1178-1182, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aeo8976?af=R",
+    "title": "Researchers unlock new rules of blood-brain barrier",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aeo8976?af=R",
+    "authors": [
+      "Jennie Erin Smith"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1168-1169, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aeo8977?af=R",
+    "title": "A workhorse of quantum computing gets a long-overdue makeover",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aeo8977?af=R",
+    "authors": [
+      "Zack Savitsky"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1170-1171, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aeo8978?af=R",
+    "title": "HHS proposal would ease ethical oversight of some human studies",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aeo8978?af=R",
+    "authors": [
+      "Sara Reardon"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1171-1172, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aeo8979?af=R",
+    "title": "A 1977 pandemic killed 700,000 people, right? No, it didn’t",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aeo8979?af=R",
+    "authors": [
+      "Kai Kupferschmidt"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1172-1173, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aeo8980?af=R",
+    "title": "Sulfur may supercharge horses’ athletic prowess",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aeo8980?af=R",
+    "authors": [
+      "Erik Stokstad"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1173-1174, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aeo8981?af=R",
+    "title": "NIH plans mandate to post papers as preprints",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aeo8981?af=R",
+    "authors": [
+      "Jeffrey Brainard"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1174-1175, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aeo8982?af=R",
+    "title": "Human ancestors butchered an elephant 2.6 million years ago",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aeo8982?af=R",
+    "authors": [
+      "Ann Gibbons"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1176-1177, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aeo9273?af=R",
+    "title": "U.S. rollout of ultraprocessed food definition baffles researchers",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aeo9273?af=R",
+    "authors": [
+      "Dan Charles"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1177-1177, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aen6220?af=R",
+    "title": "Answering biology’s biggest questions requires mesoscale exploration",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aen6220?af=R",
+    "authors": [
+      "Qionghai Dai"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aen8879?af=R",
+    "title": "The science of social media in court",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aen8879?af=R",
+    "authors": [
+      "Jay J. Van Bavel"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1163-1163, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aej1866?af=R",
+    "title": "Research to improve the psychological well-being of dogs",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aej1866?af=R",
+    "authors": [
+      "Kafui Dzirasa, Margaret Gruen, Jean Mary Zarate, Ishmail Abdus-Saboor, Raag Airan, David Anderson, Sharon Campbell, David E. Carlson, Frances Chen, Tonya Cherukuri, Latasha Crawford, Gail C. Golab, C. Rory Goodwin, Anamarie Johnson, Shaniece Jones, Conor Liston, Hannes Lohi, Erica Kimmerling, Stephanie A. Montgomery, Louis J. Muglia, Natasha Olby, Sudip S. Parikh, Talmo D. Pereira, Matthias Stangl, Christofer Nelson, Hongkui Zeng, Lindsay Marshall, Kathleen Conlee, and Brian Hare"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1189-1192, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aeo8538?af=R",
+    "title": "In Science Journals",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aeo8538?af=R",
+    "authors": [
+      "Michael Funk, and Keith T. Smith, Phil Szuromi, Sacha Vignieri, Angela Hessler, Jake S. Yeston, Ian S. Osborne, John Foley, Mattia Maroso, Leoma Bere, Corinne Simonti, Michael A. Funk, Priscilla N. Kelly, Stella M. Hurtley, Unnati Sonawala, and Madeleine Seale"
+    ],
+    "summary": "Science, Volume 394, Issue 6829, Page 1205-1207, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41561-026-02148-1",
+    "title": "Large sulfur isotope fractionation suggested during microbial sulfate reduction at low sulfate levels",
+    "link": "https://www.nature.com/articles/s41561-026-02148-1",
+    "authors": [
+      "V. Pasquier",
+      "J. Marin-Carbonne",
+      "D. A. Fike",
+      "G. Paris",
+      "P. Cartigny",
+      "I. Halevy"
+    ],
+    "summary": "Nature Geoscience, Published online: 11 December 2026; <a href=\"https://www.nature.com/articles/s41561-026-02148-1\">doi:10.1038/s41561-026-02148-1</a>Sulfur isotopes in natural pyrites suggest that large microbial fractionations may persist even under sulfate scarcity, suggesting that the early microbial metabolism of dissimilatory sulfate reduction may have been active by about 2.7 Gyr ago.",
+    "source": "Nature Geoscience",
+    "date": "2026-12-11",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80446-3",
+    "title": "Reciprocal dependence between heterochromatic silencing factors promotes pollen germination under heat stress",
+    "link": "https://www.nature.com/articles/s41467-026-80446-3",
+    "authors": [
+      "Lei Li",
+      "Qianqian Hu",
+      "Yi Zhao",
+      "Huaihao Yang",
+      "Xiaoyi Chen",
+      "Zhilin Li",
+      "Yu Zhang",
+      "Binglian Zheng"
+    ],
+    "summary": "Nature Communications, Published online: 11 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80446-3\">doi:10.1038/s41467-026-80446-3</a>Pollen silences most transposable elements despite its loosely packed chromatin, but how this is achieved is unclear. Here, the authors show that ARID1 and HDA6 depend on each other to maintain basal heterochromatin in pollen and support pollen germination under heat stress.",
+    "source": "Nature Communications",
+    "date": "2026-12-11",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80651-0",
+    "title": "Human iPSC models reveal <i>APOE4</i>-induced microglial remodeling and extracellular vesicle dysregulation in AD pathogenesis",
+    "link": "https://www.nature.com/articles/s41467-026-80651-0",
+    "authors": [
+      "Yang You",
+      "Son N. Nguyen",
+      "Sean D. Mann Jr",
+      "Prakruthi Vadakattu",
+      "Takahisa Kanekiyo",
+      "Zhengrong Zhang",
+      "Nibedita Basu Ray",
+      "Angela Duong",
+      "Tony Tuck",
+      "Julia TCW",
+      "Alison M. Goate",
+      "Celeste M. Karch",
+      "Scott A. Shaffer",
+      "Seiko Ikezu",
+      "Maria Paz Gonzalez-Perez",
+      "Wayne W. Poon",
+      "Tsuneya Ikezu"
+    ],
+    "summary": "Nature Communications, Published online: 11 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80651-0\">doi:10.1038/s41467-026-80651-0</a>The study shows that APOE4 reshapes protein profiles in human microglia and the extracellular vesicles they release, disrupting neuronal function and increasing tau pathology, while NF-κB inhibition attenuates these effects.",
+    "source": "Nature Communications",
+    "date": "2026-12-11",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80142-2",
+    "title": "ER fusogens maintain membrane reservoir to ensure brain function",
+    "link": "https://www.nature.com/articles/s41467-026-80142-2",
+    "authors": [
+      "Hanchi Miao",
+      "Yuqi Wang",
+      "Yingying Huang",
+      "Haoyang Zhang",
+      "Lexin Zheng",
+      "Xin Zhou",
+      "Xiaoqun Wang",
+      "Dongmei Tang",
+      "Qing Xie",
+      "Lei Xue",
+      "Junjie Hu"
+    ],
+    "summary": "Nature Communications, Published online: 11 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80142-2\">doi:10.1038/s41467-026-80142-2</a>Why would the endoplasmic reticulum (ER) need to become a web of membranes? Hu and colleagues report that the ER fusogen ATL, by generating the network, allows lipid synthesis sufficient to support cerebellar development and synaptic transmission.",
+    "source": "Nature Communications",
+    "date": "2026-12-11",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80373-3",
+    "title": "HTLV-1c infection and pulmonary disease is defined by chronic T-cell activation and high expression of TIM-3",
+    "link": "https://www.nature.com/articles/s41467-026-80373-3",
+    "authors": [
+      "Ashley Hirons",
+      "Nicholas Hirons",
+      "Lauren Burmas",
+      "Samantha L. Grimley",
+      "Paula Ellenberg",
+      "Ashley Huey Yiing Yap",
+      "Daniel Sijmons",
+      "Sarah Collins",
+      "Mohammad Radwanur Talukder",
+      "Allegra Holloway Vickas",
+      "Kevin John Selva",
+      "Amy W. Chung",
+      "Georges Khoury",
+      "Lloyd Einsiedel",
+      "Jennifer A. Juno",
+      "Damian FJ Purcell"
+    ],
+    "summary": "Nature Communications, Published online: 11 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80373-3\">doi:10.1038/s41467-026-80373-3</a>HTLV-1c infection, endemic in Central Australia, causes chronic T-cell activation with distinctive hallmarks of exhaustion. Hirons et al show that this links to the development of irreversible pulmonary disease and overall poorer health for people living with HTLV-1c.",
+    "source": "Nature Communications",
+    "date": "2026-12-11",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80449-0",
+    "title": "Scalable intensification of CO<sub>2</sub>-to-methanol conversion in polymeric membrane reactors",
+    "link": "https://www.nature.com/articles/s41467-026-80449-0",
+    "authors": [
+      "Jeong-Un Jang",
+      "Hyerim Kim",
+      "Huiryung Heo",
+      "Chun-Jae Yoo",
+      "Kyeongsu Kim",
+      "Dong-Yeun Koh"
+    ],
+    "summary": "Nature Communications, Published online: 11 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80449-0\">doi:10.1038/s41467-026-80449-0</a>This work reports a polymeric hollow fiber membrane reactor that selectively removes water during high pressure carbon dioxide hydrogenation to enhance methanol productivity and overcome equilibrium limits, with process level assessments indicating potential reductions in production costs and carbon footprint.",
+    "source": "Nature Communications",
+    "date": "2026-12-11",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79762-5",
+    "title": "Hepatocyte SERPINE2 attenuates hepatic ischemia-reperfusion injury through E2F1-TRIM28-mediated NRF2 stabilization",
+    "link": "https://www.nature.com/articles/s41467-026-79762-5",
+    "authors": [
+      "Ruiqi Sun",
+      "Suchen Bian",
+      "Zhi Liang",
+      "Jing Zhao",
+      "Ning Wang",
+      "Yating Zhao",
+      "Longjie Yu",
+      "Wentao Zhao",
+      "Xinyu Tong",
+      "Cifeng Cai",
+      "Shiyu Zhang",
+      "Zhe Yang",
+      "Shusen Zheng",
+      "Haiyang Xie",
+      "Penghong Song"
+    ],
+    "summary": "Nature Communications, Published online: 11 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-79762-5\">doi:10.1038/s41467-026-79762-5</a>Ischemia-reperfusion injury can impair liver graft function. Here, the authors show that hepatocyte SERPINE2 limits this injury in mice by stabilizing NRF2 through E2F1 and TRIM28, sustaining antioxidant defence.",
+    "source": "Nature Communications",
+    "date": "2026-12-11",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79974-9",
+    "title": "Non-perturbative THz nonlinearities unlock symmetry-forbidden harmonic generation",
+    "link": "https://www.nature.com/articles/s41467-026-79974-9",
+    "authors": [
+      "Ali Maleki",
+      "Lu Wang",
+      "Ilhem Bargaoui",
+      "Hesam Heydarian",
+      "Wei Cui",
+      "Jean-Michel Guay",
+      "Ksenia Dolgaleva",
+      "Robert W. Boyd",
+      "Thomas Brabec",
+      "Jean-Michel Ménard"
+    ],
+    "summary": "Nature Communications, Published online: 11 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-79974-9\">doi:10.1038/s41467-026-79974-9</a>High-harmonic generation in centrosymmetric materials is typically restricted to odd orders. Here, multi-step saturable transmission in graphene oxide gives rise to coherent even-like terahertz harmonics, providing an unconventional pathway that does not rely on symmetry breaking.",
+    "source": "Nature Communications",
+    "date": "2026-12-11",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80209-0",
+    "title": "Unlocking bacterial cellulose functionalisation: comparative genetic and co-culture strategies in <i>Komagataeibacter</i>",
+    "link": "https://www.nature.com/articles/s41467-026-80209-0",
+    "authors": [
+      "Anastasiya Kishkevich",
+      "Katie Gilmour",
+      "Gianluca Prezza",
+      "Maria Tsampika Manoli",
+      "M. Auxiliadora Prieto",
+      "Martyn Dade-Robertson",
+      "Meng Zhang",
+      "Tom Ellis"
+    ],
+    "summary": "Nature Communications, Published online: 11 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80209-0\">doi:10.1038/s41467-026-80209-0</a>Many Komagataeibacter species can produce bacterial cellulose (BC), however, a direct benchmarking between species is lacking. Here the authors evaluate BC functionalization strategies across four widely used species: K. rhaeticus, K. xylinus, K. medellinensis, and K. sucrofermentans.",
+    "source": "Nature Communications",
+    "date": "2026-12-11",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012825226004034",
+    "title": "Shale deformation across scales: strain localisation, fabric evolution and fluid-mechanical coupling from diagenesis to tectonic deformation",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012825226004034?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: Available online 9 December 2026<b>Source:</b> Earth-Science ReviewsAuthor(s): Christopher K. Morley",
+    "source": "ScienceDirect Publication: Earth-Science Reviews",
+    "date": "2026-12-11",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012821X26006990",
+    "title": "Mercury isotope constraints on the role of volcanism during the Cambrian Explosion",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012821X26006990?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: 1 February 2027<b>Source:</b> Earth and Planetary Science Letters, Volume 699Author(s): Yiquan Ma, Huaguo Wen, Runsheng Yin, Stephen E. Grasby, Philip A.E. Pogge von Strandmann, Fang Hao",
+    "source": "ScienceDirect Publication: Earth and Planetary Science Letters",
+    "date": "2026-12-11",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012821X26007004",
+    "title": "Geochemical heterogeneity and structural context of geothermal-fluid evolution in the Eastern Himalayan Syntaxis",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012821X26007004?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: 1 February 2027<b>Source:</b> Earth and Planetary Science Letters, Volume 699Author(s): Manlin Li, Jihong Qi, Mo Xu, Hongbin Zhan, Hui Li, Qingchun Li, Xiao Li",
+    "source": "ScienceDirect Publication: Earth and Planetary Science Letters",
+    "date": "2026-12-11",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL125778",
+    "title": "Drought Propagation Over Land as a Source of Subseasonal Predictability",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125778?af=R",
+    "authors": [
+      "Sudhanshu Kumar, \nDi Tian"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126454",
+    "title": "The Role of Evolving Tectonic Style in Governing Metal Mineralization in Mountain Belts",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126454?af=R",
+    "authors": [
+      "Alex Copley"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL125988",
+    "title": "Basic State Dependence of the Stratospheric Pathway in the Atmospheric Response to Arctic Sea Ice Loss",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125988?af=R",
+    "authors": [
+      "Elizabeth Collingwood, \nLantao Sun, \nClara Deser, \nIsla Simpson, \nMichael Sigmond"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL125900",
+    "title": "Dominant Pathways of Anomalous Terrestrial Water Storage Loss",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125900?af=R",
+    "authors": [
+      "P. Greve, \nA. Dengri, \nS. P. Heselschwerdt"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126290",
+    "title": "Three‐Dimensional Tracking of a Storm‐Time Low‐Latitude Plasma Patch From Coordinated GOLD Dark Limb Observations and TEC Maps",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126290?af=R",
+    "authors": [
+      "Dexin Ren, \nJiuhou Lei, \nJiatong Gu, \nQi Jiang, \nZhongli Li, \nXuetao Chen"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "10.1029/grl.73707",
+    "title": "Issue Information",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/grl.73707?af=R",
+    "authors": [
+      null
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126762",
+    "title": "Dynamic Prediction of Global ECH Waves in the Magnetosphere Using a Novel Two‐Stage Deep Learning Model",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126762?af=R",
+    "authors": [
+      "Yunxiang Chen, \nQinghua Zhou, \nYihua He, \nFuliang Xiao, \nSi Liu, \nZhoukun Deng, \nSai Zhang, \nZhonglei Gao, \nChang Yang"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GC013204",
+    "title": "Tonian Carbonate δ13C Records in the Northern Flinders Ranges, South Australia: Regional Controls and Global Chemostratigraphic Correlation",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GC013204?af=R",
+    "authors": [
+      "Georgina M. Virgo, \nAlan S. Collins, \nJuraj Farkaš, \nDarwinaji Subarkah, \nMorgan L. Blades, \nFred T. Bowyer, \nElias J. Rugen, \nKathryn J. Amos"
+    ],
+    "summary": "Geochemistry, Geophysics, Geosystems, Volume 27, Issue 12, December 2026.",
+    "source": "Wiley: Geochemistry, Geophysics, Geosystems: Table of Contents",
+    "date": "2026-12-10",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S001670372600801X",
+    "title": "Halogen records of magmatic evolution in the Sierra Nevada Arc and Batholith, California",
+    "link": "https://www.sciencedirect.com/science/article/pii/S001670372600801X?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: Available online 10 December 2026<b>Source:</b> Geochimica et Cosmochimica ActaAuthor(s): César Bucheli, George Segee-Wright, Jaime D. Barnes, Jade Star Lackey, Lisa D. Stockli, Daniel F. Stockli, Justine G. Grabiec, Emily H.G. Cooperdock",
+    "source": "ScienceDirect Publication: Geochimica et Cosmochimica Acta",
+    "date": "2026-12-11",
+    "sent": true
+  },
+  {
     "id": "https://www.nature.com/articles/d41586-026-03991-3",
     "title": "The maggot makes the Malbec",
     "link": "https://www.nature.com/articles/d41586-026-03991-3",
