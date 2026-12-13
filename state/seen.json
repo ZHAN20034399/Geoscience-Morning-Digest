@@ -1,5 +1,293 @@
 [
   {
+    "id": "https://www.nature.com/articles/s41467-026-79870-2",
+    "title": "Intermittent parathyroid hormone employs autonomous and non-autonomous mechanisms to drive osteogenesis from Ebf3-expressing skeletal progenitors",
+    "link": "https://www.nature.com/articles/s41467-026-79870-2",
+    "authors": [
+      "Byron S. K. Chan",
+      "Bingzi Dong",
+      "Majd George",
+      "Juwell Wu",
+      "Birol Ay",
+      "Daniel J. Brooks",
+      "Mary L. Bouxsein",
+      "Benjamin Z. Leder",
+      "Garyfallia Papaioannou",
+      "Karin Gustafsson",
+      "David T. Scadden",
+      "Takashi Nagasawa",
+      "Henry M. Kronenberg",
+      "Charles P. Lin",
+      "Marc N. Wein"
+    ],
+    "summary": "Nature Communications, Published online: 13 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-79870-2\">doi:10.1038/s41467-026-79870-2</a>Intermittent parathyroid hormone administration promotes bone formation from Ebf3-expressing osteoblast progenitors by coordinating changes in cell fate with osteoclast activity.",
+    "source": "Nature Communications",
+    "date": "2026-12-13",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80187-3",
+    "title": "Identification of the upper hair follicle as the EGFR-dependent antimicrobial gatekeeper of the skin",
+    "link": "https://www.nature.com/articles/s41467-026-80187-3",
+    "authors": [
+      "Lena Artner-Gent",
+      "Regina Jin",
+      "Dana Krauß",
+      "Karoline Strobl",
+      "Joana Séneca",
+      "Petra Pjevac",
+      "Bela Hausmann",
+      "Tatiana Chontorotzea",
+      "Jörg Klufa",
+      "Philipp Novoszel",
+      "Martin Holcmann",
+      "Ana Elena Aguilar González",
+      "Johanna Strobl",
+      "Georg Stary",
+      "Thomas Bauer",
+      "Maria Sibilia"
+    ],
+    "summary": "Nature Communications, Published online: 13 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80187-3\">doi:10.1038/s41467-026-80187-3</a>“EGFR safeguards the upper hair follicle’s antimicrobial barrier by controlling beta-defensins and Sprr proteins. Loss of EGFR disrupts microbial homeostasis, drives staphylococcal dysbiosis and folliculitis, mirroring EGFR inhibitor toxicity.”",
+    "source": "Nature Communications",
+    "date": "2026-12-13",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80222-3",
+    "title": "A Synthetic Platform for Systematic Acyl-Group Remodeling to Optimize Terpenoid Bioactivity",
+    "link": "https://www.nature.com/articles/s41467-026-80222-3",
+    "authors": [
+      "Hiromu Kakizawa",
+      "Hiroaki Itoh",
+      "Naoki Kishimoto",
+      "Tae Yasutake",
+      "Kotaro Biwa",
+      "Shogo Misumi",
+      "Masayuki Inoue"
+    ],
+    "summary": "Nature Communications, Published online: 13 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80222-3\">doi:10.1038/s41467-026-80222-3</a>The authors developed a synthetic platform that enables rapid generation of tigilanol tiglate analogues through selective modification of its two acyl groups, producing a library of 100 compounds. Structure-activity relationship studies identified analogues with up to 9-fold higher anticancer activity and 6-fold greater HIV latency-reversing activity, highlighting the potential of this approach for terpenoid drug development.",
+    "source": "Nature Communications",
+    "date": "2026-12-13",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80771-7",
+    "title": "Gapless telomere-to-telomere genome of allopolyploid <i>Abelmoschus esculentus</i> provides insights into its origin, evolution, and divergence",
+    "link": "https://www.nature.com/articles/s41467-026-80771-7",
+    "authors": [
+      "Tianyu Pan",
+      "Weixia Liu",
+      "Shangkun Jin",
+      "Xinxue Li",
+      "Dan Zhu",
+      "Wenjie Ding",
+      "Xin Shen",
+      "Zesheng Rui",
+      "Lu He",
+      "Qi Mou",
+      "Yan Hu",
+      "Zhiyuan Zhang",
+      "Ziji Liu",
+      "Tianzhen Zhang"
+    ],
+    "summary": "Nature Communications, Published online: 13 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80771-7\">doi:10.1038/s41467-026-80771-7</a>Okra (Abelmoschus esculentus) is an important vegetable crop in the Malvaceae family. Here, the authors assemble T2T genome of the cultivar Rekui 52 and resequence 267 accessions to reveal origin, evolution and divergence of allopolyploid okra.",
+    "source": "Nature Communications",
+    "date": "2026-12-13",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-78956-1",
+    "title": "Kerr soliton generation in ultra-compact photonic devices",
+    "link": "https://www.nature.com/articles/s41467-026-78956-1",
+    "authors": [
+      "Garrett J. Beals",
+      "Yun Zhao",
+      "Sai Kanth Dacha",
+      "James Eckstein",
+      "Karl McNulty",
+      "Michal Lipson",
+      "Alexander L. Gaeta"
+    ],
+    "summary": "Nature Communications, Published online: 13 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-78956-1\">doi:10.1038/s41467-026-78956-1</a>Thermal instabilities are a major hurdle to deployable integrated nonlinear photonics. A technique is demonstrated to deterministically generate, stabilize, and control Kerr solitons in microresonators in the presence of strong thermal nonlinearities.",
+    "source": "Nature Communications",
+    "date": "2026-12-13",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79715-y",
+    "title": "Adult restoration of Shank2 rescues sociability via synaptic phosphoproteomic remodeling and posterior parietal network recovery",
+    "link": "https://www.nature.com/articles/s41467-026-79715-y",
+    "authors": [
+      "Yeji Yeo",
+      "Geun Ho Im",
+      "Sang-Han Choi",
+      "Chanhee Lee",
+      "Yeji Yang",
+      "Woohyun Kim",
+      "Ye-Eun Yoo",
+      "Changuk Chung",
+      "Yujin Kwon",
+      "Hea Ji Lee",
+      "Jeseung Ryu",
+      "Yeonghyeon Kim",
+      "Jin Young Kim",
+      "Doyoun Kim",
+      "Seong-Gi Kim",
+      "Eunjoon Kim"
+    ],
+    "summary": "Nature Communications, Published online: 13 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-79715-y\">doi:10.1038/s41467-026-79715-y</a>Yeo et al. show that restoring the autism-linked gene Shank2 in adult male mice rescues social behavior, accompanied by recovery of synaptic protein phosphorylation and brain-wide functional connectivity.",
+    "source": "Nature Communications",
+    "date": "2026-12-13",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79894-8",
+    "title": "DJ-1 and ATP synthase are required for local protein synthesis in midbrain dopaminergic neurons",
+    "link": "https://www.nature.com/articles/s41467-026-79894-8",
+    "authors": [
+      "Rongmin Chen",
+      "Pawel Licznerski",
+      "Nelli Mnatsakanyan",
+      "Jiaqi Chen",
+      "Bledi Petriti",
+      "Celia Martinez-Aceves",
+      "Eamon Goucher",
+      "Warren Carter",
+      "Morven Graham",
+      "Enza Jonas-Giugni",
+      "Jack Tang",
+      "Anjolaoluwa Odomo",
+      "Olivia Morales",
+      "Wim Mandemakers",
+      "Vincenzo Bonifati",
+      "Elizabeth A. Jonas"
+    ],
+    "summary": "Nature Communications, Published online: 13 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-79894-8\">doi:10.1038/s41467-026-79894-8</a>It is likely that protein synthesis is required for maintaining the striatal dopaminergic arbor. This study shows that DJ-1 chaperones F1FO ATP synthase β subunit mRNA (ATP5b) and ATP β protein into the neuronal processes where it enhances ATP synthase dependent local protein synthesis.",
+    "source": "Nature Communications",
+    "date": "2026-12-13",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79946-z",
+    "title": "High-dose HDM exposure promotes type 2 memory B-cell IgG4 production in allergic rhinitis tonsil organoids",
+    "link": "https://www.nature.com/articles/s41467-026-79946-z",
+    "authors": [
+      "Baoyi Chen",
+      "Feiliu Liu",
+      "Xianzhen Chen",
+      "Xin Li",
+      "Junyang Huang",
+      "Shaojie Xue",
+      "Zhaoxia Huang",
+      "Haiyu Hong",
+      "Shoudeng Chen"
+    ],
+    "summary": "Nature Communications, Published online: 13 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-79946-z\">doi:10.1038/s41467-026-79946-z</a>Intratonsillar immunotherapy (ITIT) has been shown to be a potential therapy for allergic rhinitis. In this study, the authors culture in vitro human tonsillar organoids with HDM allergen and analyse single-cell and B cell responses to show that therapeutically relevant high-dose HDM exposure induces a tolerogenic microenvironment and redirects type 2 memory B cells toward IgG4-producing plasmablasts, supporting local allergen desensitization.",
+    "source": "Nature Communications",
+    "date": "2026-12-13",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012825226004174",
+    "title": "Why does CO<sub>2</sub> mineralisation in basalts stall? A review of passivation, pore clogging and multiscale imaging",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012825226004174?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: Available online 12 December 2026<b>Source:</b> Earth-Science ReviewsAuthor(s): Tagir Karamov, Alina Karamova",
+    "source": "ScienceDirect Publication: Earth-Science Reviews",
+    "date": "2026-12-13",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012825226004058",
+    "title": "The Ediacaran–Cambrian dual foreland basin system of West Gondwana (Bambuí Basin, Central Brazil): an integrated chronostratigraphic review based on in situ carbonate U–Pb and detrital zircon geochronology",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012825226004058?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: Available online 12 December 2026<b>Source:</b> Earth-Science ReviewsAuthor(s): Paulo Henrique Amorim Dias, Humberto Luis Siqueira Reis, Fabrício Andrade Caxito, Denise Canabrava Brito, Cristiano Lana, Claudio de Morisson Valeriano, Joseneusa Brilhante Rodrigues, Ramon Messias Martins, Carolina Reis, Davi Ferreira Carvalho, Mariana Meireles Leite, Marcio Antonio da Silva, Francisco Teixeira Vilela, Silvana Diene Sousa Barros, Winicius Jesus Silva, Cassiano Costa e Castro",
+    "source": "ScienceDirect Publication: Earth-Science Reviews",
+    "date": "2026-12-13",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012825226004101",
+    "title": "The depth of the lower magma chamber in thick continental arcs",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012825226004101?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: Available online 12 December 2026<b>Source:</b> Earth-Science ReviewsAuthor(s): Hongda Hao, Ian H. Campbell, Jung-Woo Park, Yajie Gao",
+    "source": "ScienceDirect Publication: Earth-Science Reviews",
+    "date": "2026-12-13",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012825226004071",
+    "title": "Synthesis of the Northern Antalya Complex, SW Türkiye: Late Palaeozoic-Neogene geological development of a small ocean basin and its continental margins",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012825226004071?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: Available online 11 December 2026<b>Source:</b> Earth-Science ReviewsAuthor(s): Alastair H.F. Robertson, Osman Parlak, Kemal Taslı, Havva Soycan",
+    "source": "ScienceDirect Publication: Earth-Science Reviews",
+    "date": "2026-12-13",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL123187",
+    "title": "Deep Argo Reveals Spatial Heterogeneity of Internal Tides in the Deep Southwestern Atlantic Ocean",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL123187?af=R",
+    "authors": [
+      "Xuehang Zhou, \nZhiyuan Gao, \nZhaohui Chen"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-12",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126375",
+    "title": "Differential El Niño Predictability in Analog‐Based Water Supply Forecasts",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126375?af=R",
+    "authors": [
+      "C. Alesse, \nT. Piechota, \nG. Tootle, \nV. Lakshmi"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-12",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026JB034307",
+    "title": "Kinked Solidus in Hydrogen‐Unsaturated Iron Hydride and Its Implications for Terrestrial Core Solidification",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB034307?af=R",
+    "authors": [
+      "Chaojia Lv, \nJin Liu, \nGuoying Gao, \nYongjun Tian"
+    ],
+    "summary": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "source": "Wiley: Journal of Geophysical Research: Solid Earth: Table of Contents",
+    "date": "2026-12-12",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026JB034347",
+    "title": "Continent‐Scale Receiver‐Function Imaging of Mantle Transition Zone Topography Beneath Antarctica",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB034347?af=R",
+    "authors": [
+      "Ayoub Kaviani, \nMohammed Y. Ali, \nGeorg Rümpker, \nAisha Al‐suwaidi"
+    ],
+    "summary": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "source": "Wiley: Journal of Geophysical Research: Solid Earth: Table of Contents",
+    "date": "2026-12-12",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026JB034867",
+    "title": "Incorporation of Heavy Noble Gases Into Potassium‐Rich Silicate Under Lower Mantle Conditions",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB034867?af=R",
+    "authors": [
+      "Riko Iizuka‐Oku, \nRebecca A. Fischer, \nJesse T. Gu, \nJunjie Dong, \nJack Sheehan, \nGabriel‐Darius Mardaru, \nStella Chariton, \nVitali Prakapenka, \nHirochika Sumino, \nYoshio Takahashi"
+    ],
+    "summary": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "source": "Wiley: Journal of Geophysical Research: Solid Earth: Table of Contents",
+    "date": "2026-12-12",
+    "sent": true
+  },
+  {
     "id": "https://www.nature.com/articles/d41586-026-04068-x",
     "title": "US lawmakers block controversial White House science overhaul",
     "link": "https://www.nature.com/articles/d41586-026-04068-x",
