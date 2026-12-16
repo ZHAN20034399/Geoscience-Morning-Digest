@@ -1,5 +1,311 @@
 [
   {
+    "id": "https://www.nature.com/articles/s41467-026-80625-2",
+    "title": "Synthesis of molecular 3-ravel and Solomon cage",
+    "link": "https://www.nature.com/articles/s41467-026-80625-2",
+    "authors": [
+      "Yin-Hang Chai",
+      "Jian-Xin Yang",
+      "Meng-Yao Lu",
+      "Li-Long Dang",
+      "Ying Zhao",
+      "Guo-Ping Yang",
+      "Lu-Fang Ma",
+      "Yao-Yu Wang"
+    ],
+    "summary": "Nature Communications, Published online: 16 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80625-2\">doi:10.1038/s41467-026-80625-2</a>The Solomon link and molecular ravel remain highly relevant in supramolecular chemistry but most Solomon links are composed of two identical macrocycles, with none example reported that are constructed from dimeric cages. Here, the authors design specific ligand and building blocks and demonstrate the construction of a 3-ravel, triply-interlocked cages, a Solomon cage, and an organometallic cage.",
+    "source": "Nature Communications",
+    "date": "2026-12-16",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80434-7",
+    "title": "Rethinking nanofiltration membrane design for lithium extraction from aqueous sources",
+    "link": "https://www.nature.com/articles/s41467-026-80434-7",
+    "authors": [
+      "Zhuting Wang",
+      "Ming Yong",
+      "Hyung Kae Lee",
+      "Yanji Tian",
+      "Yun Sun",
+      "Xiwang Zhang",
+      "Tiezheng Tong"
+    ],
+    "summary": "Nature Communications, Published online: 16 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80434-7\">doi:10.1038/s41467-026-80434-7</a>This study shows that nanofiltration membranes for lithium recovery should be tailored to brine composition and process architecture. Once required selectivity is met, lithium permeance and process integration govern overall performance.",
+    "source": "Nature Communications",
+    "date": "2026-12-16",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-81071-w",
+    "title": "Microbial iron metabolism couples abiotic oxidation to plastic biodegradation",
+    "link": "https://www.nature.com/articles/s41467-026-81071-w",
+    "authors": [
+      "Wei Huang",
+      "Xiaoxu Sun",
+      "Tianle Kong",
+      "Duanyi Huang",
+      "Yubo Cao",
+      "Yize Wang",
+      "Ying Huang",
+      "Baoqin Li",
+      "Andreas Kappler",
+      "Max M. Häggblom",
+      "Fangbai Li",
+      "Xin Zhang",
+      "Kai Jiang",
+      "Weimin Sun"
+    ],
+    "summary": "Nature Communications, Published online: 16 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-81071-w\">doi:10.1038/s41467-026-81071-w</a>Huang et al. show how microbial iron metabolism links chemical oxidation with polyethylene biodegradation. Iron amendments promote plastic breakdown in soil incubations and its conversion to carbon dioxide in bacterial cultures.",
+    "source": "Nature Communications",
+    "date": "2026-12-16",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80489-6",
+    "title": "PRX65-dependent ROS homeostasis promotes VGD1 secretion to maintain pollen tube integrity and heat resilience in Arabidopsis",
+    "link": "https://www.nature.com/articles/s41467-026-80489-6",
+    "authors": [
+      "Rui Song",
+      "Shu Chang",
+      "Meng-Xing Cao",
+      "Man-Man Cheng",
+      "Xia-He Huang",
+      "Ying-Chun Wang",
+      "Peng-Fei Jia",
+      "Wei-Cai Yang",
+      "Hong-Ju Li"
+    ],
+    "summary": "Nature Communications, Published online: 16 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80489-6\">doi:10.1038/s41467-026-80489-6</a>How pollen tubes maintain cell wall integrity during growth and heat stress remains unclear. Here, the authors show that PRX65-regulated ROS promote VGD1 secretion and pectin remodeling, supporting pollen tube integrity and heat resilience.",
+    "source": "Nature Communications",
+    "date": "2026-12-16",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80755-7",
+    "title": "Improved UsnRNP assembly compensates for Spinal Muscular Atrophy-causing SMN<sup>E134K</sup> loss-of-function",
+    "link": "https://www.nature.com/articles/s41467-026-80755-7",
+    "authors": [
+      "Anton J. Blatnik III",
+      "Archana B. Prusty",
+      "Corey Ruhno",
+      "Vicki L. McGovern",
+      "Clemens Grimm",
+      "Veronica Pessino",
+      "Shawn P. Driscoll",
+      "Chitra Iyer",
+      "Shibi Likhite",
+      "Jürgen Ohmer",
+      "Daniel Ugo-Omenukwa",
+      "Kathrin C. Meyer",
+      "Brian K. Kaspar",
+      "Samuel L. Pfaff",
+      "Utz Fischer",
+      "Arthur H. M. Burghes"
+    ],
+    "summary": "Nature Communications, Published online: 16 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80755-7\">doi:10.1038/s41467-026-80755-7</a>Spinal muscular atrophy is caused by deficiency of the SMN protein, but the critical cellular function underlying disease remains uncertain. Here, the authors identify a suppressor mutation that restores UsnRNP assembly in cells expressing a disease-associated SMN variant, implicating impaired snRNP biogenesis as a key contributor to SMN loss-of-function.",
+    "source": "Nature Communications",
+    "date": "2026-12-16",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80397-9",
+    "title": "Rational architecture of multilayer phage immunity in <i>Escherichia coli</i> for broad-spectrum phage resistance in production chassis",
+    "link": "https://www.nature.com/articles/s41467-026-80397-9",
+    "authors": [
+      "Shuangshuang Wang",
+      "Haiguang Song",
+      "Erchao Sun",
+      "Xueqi Zhang",
+      "Mengling Li",
+      "Saqib Ali",
+      "Sirong Kuang",
+      "Jiumin Han",
+      "Ziwei Xia",
+      "Guoqi Li",
+      "Xiangdan Ding",
+      "Xialin Wang",
+      "Pan Tao"
+    ],
+    "summary": "Nature Communications, Published online: 16 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80397-9\">doi:10.1038/s41467-026-80397-9</a>Phage contamination causes batch failures in industrial fermentation. Here, the authors perform comparative functional mapping of bacterial defense systems in E. coli to rationally assemble a multilayered antiphage defense system in a production strain.",
+    "source": "Nature Communications",
+    "date": "2026-12-16",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80237-w",
+    "title": "Mitochondrial DNA transfer as a driver of tumor plasticity and heterogeneity",
+    "link": "https://www.nature.com/articles/s41467-026-80237-w",
+    "authors": [
+      "Berney Peng",
+      "Vahan Martirosian",
+      "Eaint Honey Aung Win-Evirgen",
+      "Christy Lee",
+      "Thang L. Nguyen",
+      "Amy K. Yu",
+      "Kristin J. Pischel",
+      "Natalia Garcia Dutton",
+      "Weihong Yan",
+      "Paul T. Spellman",
+      "Caleb A. Lareau",
+      "Jingyi Jessica Li",
+      "Michael A. Teitell"
+    ],
+    "summary": "Nature Communications, Published online: 16 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80237-w\">doi:10.1038/s41467-026-80237-w</a>Tumor heterogeneity limits treatment efficacy and drives therapy resistance. Here this group reports that cell extrinsic mtDNA transfer can be a potential mechanism contributing to epigenetic and transcriptional changes based on their findings on both melanoma and breast cancer mouse models.",
+    "source": "Nature Communications",
+    "date": "2026-12-16",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80432-9",
+    "title": "Long-term expandable fish adipocytic cell line enables production of cultivated fat with customizable omega-3 lipids",
+    "link": "https://www.nature.com/articles/s41467-026-80432-9",
+    "authors": [
+      "Lamony Jian Ming Chew",
+      "Yee Kiat Soh",
+      "Cheryl Yeh Qi Wong",
+      "Marilyn Hui Shan Choong",
+      "Emily Ee Ling Tan",
+      "Nur Eka Fitriani",
+      "Mario Wibowo",
+      "Aaron Thong",
+      "Nazreen V. M. Abdul Muthaliff",
+      "Sharon Crasta",
+      "Alison P. Lee",
+      "Hau Wan Leung",
+      "Andre Boon Hwa Choo",
+      "Andy Hee-Meng Tan",
+      "Masato Miyata",
+      "Siew Bee Ng",
+      "Yoganathan Kanagasundaram",
+      "Shigeki Sugii"
+    ],
+    "summary": "Nature Communications, Published online: 16 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80432-9\">doi:10.1038/s41467-026-80432-9</a>Here authors establish a long-term expandable fish adipocytic cell line that undergoes rapid differentiation and enables media-directed customization of cultivated fat with enhanced omega-3 lipid content.",
+    "source": "Nature Communications",
+    "date": "2026-12-16",
+    "sent": true
+  },
+  {
+    "id": "https://www.pnas.org/doi/abs/10.1073/pnas.2606531123?af=R",
+    "title": "Tunable controls on near-critical triggering in nanoporous clastic materials",
+    "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2606531123?af=R",
+    "authors": [
+      "Qiangqiang GaoRobert ShcherbakovLiqiang MaWei LiuArnold Yuxuan XieBing Q. LiaDepartment of Civil and Environmental Engineering, Western University, London, ON N6A 5B9, Canadabhttps://ror.org/01xt2dr21School of Mines, China University of Mining and Technology, Xuzhou, Jiangsu 221116, ChinacDepartment of Earth Sciences, Western University, London, ON N6A 5B7, CanadadDepartment of Physics and Astronomy, Western University, London, ON N6A 3K7, Canadaehttps://ror.org/01s5hh873Xinjiang Key Laboratory of Coal-Bearing Resources Exploration and Exploitation, Xinjiang Institute of Engineering, Urumqi 830023, Chinafhttps://ror.org/01s5hh873Xinjiang Engineering Research Center of Green Intelligent Coal Mining, Xinjiang Institute of Engineering, Urumqi 830023, Chinaghttps://ror.org/01s5hh873Key Laboratory of Xinjiang Coal Resources Green Mining (Xinjiang Institute of Engineering), Ministry of Education, Urumqi 830023, Chinahhttps://ror.org/00q9atg80School of Mining Engineering, Anhui University of Science and Technology, Huainan, Anhui 232001, China"
+    ],
+    "summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 51, December 2026. <br />SignificanceUnderstanding when and how materials fail is crucial for managing risks in earthquake science and engineering. Here, we monitored tiny earthquakes produced by rocks as they crack under stress. We found that rocks naturally exist in a state ...",
+    "source": "Proceedings of the National Academy of Sciences: Earth, Atmospheric, and Planetary Sciences",
+    "date": "2026-12-15",
+    "sent": true
+  },
+  {
+    "id": "https://www.pnas.org/doi/abs/10.1073/pnas.2624447123?af=R",
+    "title": "Origin of velocity-dependent friction in confined granular flows: Microscale evidence and possible role of collision-generated acoustic waves",
+    "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2624447123?af=R",
+    "authors": [
+      "Wei HuYan LiXiaoping JiaYi GeEric C. P. Breardahttps://ror.org/05pejbw21College of Environment and Civil Engineering, Chengdu University of Technology, Chengdu 610059, Chinabhttps://ror.org/02169wb20State Key Laboratory of Hydraulics and Mountain River Engineering, Sichuan University, Chengdu 610207, ChinacInstitut Langevin, École Supérieure de Chimie Industrielles de la Ville de Paris, Université Paris Science & Letters, CNRS, Paris 75238, Francedhttps://ror.org/01nrxwf90School of Geosciences, University of Edinburgh, Edinburgh EH1 2QL, United Kingdom"
+    ],
+    "summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 51, December 2026. <br />SignificanceVelocity-dependent friction within granular shear zones controls the dynamics of earthquakes, landslides, and other geophysical hazards, yet the mechanisms responsible for high-velocity weakening remain poorly understood. We combine rotary-...",
+    "source": "Proceedings of the National Academy of Sciences: Earth, Atmospheric, and Planetary Sciences",
+    "date": "2026-12-15",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL122113",
+    "title": "Climate Warming and Drying Intensify Asian Dust Hazards: Driving Factors and Deep Learning Projections",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL122113?af=R",
+    "authors": [
+      "Wei Wang, \nYuting Lu, \nHaoran Mu, \nDingjun Tang, \nMengmeng Li, \nTijian Wang, \nXin Huang"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-15",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL125419",
+    "title": "Multimodal Framework Enhances Local Air Temperature Forecasts Using Data Across Scales",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125419?af=R",
+    "authors": [
+      "Han Wang, \nJiachuan Yang"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-15",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126692",
+    "title": "A unified Dynamical Framework for Multi‐forcing Residual Circulation in Semi‐Enclosed Basins",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126692?af=R",
+    "authors": [
+      "Juan Torres‐Córdoba, \nÓscar Álvarez‐Silva, \nArnoldo Valle‐Levinson"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-15",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126810",
+    "title": "Iceberg A‐76a Late‐Stage Monitoring With a Seismometer and Satellite Remote Sensing Evidence",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126810?af=R",
+    "authors": [
+      "Lisa Tomasetto, \nFabrice Ardhuin"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-15",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026JB034184",
+    "title": "Natural Thermal Convection as a Source of Fault Instability: Insights From the Remote Triggering of Seismicity at the Vendenheim Geothermal Site (France)",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB034184?af=R",
+    "authors": [
+      "Gergő András Hutka, \nHannes Hofmann, \nGuido Blöcher, \nMauro Cacace, \nArno Zang, \nJavier Abreu‐Torres, \nJean Schmittbuhl"
+    ],
+    "summary": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "source": "Wiley: Journal of Geophysical Research: Solid Earth: Table of Contents",
+    "date": "2026-12-15",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026JB035725",
+    "title": "Field Amplitude‐Dependence of AC Susceptibility as a Tool to Discriminate Cation Ordering and Maghemitization in Titanomagnetite",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB035725?af=R",
+    "authors": [
+      "K. Dudzisz, \nA. Kontny, \nJ. Berckhan"
+    ],
+    "summary": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "source": "Wiley: Journal of Geophysical Research: Solid Earth: Table of Contents",
+    "date": "2026-12-15",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026JB034887",
+    "title": "Resolving Time‐Localized Seafloor Deformation of Tsunami Earthquakes Using the Adjoint‐State Inversion",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB034887?af=R",
+    "authors": [
+      "Saeed Mohanna, \nLingsen Meng, \nYuqing Xie, \nDayang Zhou"
+    ],
+    "summary": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "source": "Wiley: Journal of Geophysical Research: Solid Earth: Table of Contents",
+    "date": "2026-12-15",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026JB035345",
+    "title": "Hidden Fault Activation and Crustal Rheology During Continental Extension: Insights From the 2025 Mw 7.0 Dingri Earthquake in Southern Tibet",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB035345?af=R",
+    "authors": [
+      "Nannan Guo, \nYanqiang Wu, \nKosuke Heki, \nWei Zhan, \nXiao Liu, \nChangyun Chen"
+    ],
+    "summary": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "source": "Wiley: Journal of Geophysical Research: Solid Earth: Table of Contents",
+    "date": "2026-12-15",
+    "sent": true
+  },
+  {
     "id": "https://www.nature.com/articles/d41586-026-04088-7",
     "title": "Power to the PhDs: early-career researchers must organize for greater research autonomy",
     "link": "https://www.nature.com/articles/d41586-026-04088-7",
