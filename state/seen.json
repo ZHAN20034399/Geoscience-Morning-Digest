@@ -1,5 +1,413 @@
 [
   {
+    "id": "https://www.nature.com/articles/d41586-026-04164-y",
+    "title": "100 Years of Attenborough: a festive song by <i>Nature</i>",
+    "link": "https://www.nature.com/articles/d41586-026-04164-y",
+    "authors": [
+      "Nick Petrić Howe",
+      "Maren Hunsberger",
+      "Catriona Clarke"
+    ],
+    "summary": "Nature, Published online: 19 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04164-y\">doi:10.1038/d41586-026-04164-y</a>To celebrate the 100th birthday of David Attenborough, this science song showcases the many things that have been named after the naturalist.",
+    "source": "Nature",
+    "date": "2026-12-19",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-81268-z",
+    "title": "Nitrogen trifluoride as an effective and broadly applicable reaction gas for in situ beta-decay geochronology",
+    "link": "https://www.nature.com/articles/s41467-026-81268-z",
+    "authors": [
+      "Hao Wang",
+      "Yao-Qi Yan",
+      "Chao Huang",
+      "Shi-Tou Wu",
+      "Yue-Heng Yang",
+      "Lei Xu",
+      "Lie-Wen Xie",
+      "Jin-Hui Yang"
+    ],
+    "summary": "Nature Communications, Published online: 20 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-81268-z\">doi:10.1038/s41467-026-81268-z</a>In situ beta-decay dating is hindered by isobaric interferences, and no single reaction gas works across isotopic systems. Here, the authors show that nitrogen trifluoride efficiently separates parent–daughter isotopes for K–Ca, Rb–Sr, La–Ba/Ce and Lu–Hf dating, except Re–Os, simplifying workflows.",
+    "source": "Nature Communications",
+    "date": "2026-12-20",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80566-w",
+    "title": "Ecodesigned soft pressure sensors for closed-loop recyclable and digitally traceable electronic-skin platforms",
+    "link": "https://www.nature.com/articles/s41467-026-80566-w",
+    "authors": [
+      "Haechan Park",
+      "Donghyung Shin",
+      "Hyegyeong Hwang",
+      "Kihyun Sim",
+      "Minji Kim",
+      "Yerin Kim",
+      "Jihyeon Jang",
+      "Jiwoo Kim",
+      "Juyeong Lee",
+      "Jinyeong Park",
+      "Sehyun Kim",
+      "Junmin Lee",
+      "Seunguk Yang",
+      "Kyoseung Sim"
+    ],
+    "summary": "Nature Communications, Published online: 19 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80566-w\">doi:10.1038/s41467-026-80566-w</a>Soft pressure sensors are promising for interactive tactile systems, though conventional architectures pose challenges for sustainable electronics design. Here, the authors design a recyclable soft pressure sensor system using nonsolvent-induced phase separation to form a hollow dome-shaped dielectric layer, based solely on styrene-isoprene-styrene and silver flakes.",
+    "source": "Nature Communications",
+    "date": "2026-12-19",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80752-w",
+    "title": "Physiological viscosity enhances cell metabolism and migration via LAT1/mTORC1",
+    "link": "https://www.nature.com/articles/s41467-026-80752-w",
+    "authors": [
+      "Alexander Kiepas",
+      "Emma S. Buxton",
+      "Wakako Endo",
+      "Kirsten E. Overdahl",
+      "Yan Wang",
+      "Andrew D. Doyle",
+      "Alan K. Jarmusch",
+      "Rei Sekiguchi",
+      "Kenneth M. Yamada"
+    ],
+    "summary": "Nature Communications, Published online: 19 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80752-w\">doi:10.1038/s41467-026-80752-w</a>Cell migration is an energy-intensive process regulated by physical cues. The authors find that physiological viscosity (5.5 cP) promotes migration by enhancing mitochondrial energetics through LAT1-dependent mTORC1 signaling.",
+    "source": "Nature Communications",
+    "date": "2026-12-19",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-81005-6",
+    "title": "Cnidarian HOX-DNA binding preferences reveal the shared logic of eumetazoan axial patterning",
+    "link": "https://www.nature.com/articles/s41467-026-81005-6",
+    "authors": [
+      "Carlos Sanchez-Higueras",
+      "Shaoxun Liu",
+      "Melanie Weilert",
+      "Julia Zeitlinger",
+      "Harmen J. Bussemaker",
+      "James C-G Hombría",
+      "Richard S. Mann",
+      "Matthew C. Gibson"
+    ],
+    "summary": "Nature Communications, Published online: 19 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-81005-6\">doi:10.1038/s41467-026-81005-6</a>Here they reveal shared DNA-binding preferences between sea anemone and bilaterian HOX proteins, supporting an ancient molecular framework for animal body-axis patterning.",
+    "source": "Nature Communications",
+    "date": "2026-12-19",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80536-2",
+    "title": "Hidden mononuclear catalysis within dirhodium(II)/phosphine systems revealing mechanism, active species, and stereoselectivity",
+    "link": "https://www.nature.com/articles/s41467-026-80536-2",
+    "authors": [
+      "Sapna Rawat",
+      "Debopam Sarkar",
+      "Priyotosh Das",
+      "Abhishake Mondal",
+      "Garima Jindal"
+    ],
+    "summary": "Nature Communications, Published online: 19 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80536-2\">doi:10.1038/s41467-026-80536-2</a>Dirhodium(II) carboxylates are important catalysts, yet the origins of enantioselectivity in ligand-modified systems remain poorly understood. Here, the authors identify a chiral, orthometalated Rh(III) monomer formed through Rh–Rh bond cleavage as the catalytically active species, challenging established mechanistic assumptions.",
+    "source": "Nature Communications",
+    "date": "2026-12-19",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80814-z",
+    "title": "Scalable and cost-effective crystal violet lactam mechanophores with tunable mechanochromism and reversibility",
+    "link": "https://www.nature.com/articles/s41467-026-80814-z",
+    "authors": [
+      "Xin Cheng",
+      "Wenjie Liu",
+      "Yiqing Niu",
+      "Deao Xu",
+      "Hai Qian"
+    ],
+    "summary": "Nature Communications, Published online: 19 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80814-z\">doi:10.1038/s41467-026-80814-z</a>Mechanochromic mechanophores provide a powerful means to visualize and interrogate the mechanical history of polymers, yet their broader application is limited by synthetic complexity, poor scalability, and sensitivity to non-mechanical perturbations. Here, the authors report a family of structurally simple and scalable crystal violet lactam mechanophores.",
+    "source": "Nature Communications",
+    "date": "2026-12-19",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79419-3",
+    "title": "Rapid Clearance of Carbapenem-Resistant <i>Acinetobacter baumannii</i> Guided by Epidemiology-Based Virtual PhageBank Susceptibility Testing in a Bronchopleural Fistula Patient",
+    "link": "https://www.nature.com/articles/s41467-026-79419-3",
+    "authors": [
+      "Beidi Zhu",
+      "Lizhen Xuan",
+      "Mengjun Cheng",
+      "Jianfang Liu",
+      "Dandan Li",
+      "Shengyu Hao",
+      "Linli Wang",
+      "Zilong Liu",
+      "Chunmei Zhou",
+      "Lijuan Hu",
+      "Yuan Wu",
+      "Nannan Wu",
+      "Na Li",
+      "Minjie Ju"
+    ],
+    "summary": "Nature Communications, Published online: 19 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-79419-3\">doi:10.1038/s41467-026-79419-3</a>This report describes successful rapid phage therapy guided by epidemiology-based virtual phage matching in a bronchopleural fistula patient with carbapenem-resistant Acinetobacter baumannii infection.",
+    "source": "Nature Communications",
+    "date": "2026-12-19",
+    "sent": true
+  },
+  {
+    "id": "https://www.pnas.org/doi/abs/10.1073/pnas.2611659124?af=R",
+    "title": "Seismic sliding in gouge-rich faults is locally discontinuous",
+    "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2611659124?af=R",
+    "authors": [
+      "Guilhem MollonNathalie Casasahttps://ror.org/050jn9y42Laboratoire de Mécanique des Contacts et des Structures, Centre National de la Recherche Scientifique UMR5259, Institut National des Sciences Appliquées de Lyon, Villeurbanne 69621, FrancebDipartimento di Scienze della Terra, La Sapienza Università di Roma, Rome 00185, Italy"
+    ],
+    "summary": "Proceedings of the National Academy of Sciences, Volume 124, Issue 1, January 2027. <br />SignificanceMost earthquake models rely on the assumption that fault friction and rupture dynamics can be treated at their respective scales, as independent problems. By coupling these physics in a single numerical framework, we show that complex rupture ...",
+    "source": "Proceedings of the National Academy of Sciences: Earth, Atmospheric, and Planetary Sciences",
+    "date": "2026-12-18",
+    "sent": true
+  },
+  {
+    "id": "https://www.pnas.org/doi/abs/10.1073/pnas.2610617123?af=R",
+    "title": "Rock diversity drives river network reorganization with implications for biotic diversification in continent interiors",
+    "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2610617123?af=R",
+    "authors": [
+      "Pedro ValDaniel PeiferCamila C. Ribasahttps://ror.org/03v8adn41School of Earth and Environmental Sciences, Queens College, City University of New York, New York, NY 11367bhttps://ror.org/0176yjw32Graduate Program in Geography, Institute of Geosciences, Federal University of Minas Gerais, Belo Horizonte 31270-901, Brazilchttps://ror.org/01xe86309Coordenação de Biodiversidade, Instituto Nacional de Pesquisas da Amazônia, Manaus, Amazonas 69060-000, Brazildhttps://ror.org/04t3en479Institut für Geographie und Geoökologie, Karlsruhe Institute of Technology, Rastatt 76437, Germany"
+    ],
+    "summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 51, December 2026. <br />SignificanceDetermining how often and by how much river captures reorganize drainage networks is important for understanding landscape evolution and continental biogeography. However, the geologic conditions that govern the timing, spatial distribution, ...",
+    "source": "Proceedings of the National Academy of Sciences: Earth, Atmospheric, and Planetary Sciences",
+    "date": "2026-12-18",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012825226004332",
+    "title": "Antimony interactions with manganese oxides in Earth-surface environments: a review of sorption, oxidation and transformation",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012825226004332?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: Available online 18 December 2026<b>Source:</b> Earth-Science ReviewsAuthor(s): Niloofar Karimian, Pourya Nejatipour, Mark I. Pownceby, Dane Lamb, Chamindra L. Vithana, Edward D. Burton",
+    "source": "ScienceDirect Publication: Earth-Science Reviews",
+    "date": "2026-12-20",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012821X26007284",
+    "title": "An emergent flow law for coupled brittle–ductile tectonic deformation: Analytical framework and application to the Italian Apennines",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012821X26007284?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: 1 March 2027<b>Source:</b> Earth and Planetary Science Letters, Volume 701Author(s): Rawi Dawood, Jean‑Arthur Olive, Einat Aharonov",
+    "source": "ScienceDirect Publication: Earth and Planetary Science Letters",
+    "date": "2026-12-20",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012821X26007119",
+    "title": "Why do basaltic caldera-forming eruptions end? Insights from the 2018 eruption of Kīlauea volcano",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012821X26007119?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: 1 March 2027<b>Source:</b> Earth and Planetary Science Letters, Volume 701Author(s): Gaetano Ferrante, Kyle R. Anderson, Helge M. Gonnermann",
+    "source": "ScienceDirect Publication: Earth and Planetary Science Letters",
+    "date": "2026-12-20",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012821X26007016",
+    "title": "The Mo isotope composition of IAB iron meteorites and the accretion of carbonaceous chondrite-like material to Earth",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012821X26007016?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: 15 February 2027<b>Source:</b> Earth and Planetary Science Letters, Volume 700Author(s): Jan L. Hellmann, Fridolin Spitzer, Thorsten Kleine",
+    "source": "ScienceDirect Publication: Earth and Planetary Science Letters",
+    "date": "2026-12-20",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL124594",
+    "title": "Soil Amendments Provide a Potential Solution to Reduce Wetland Methane Emissions",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124594?af=R",
+    "authors": [
+      "Mira M. Lamble, \nMeredith E. Theus, \nRachael E. Tomasko, \nBrittni L. Bertolet, \nMartha Braun, \nJasmine Stovall, \nJoseph B. Yavitt, \nBrian Buma, \nMeredith A. Holgerson"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-18",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126003",
+    "title": "Locating the Late Tonian (820–780 Ma) Paleogeography of the South China Block: New Paleomagnetic Results From the ∼820 Ma Madiyi Formation",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126003?af=R",
+    "authors": [
+      "Jikai Ding, \nJunteng Li, \nJiamao Cheng, \nWei Wang, \nShihong Zhang, \nDavid A. D. Evans, \nMeinan Shi, \nHaiyan Li, \nHuaichun Wu, \nHanqing Zhao, \nTianshui Yang"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-18",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL124405",
+    "title": "A Microstructure‐Based Mechanical Model for Transient Creep of Polycrystalline Ice",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124405?af=R",
+    "authors": [
+      "Lexi Vargas, \nRanjiangshang Ran, \nJustin C. Burton"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-18",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL124352",
+    "title": "Inverse Electron Energy Dispersion From Moving Alfvénic Sources",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124352?af=R",
+    "authors": [
+      "M. Blanco, \nR. Rankin, \nW. Wang"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-18",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL124183",
+    "title": "Topside Ionosphere Response to the Extreme Ultraviolet Late Phase of the Solar Flare",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124183?af=R",
+    "authors": [
+      "Xuanqing Liu, \nJing Liu, \nYao Chen"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-18",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL123153",
+    "title": "Physical Features of Four Types of Sea Fogs Along West Coast of the East China Sea",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL123153?af=R",
+    "authors": [
+      "Peijun Zhu, \nJiayu Huang, \nRenguang Wu, \nYuankang Leng, \nYefeng Chen, \nMeiting Chen, \nHuayu Shen, \nQinlu Gu"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-18",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126813",
+    "title": "Beyond Single–Component Perturbed Parameter Ensembles",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126813?af=R",
+    "authors": [
+      "Vikrant Sapkota, \nB. B. Cael"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-18",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126638",
+    "title": "Ground Truth of Surface Rupture and Very‐Near‐Fault Ground Motion From Video, Seismic and Field Data",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126638?af=R",
+    "authors": [
+      "Ryosuke Ando, \nMotomasa Murata"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-18",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GC013169",
+    "title": "Transport‐Controlled Metamorphic Reaction Localization and Completion: A Scaling Framework Coupling Deformation, Diffusion, and Drainage",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GC013169?af=R",
+    "authors": [
+      "Ioan V. Sanislav"
+    ],
+    "summary": "Geochemistry, Geophysics, Geosystems, Volume 27, Issue 12, December 2026.",
+    "source": "Wiley: Geochemistry, Geophysics, Geosystems: Table of Contents",
+    "date": "2026-12-18",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026JB035473",
+    "title": "An SEM–DSM Hybrid Method for High‐Frequency Teleseismic Waveform Modeling of Localized 3‐D Deep‐Earth Structures",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB035473?af=R",
+    "authors": [
+      "Wenbo Wu"
+    ],
+    "summary": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "source": "Wiley: Journal of Geophysical Research: Solid Earth: Table of Contents",
+    "date": "2026-12-18",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026JB034736",
+    "title": "Rupture Properties, Source Scaling, and Directivity of Small Intraplate Earthquakes: Insights From a Dense Seismic Network and Moho‐Reflected Phases in the Southern Korean Peninsula",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB034736?af=R",
+    "authors": [
+      "Min‐Seong Seo, \nSangwoo Han, \nWon‐Young Kim, \nYoungHee Kim"
+    ],
+    "summary": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "source": "Wiley: Journal of Geophysical Research: Solid Earth: Table of Contents",
+    "date": "2026-12-18",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026JB034348",
+    "title": "Advection‐Mediated Heat Flow on the Flanks of Reykjanes Ridge From IODP Expedition 395 Sites",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB034348?af=R",
+    "authors": [
+      "M. A. Morris, \nR. Parnell‐Turner, \nA. Sawa, \nD. D. McNamara, \nA. Briais"
+    ],
+    "summary": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "source": "Wiley: Journal of Geophysical Research: Solid Earth: Table of Contents",
+    "date": "2026-12-18",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026JB034567",
+    "title": "Improved Description of GNSS Station Velocity Field Uncertainty for High‐Precision Applications",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB034567?af=R",
+    "authors": [
+      "K. Gobron, \nP. Rebischung, \nK. Chanard, \nZ. Altamimi"
+    ],
+    "summary": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "source": "Wiley: Journal of Geophysical Research: Solid Earth: Table of Contents",
+    "date": "2026-12-18",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026JB034183",
+    "title": "Imaging Magnetic Crystalline Basement of Australia",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB034183?af=R",
+    "authors": [
+      "Vahid Teknik, \nAbdolreza Ghods, \nHaibin Yang, \nMahmut Oguz Selbesoglu, \nMustafa Yanalak, \nÜmit Karadoğan"
+    ],
+    "summary": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "source": "Wiley: Journal of Geophysical Research: Solid Earth: Table of Contents",
+    "date": "2026-12-18",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026JB034977",
+    "title": "Recovery of the Shallow Magmatic System of Kīlauea Volcano via Repeated Dike Intrusions and Eruptions Following the 2018 Collapse",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB034977?af=R",
+    "authors": [
+      "Jiageng Wang, \nWenbin Xu, \nLei Xie, \nXingjun Luo"
+    ],
+    "summary": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "source": "Wiley: Journal of Geophysical Research: Solid Earth: Table of Contents",
+    "date": "2026-12-18",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0016703726008100",
+    "title": "Formation, nature, and evolution of intrinsic U(VI)-silicate colloids: insights into metastable systems",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0016703726008100?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: Available online 19 December 2026<b>Source:</b> Geochimica et Cosmochimica ActaAuthor(s): Christin Krämer, Diane Rébiscoul, Xavier Le Goff, Stéphanie Szenknect",
+    "source": "ScienceDirect Publication: Geochimica et Cosmochimica Acta",
+    "date": "2026-12-20",
+    "sent": true
+  },
+  {
     "id": "https://www.nature.com/articles/s41586-026-11216-w",
     "title": "Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
     "link": "https://www.nature.com/articles/s41586-026-11216-w",
