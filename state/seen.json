@@ -1,5 +1,347 @@
 [
   {
+    "id": "https://www.nature.com/articles/s41467-026-80482-z",
+    "title": "Human adaptation to climate change drives increased pathogen spillover risk",
+    "link": "https://www.nature.com/articles/s41467-026-80482-z",
+    "authors": [
+      "Scott L. Nuismer",
+      "Waiguru Muriuki",
+      "Evan A. Eskew",
+      "Erin Clancey",
+      "Christopher H. Remien",
+      "Dismas Oketch",
+      "Dalmas Ochieng Omia",
+      "Ruth Njoroge",
+      "Samoel Khamadi",
+      "Isaac Ngere",
+      "John Gachochi",
+      "M. Kariuki Njenga",
+      "Eric M. Osoro"
+    ],
+    "summary": "Nature Communications, Published online: 21 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80482-z\">doi:10.1038/s41467-026-80482-z</a>Human adaptation to climate change can have unexpected consequences for zoonotic disease risk. In Kenyan pastoralist communities, a shift from cattle to camels has increased livestock longevity and appears to have amplified pathogen spillover.",
+    "source": "Nature Communications",
+    "date": "2026-12-21",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-81346-2",
+    "title": "A zoning scheme for multiple environmental needs in a changing climate",
+    "link": "https://www.nature.com/articles/s41467-026-81346-2",
+    "authors": [
+      "Philip Audebert",
+      "Eleanor Milne",
+      "Laure-Sophie Schiettecatte",
+      "Martial Bernoux",
+      "Christoph Gornott"
+    ],
+    "summary": "Nature Communications, Published online: 21 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-81346-2\">doi:10.1038/s41467-026-81346-2</a>A dynamic, globally consistent classification scheme is introduced and discussed to harmonize global climate and ecological zoning. This approach aligns with the UNFCCC reporting requirements, enables consistent bottom-up reporting of GHG emissions, and has the potential for broader application across the Rio Conventions.",
+    "source": "Nature Communications",
+    "date": "2026-12-21",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80460-5",
+    "title": "MACE-MDP: a general dipole and polarizability model for organic molecules and materials",
+    "link": "https://www.nature.com/articles/s41467-026-80460-5",
+    "authors": [
+      "Nils Gönnheimer",
+      "Karsten Reuter",
+      "Venkat Kapil",
+      "Johannes T. Margraf"
+    ],
+    "summary": "Nature Communications, Published online: 20 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80460-5\">doi:10.1038/s41467-026-80460-5</a>Accurate prediction of molecular electronic response properties remains computationally demanding. MACE-MDP enables fast and accurate prediction of dipole moments and polarizabilities of organic molecules for IR and Raman spectroscopy.",
+    "source": "Nature Communications",
+    "date": "2026-12-20",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79585-4",
+    "title": "Cryo-EM structure of native heterotetrameric vitellogenin from <i>Bombyx mori</i> reveals a glycosylated, cargo-loaded nanocage",
+    "link": "https://www.nature.com/articles/s41467-026-79585-4",
+    "authors": [
+      "Jiapei Huang",
+      "Yossef de los López de los Santos",
+      "Emmanuel Heilmann",
+      "Xukun Yuan",
+      "Asma S. Al-Amoodi",
+      "Jae Man Lee",
+      "Takahiro Kusakabe",
+      "Dalila Bensaddek",
+      "Maan Amad",
+      "Ashraf Al-Amoudi",
+      "Anastasios Grigoriadis",
+      "Ioanna Barla",
+      "Ahmed Sayed",
+      "Wolfgang Fischle",
+      "Jasmeen S. Merzaban",
+      "Andreas Naschberger"
+    ],
+    "summary": "Nature Communications, Published online: 20 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-79585-4\">doi:10.1038/s41467-026-79585-4</a>The cryo-EM structure of silkworm vitellogenin reveals a sugar-coated biological nanocage that carries lipids to developing eggs. The attached sugars stabilize the cage, control its shape and help prevent cargo leakage.",
+    "source": "Nature Communications",
+    "date": "2026-12-20",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80847-4",
+    "title": "Catalytic <i>Z</i>-Selective Alkyne Semi-Hydrogenation Enabled by Scandium/Phosphorus Cooperation",
+    "link": "https://www.nature.com/articles/s41467-026-80847-4",
+    "authors": [
+      "Yiwen Guan",
+      "Xinyu Tan",
+      "Haowen Shi",
+      "Shengjie Jiang",
+      "Gen Luo",
+      "Xin Xu"
+    ],
+    "summary": "Nature Communications, Published online: 20 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80847-4\">doi:10.1038/s41467-026-80847-4</a>The selective semi-hydrogenation of alkynes remains challenging owing to difficulties in controlling stereoselectivity and suppressing side reactions. Here, the authors report a scandium phosphinite catalyst enabling Z-selective alkene synthesis and stereodefined diene formation through a cooperative mechanism involving hydrogen activation and concerted hydride–proton transfer.",
+    "source": "Nature Communications",
+    "date": "2026-12-20",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80748-6",
+    "title": "AllerMap enables allergen-independent, epitope-resolved IgE profiling and candidate allergen nomination at population scale",
+    "link": "https://www.nature.com/articles/s41467-026-80748-6",
+    "authors": [
+      "Wen-jing Du",
+      "Chao Wang",
+      "Zi-gan Sha",
+      "Zhangkai J. Cheng",
+      "Liu Yang",
+      "Jun-mei Yang",
+      "Meng Zhang",
+      "Jun-biao Xue",
+      "Huan Qi",
+      "Ming-liang Ma",
+      "Chuan-sheng Hu",
+      "Yang Li",
+      "Shu-juan Guo",
+      "Luo-xing Cai",
+      "Zhi-jun Jie",
+      "Yu Guo",
+      "Rui Liu",
+      "Yu-qi Chen",
+      "Tao Zhang",
+      "Sheng-ce Tao"
+    ],
+    "summary": "Nature Communications, Published online: 20 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80748-6\">doi:10.1038/s41467-026-80748-6</a>Systems for screening allergic persons help to define allergen specificity. Here the authors present AllerMap a platform that isolates IgE and then screens the IgE against a phage displayed random peptide library and shows sequence patterns across allergic persons and proposes potential candidate antigens.",
+    "source": "Nature Communications",
+    "date": "2026-12-20",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80604-7",
+    "title": "Polymeric electron donor-acceptor complex-catalysis",
+    "link": "https://www.nature.com/articles/s41467-026-80604-7",
+    "authors": [
+      "Anthony J. Fernandes",
+      "Harry Lecomte",
+      "Michel G. Metzger",
+      "Quentin Ordan",
+      "Maximilian Horn",
+      "Natalie Banerji",
+      "K. N. Houk",
+      "Dmitry Katayev"
+    ],
+    "summary": "Nature Communications, Published online: 20 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80604-7\">doi:10.1038/s41467-026-80604-7</a>Electron donor–acceptor complexes offer a photocatalyst-free route to radical chemistry but are often limited by weak substrate dependent interactions. Here, the authors report a polymer-based EDA catalyst that enables visible light aromatic nitration with broad functional-group tolerance and late-stage functionalization.",
+    "source": "Nature Communications",
+    "date": "2026-12-20",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80807-y",
+    "title": "Caloric restriction extends reproductive lifespan through DUB-associated proteome remodeling in oocytes",
+    "link": "https://www.nature.com/articles/s41467-026-80807-y",
+    "authors": [
+      "Yifei Jin",
+      "Hengjie Wang",
+      "Jiaqian Ju",
+      "Yueshuai Guo",
+      "Chuanjun Shu",
+      "Hui Jiang",
+      "Xuejiang Guo",
+      "Longsen Han",
+      "Shuai Zhu",
+      "Qiang Wang"
+    ],
+    "summary": "Nature Communications, Published online: 20 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80807-y\">doi:10.1038/s41467-026-80807-y</a>Caloric restriction extends reproductive lifespan in aged female mice by preserving oocyte quality. Multiomics shows proteostatic remodeling driven by deubiquitinating enzymes, shifting oocytes to a more youthful state. USP42 overexpression partially mimics these benefits.",
+    "source": "Nature Communications",
+    "date": "2026-12-20",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012821X26007089",
+    "title": "Water-fluxed melting built a Silicic Large Igneous Province (SLIP)-like felsic pile in an active continental margin",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012821X26007089?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: 1 March 2027<b>Source:</b> Earth and Planetary Science Letters, Volume 701Author(s): Xiangdong Su, Xiao-Ping Xia, Feng Guo, Omar Bartoli, J.C.M. De Hoog, Jianhua Li, Liang Zhao, Yan-Jie Tang, Shuwen Dong",
+    "source": "ScienceDirect Publication: Earth and Planetary Science Letters",
+    "date": "2026-12-21",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012821X26007090",
+    "title": "Fingerprinting the origins of Rare Earth resources using combined stable and radiogenic Neodymium isotopes",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012821X26007090?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: 1 March 2027<b>Source:</b> Earth and Planetary Science Letters, Volume 701Author(s): Anne K.C. Kaufmann, Alex J. McCoy-West, Ummul Sultana, Mark Nestmeyer, Nathan Fox, James Vaughan, Vladimir Lisitsin, Brandon Mahan",
+    "source": "ScienceDirect Publication: Earth and Planetary Science Letters",
+    "date": "2026-12-21",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012821X2600703X",
+    "title": "Inferring the melt accumulation zone feeding the Auckland Volcanic Field through magma pathway retrogression",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012821X2600703X?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: 1 March 2027<b>Source:</b> Earth and Planetary Science Letters, Volume 701Author(s): E. Rivalta, L. Mantiloni, G. Kilgour, J.D. Eccles, M. Rowe, S. Hreinsdóttir, I. Hamling, T. Dahm",
+    "source": "ScienceDirect Publication: Earth and Planetary Science Letters",
+    "date": "2026-12-21",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012821X26007296",
+    "title": "Erratum to “An exposed magmatic feeder system for the regional olivine unit in Nili Fossae, Mars” [EPSL 696C (2026) 120390]",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012821X26007296?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: Available online 19 December 2026<b>Source:</b> Earth and Planetary Science LettersAuthor(s): A. Valantinas, J.F. Mustard, A. Tullo, M.S. Bramble, J.W. Head",
+    "source": "ScienceDirect Publication: Earth and Planetary Science Letters",
+    "date": "2026-12-21",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL125733",
+    "title": "A 35‐year Satellite‐Constrained Estimate of Stratospheric Water Vapor Radiative Forcing From Methane Oxidation",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125733?af=R",
+    "authors": [
+      "Jian Guan, \nSusan Solomon"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-19",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL124369",
+    "title": "Post‐Eruptive Transient Velocity Decrease Inside the Magma Reservoir of Axial Seamount: Implications For Magma Mixing",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124369?af=R",
+    "authors": [
+      "Chao Li, \nJames Hammond, \nLi Wang, \nYouyi Ruan"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-19",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126089",
+    "title": "Central Pacific Variability and ENSO Diversity Constrain the ENSO Forecast Accuracy",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126089?af=R",
+    "authors": [
+      "Xianghui Fang"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-19",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL124497",
+    "title": "Secondary Channels as Sediment Delivery Conduits to Deltaic Islands",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124497?af=R",
+    "authors": [
+      "Hussain Alqattan, \nJustin A. Nghiem, \nMichael P. Lamb"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-19",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126225",
+    "title": "Progressive Shoaling of Abyssal Ventilation in the East Sea (Japan Sea) Over the Past Nine Decades",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126225?af=R",
+    "authors": [
+      "Sojin Park, \nBong‐Gwan Kim, \nHojong Seo, \nYang‐Ki Cho, \nSungHyun Nam, \nJeomshik Hwang, \nJoon‐Soo Lee, \nIn‐Seong Han, \nGuebuem Kim"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-19",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL125568",
+    "title": "Contrasting Shifts in Tropical Cyclone Seasonality Across Global Basins",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125568?af=R",
+    "authors": [
+      "Dario Treppiedi, \nGabriele Villarini, \nEnrico Scoccimarro, \nWenchang Yang, \nGabriel A. Vecchi, \nLeonardo V. Noto"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-19",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL125359",
+    "title": "Stronger Southern Ocean Cooling and Weaker North Atlantic Wind Stress Required for a Shallow Glacial AMOC in Coupled Climate Models",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125359?af=R",
+    "authors": [
+      "Sam Sherriff‐Tadano, \nMarlene Klockmann, \nMarie‐Luise Kapsch, \nBo Liu, \nHidetaka Kobayashi, \nRuza Ivanovic, \nAyako Abe‐Ouchi, \nMasa Kageyama, \nUwe Mikolajewicz, \nMatthias Prange, \nUte Merkel, \nXiaoxu Shi, \nGerrit Lohmann, \nJiang Zhu, \nLaurie Menviel, \nEric Galbraith"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-19",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL125951",
+    "title": "A New Favorable Wind–Temperature Configuration for Dust Emission and Targeted Meteorological Observation: Insights From the 2026 Spring Festival Transboundary Dust Storm Event Forecasting",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125951?af=R",
+    "authors": [
+      "Lichao Yang, \nWansuo Duan"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-19",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL125159",
+    "title": "Regional Roles of Large‐Scale Tropical Overturning Circulations in Recent Tropical Pacific Precipitation Changes",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125159?af=R",
+    "authors": [
+      "Heyu Yin, \nMingna Wu, \nChao Li, \nZhongshi Zhang"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-19",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GC013415",
+    "title": "Subduction Velocity Controls on Arc Magmatic Flux and Geochemistry Along the Northeast Asian Margin",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GC013415?af=R",
+    "authors": [
+      "Jeremy Tsung‐Jui Wu, \nYangming Wu, \nJonny Wu, \nLingling Chen, \nMikyoung Jun, \nMoloud Rahimzadeh Bajgiran"
+    ],
+    "summary": "Geochemistry, Geophysics, Geosystems, Volume 27, Issue 12, December 2026.",
+    "source": "Wiley: Geochemistry, Geophysics, Geosystems: Table of Contents",
+    "date": "2026-12-19",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GC013368",
+    "title": "Exploring the Origins of Cenozoic Diffuse Volcanism in South‐Central Vietnam Using Strontium, Neodymium, Lead, and Hafnium Isotopes",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GC013368?af=R",
+    "authors": [
+      "Nicholas Richard, \nLynne J. Elkins, \nJohn C. Lassiter, \nNguyen Hoang, \nCaroline M. Burberry"
+    ],
+    "summary": "Geochemistry, Geophysics, Geosystems, Volume 27, Issue 12, December 2026.",
+    "source": "Wiley: Geochemistry, Geophysics, Geosystems: Table of Contents",
+    "date": "2026-12-19",
+    "sent": true
+  },
+  {
     "id": "https://www.nature.com/articles/d41586-026-04164-y",
     "title": "100 Years of Attenborough: a festive song by <i>Nature</i>",
     "link": "https://www.nature.com/articles/d41586-026-04164-y",
