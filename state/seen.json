@@ -1,5 +1,326 @@
 [
   {
+    "id": "https://www.nature.com/articles/d41586-026-04182-w",
+    "title": "Job satisfaction trends need a closer look",
+    "link": "https://www.nature.com/articles/d41586-026-04182-w",
+    "authors": [
+      "Jingrui Hou",
+      "Guangwen Hou"
+    ],
+    "summary": "Nature, Published online: 22 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04182-w\">doi:10.1038/d41586-026-04182-w</a>Job satisfaction trends need a closer look",
+    "source": "Nature",
+    "date": "2026-12-22",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-04185-7",
+    "title": "What is the function of consciousness? The answer could shape AI",
+    "link": "https://www.nature.com/articles/d41586-026-04185-7",
+    "authors": [
+      "Mikael Lundqvist",
+      "Pawel Herman"
+    ],
+    "summary": "Nature, Published online: 22 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04185-7\">doi:10.1038/d41586-026-04185-7</a>What is the function of consciousness? The answer could shape AI",
+    "source": "Nature",
+    "date": "2026-12-22",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-04183-9",
+    "title": "Scientific responsibility does not end at publication",
+    "link": "https://www.nature.com/articles/d41586-026-04183-9",
+    "authors": [
+      "Zihai Li"
+    ],
+    "summary": "Nature, Published online: 22 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04183-9\">doi:10.1038/d41586-026-04183-9</a>Scientific responsibility does not end at publication",
+    "source": "Nature",
+    "date": "2026-12-22",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03729-1",
+    "title": "Spider bites in the spotlight",
+    "link": "https://www.nature.com/articles/d41586-026-03729-1",
+    "authors": [],
+    "summary": "Nature, Published online: 22 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03729-1\">doi:10.1038/d41586-026-03729-1</a>Awareness grows of the venomous nature of some arachnids, and the art of photo retouching gains ground in this week’s pick from the Nature archive.",
+    "source": "Nature",
+    "date": "2026-12-22",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-04184-8",
+    "title": "Journals mustn’t penalize authors who use AI for language support",
+    "link": "https://www.nature.com/articles/d41586-026-04184-8",
+    "authors": [
+      "Basem E. Keshta"
+    ],
+    "summary": "Nature, Published online: 22 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04184-8\">doi:10.1038/d41586-026-04184-8</a>Journals mustn’t penalize authors who use AI for language support",
+    "source": "Nature",
+    "date": "2026-12-22",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-03980-6",
+    "title": "‘Mathocalypse’ 2026: frontier AI labs must follow the norms of science",
+    "link": "https://www.nature.com/articles/d41586-026-03980-6",
+    "authors": [],
+    "summary": "Nature, Published online: 22 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-03980-6\">doi:10.1038/d41586-026-03980-6</a>Advanced AI models have transformed mathematics. As AI firms extend their focus to the physical sciences, they must be more transparent about their processes and give credit where it is due.",
+    "source": "Nature",
+    "date": "2026-12-22",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/d41586-026-04097-6",
+    "title": "Fixing a hole in vertebrate evolution",
+    "link": "https://www.nature.com/articles/d41586-026-04097-6",
+    "authors": [
+      "Tetsuto Miyashita",
+      "Paulina Hanzelova"
+    ],
+    "summary": "Nature, Published online: 22 December 2026; <a href=\"https://www.nature.com/articles/d41586-026-04097-6\">doi:10.1038/d41586-026-04097-6</a>The vertebrate pituitary gland secretes hormones and affects facial development. Fossil data reveal how this patterning role evolved to give early jawed fish their faces.",
+    "source": "Nature",
+    "date": "2026-12-22",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-79771-4",
+    "title": "Realization of the ruby lattice antiferromagnet in layered transition-metal fluorides",
+    "link": "https://www.nature.com/articles/s41467-026-79771-4",
+    "authors": [
+      "Harald O. Jeschke",
+      "Daniel Guterding",
+      "Pratyay Ghosh"
+    ],
+    "summary": "Nature Communications, Published online: 23 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-79771-4\">doi:10.1038/s41467-026-79771-4</a>Frustrated magnets provide fertile ground for unconventional magnetic and topological orders, but discovering materials that realize such physics remains challenging. Here, the authors identify the layered fluorides CsBaFe3F12 and CsBaCr3F12 as realizations of the frustrated ruby-lattice antiferromagnet, establishing a new materials platform for exploring competing magnetic interactions and complex magnetic orders.",
+    "source": "Nature Communications",
+    "date": "2026-12-23",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80721-3",
+    "title": "NyuWa Global 10 K enables comprehensive exploration of human genetic variation with the T2T genome",
+    "link": "https://www.nature.com/articles/s41467-026-80721-3",
+    "authors": [
+      "Yanyan Li",
+      "Qiao Song",
+      "Peng Zhang",
+      "Xiaoyu Yan",
+      "Yirong Shi",
+      "Shuai Liu",
+      "Tao Xu",
+      "Shunmin He"
+    ],
+    "summary": "Nature Communications, Published online: 23 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80721-3\">doi:10.1038/s41467-026-80721-3</a>The authors present a telomere-to-telomere (T2T)-based whole genome sequencing resource and analytical framework covering 13 variant classes in 10457 individuals, generating a large-scale T2T haplotype reference panel and diverse annotations, bridging transitions to the T2T era.",
+    "source": "Nature Communications",
+    "date": "2026-12-23",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-81229-6",
+    "title": "Isotopic evidence for modification of column water vapor by cities",
+    "link": "https://www.nature.com/articles/s41467-026-81229-6",
+    "authors": [
+      "Martin Velez-Pardo",
+      "David C. Noone",
+      "Richard P. Fiorella"
+    ],
+    "summary": "Nature Communications, Published online: 23 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-81229-6\">doi:10.1038/s41467-026-81229-6</a>Satellite measurements of water vapor isotopes show that cities worldwide leave a measurable imprint on the water vapor above them, revealing urban effects on the atmospheric water cycle that humidity alone does not capture.",
+    "source": "Nature Communications",
+    "date": "2026-12-23",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-81251-8",
+    "title": "IRE1 and PERK form multiple distinct complexes that interact with OST component RPN1 to regulate IRE1 RNase activity",
+    "link": "https://www.nature.com/articles/s41467-026-81251-8",
+    "authors": [
+      "Natacha Larburu",
+      "Freya Storer",
+      "Yassin Ben-Khoud",
+      "Chao-Sheng Chen",
+      "Archna R. Shah",
+      "James E. Pullen",
+      "Kono Washio",
+      "Christopher J. Adams",
+      "Tony D. Southall",
+      "Maruf M. U. Ali"
+    ],
+    "summary": "Nature Communications, Published online: 23 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-81251-8\">doi:10.1038/s41467-026-81251-8</a>ER stress sensors IRE1 and PERK form distinct complexes that interact with RPN1, a component of the OST machinery, to regulate IRE1 splicing activity.",
+    "source": "Nature Communications",
+    "date": "2026-12-23",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-81315-9",
+    "title": "A nanographene-like hydrogen-bonded organic framework for direct atomic visualization of molecular adsorption",
+    "link": "https://www.nature.com/articles/s41467-026-81315-9",
+    "authors": [
+      "Xunliang Hu",
+      "Zhen Zhan",
+      "Min Hu",
+      "Ruixue Sun",
+      "Wenyan Ma",
+      "Guozhen Zhang",
+      "Bien Tan",
+      "Songhua Cai",
+      "Jia-Xing Jiang"
+    ],
+    "summary": "Nature Communications, Published online: 23 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-81315-9\">doi:10.1038/s41467-026-81315-9</a>Atomic-level imaging of host–guest interactions within the channel of crystalline porous materials is important for the understanding of intermolecular interactions but remains challenging for organic porous materials due to their sensitivity to electron beam damage. Here the authors address this limitation through the combined design of an exceptionally robust framework and a low-dose imaging strategy.",
+    "source": "Nature Communications",
+    "date": "2026-12-23",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-81306-w",
+    "title": "A clinically translatable Tet-On-controlled dimerizable Caspase9 safety switch enables rapid termination of CAR-T cell activity",
+    "link": "https://www.nature.com/articles/s41467-026-81306-w",
+    "authors": [
+      "Fei Li",
+      "Zhudi Li",
+      "Tiantian Li",
+      "Fei Li",
+      "Zhexuan Li",
+      "Shiyuan Wang",
+      "Jie Chen",
+      "Chen Wang",
+      "Jiayi Lu",
+      "Yinjie Fei",
+      "Haifang Zhao",
+      "Yuxuan Ren",
+      "Chuan Xu",
+      "Hongwei Du"
+    ],
+    "summary": "Nature Communications, Published online: 23 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-81306-w\">doi:10.1038/s41467-026-81306-w</a>On-target/off-tumor toxicity remains a major barrier to CAR-T therapy in solid tumours, highlighting the need for clinically applicable safety switches. Here, the authors develop a doxycycline-controlled Caspase-9 switch that rapidly eliminates CAR-T cells and prevents lethal toxicity in mice.",
+    "source": "Nature Communications",
+    "date": "2026-12-23",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80539-z",
+    "title": "Posterior cingulate cortex-centered default mode network dynamics encode shared affective appraisal during narrative comprehension",
+    "link": "https://www.nature.com/articles/s41467-026-80539-z",
+    "authors": [
+      "Seohyun Park",
+      "Hayoung Ryu",
+      "Seohyeon Lee",
+      "Lian Yoo",
+      "Jihye Jeon",
+      "M. Justin Kim"
+    ],
+    "summary": "Nature Communications, Published online: 22 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80539-z\">doi:10.1038/s41467-026-80539-z</a>Shared emotional meaning need not rely on identical brain connectivity. People who agree on how a movie feels show more synchronized activity in a brain network involved in understanding stories, while its connectivity patterns can remain diverse.",
+    "source": "Nature Communications",
+    "date": "2026-12-22",
+    "sent": true
+  },
+  {
+    "id": "https://www.nature.com/articles/s41467-026-80379-x",
+    "title": "Beyond methodological gaps, financial and societal barriers to aquatic eDNA deployment need to be addressed",
+    "link": "https://www.nature.com/articles/s41467-026-80379-x",
+    "authors": [
+      "Opale Coutant",
+      "Vincent Prié",
+      "Manuel Lopes-Lima",
+      "Pedro Beja",
+      "Sébastien Brosse"
+    ],
+    "summary": "Nature Communications, Published online: 22 December 2026; <a href=\"https://www.nature.com/articles/s41467-026-80379-x\">doi:10.1038/s41467-026-80379-x</a>Beyond methodological gaps, societal, financial, and infrastructural barriers continue to limit eDNA adoption in aquatic ecosystem conservation. Here, we examine the key obstacles and advocate for more horizontal eDNA frameworks that adhere to common methodological principles and encourage collaboration, mutual understanding, and knowledge exchange among scientists, local experts, and conservation stakeholders.",
+    "source": "Nature Communications",
+    "date": "2026-12-22",
+    "sent": true
+  },
+  {
+    "id": "https://www.pnas.org/doi/abs/10.1073/pnas.2600145123?af=R",
+    "title": "Long-term hominin occupation supported by stable temperate biomes under monsoon variability in the Qinling Mountains, central East Asia",
+    "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2600145123?af=R",
+    "authors": [
+      "Danfeng ZhangXianyan WangJiaoyang RuanShejiang WangShuangwen YiXuefeng SunGaike ZhangHuayu Luahttps://ror.org/01rxvg760Department of Physical Geography, School of Geography and Ocean Science, Nanjing University, Nanjing 210023, Chinabhttps://ror.org/00y0zf565Center for Climate Physics, Institute for Basic Science, Busan 46241, Republic of Koreachttps://ror.org/034t30j35State Key Laboratory of Lithospheric and Environmental Coevolution, Institute of Geology and Geophysics, Chinese Academy of Sciences, Beijing 100029, Chinadhttps://ror.org/034t30j35Institute of Vertebrate Paleontology and Paleoanthropology, Chinese Academy of Sciences, Beijing 100044, Chinaehttps://ror.org/0000pmw59Key Research Base on Paleolithic Human Evolution and Paleogenetics, Institute of Vertebrate Paleontology and Paleoanthropology under the State Administration of Cultural Heritage of China, Beijing 100044, ChinafShaanxi Provincial Institute of Archaeology, Xi’an 710054, China"
+    ],
+    "summary": "Proceedings of the National Academy of Sciences, Volume 124, Issue 1, January 2027. <br />SignificanceThe Qinling Mountains of central East Asia preserves a Paleolithic record spanning the past ~1.6 My. Combining biome simulations, environmental proxies, and a site dataset, we find that hominin occupation concentrated in low diversity forest-...",
+    "source": "Proceedings of the National Academy of Sciences: Earth, Atmospheric, and Planetary Sciences",
+    "date": "2026-12-21",
+    "sent": true
+  },
+  {
+    "id": "https://www.pnas.org/doi/abs/10.1073/pnas.2616895123?af=R",
+    "title": "Aviation’s stratospheric SO2 and aerosol signature revealed by a decade of in situ measurements",
+    "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2616895123?af=R",
+    "authors": [
+      "Andrew W. RollinsAdam T. AhernCharles A. BrockZachary C. J. DeckerSebastian EasthamColin GurganusAgnieszka KupcMing LyuGordon NovakPamela RicklyJoshua P. SchwarzTroy D. ThornberryEleanor M. WaxmanChristina J. Williamsonahttps://ror.org/02z5nhe81Chemical Sciences Laboratory, National Oceanic and Atmospheric Administration, Boulder, CO 80305bhttps://ror.org/02ttsq026Cooperative Institute for Research in the Environmental Sciences, University of Colorado Boulder, Boulder, CO 80309chttps://ror.org/02tj7r959Environmental Defense Fund, Boulder, CO 80302dhttps://ror.org/041kmwe10Department of Aeronautics, Imperial College London, London SW7 2AZ, United Kingdomehttps://ror.org/03prydq77Faculty of Physics, University of Vienna, Vienna 1090, Austriafhttps://ror.org/04m01e293Wolfson Atmospheric Chemistry Laboratories, Department of Chemistry, University of York, Heslington, York YO10 5DD, United Kingdomghttps://ror.org/019rjbt98Colorado Department of Public Health and Environment, Denver, CO 80246hhttps://ror.org/05hppb561Finnish Meteorological Institute, Helsinki FI-00101, Finlandihttps://ror.org/040af2s02Institute for Atmospheric and Earth System Research/Physics, University of Helsinki, Helsinki 00014, Finland"
+    ],
+    "summary": "Proceedings of the National Academy of Sciences, Volume 124, Issue 1, January 2027. <br />SignificanceAn extensive dataset from atmospheric research flights conducted from 2015 to 2025 shows that civil aviation emissions have transformed the northern lower stratosphere, greatly enhancing sulfur dioxide and aerosol concentrations in a region ...",
+    "source": "Proceedings of the National Academy of Sciences: Earth, Atmospheric, and Planetary Sciences",
+    "date": "2026-12-21",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL125855",
+    "title": "Contribution of Snow on Arctic Sea Ice to Solid Freshwater Export Through Fram Strait and Davis Strait",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125855?af=R",
+    "authors": [
+      "A. Cabaj, \nS. E. L. Howell, \nM. Bocquet, \nR. Ricker, \nA. A. Petty, \nS. Kacimi, \nN. A. Loeb, \nK. McNeil, \nM. Brady"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-21",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126444",
+    "title": "Satellite Based Tracking of Summer Deep Convection Systems Over the South‐Central Tibetan Plateau",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126444?af=R",
+    "authors": [
+      "Yunshuai Zhang, \nCunbo Han, \nYaoming Ma, \nRong Wang"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-21",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126076",
+    "title": "The Influence of Topography on Infrasound Generation Revealed From a Deeply Buried Chemical Explosion",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126076?af=R",
+    "authors": [
+      "K. Kim, \nD. N. Green, \nD. C. Bowman, \nA. Pitarka, \nP. Blom, \nJ. W. Bishop, \nPE1 Experiment Team"
+    ],
+    "summary": "Geophysical Research Letters, Volume 53, Issue 24, 28 December 2026.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-21",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026JB035512",
+    "title": "Direct Eikonal Inversion of Ambient‐Noise Cross‐Correlation Phase: Application to the Western United States",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB035512?af=R",
+    "authors": [
+      "Lei Pan, \nXiaofei Chen, \nJiannan Wang"
+    ],
+    "summary": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "source": "Wiley: Journal of Geophysical Research: Solid Earth: Table of Contents",
+    "date": "2026-12-22",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S001670372600815X",
+    "title": "Antimony isotopic fractionation during dissolution of an Sb<sup>0</sup>–Sb<sub>2</sub>S<sub>3</sub> assemblage and subsequent secondary mineral precipitation",
+    "link": "https://www.sciencedirect.com/science/article/pii/S001670372600815X?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: Available online 21 December 2026<b>Source:</b> Geochimica et Cosmochimica ActaAuthor(s): Lali Carrière, Eléonore Resongles, Areej Adra, Pierre Le Pape, Rémi Freydier, Oleg S. Pokrovsky, Sophie Ayrault, Corinne Casiot",
+    "source": "ScienceDirect Publication: Geochimica et Cosmochimica Acta",
+    "date": "2026-12-23",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0016703726008161",
+    "title": "Nitrogen and noble gas isotopes reveal diverse volatile sources for East Pacific Rise near-ridge seamounts",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0016703726008161?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: Available online 21 December 2026<b>Source:</b> Geochimica et Cosmochimica ActaAuthor(s): Molly K. Anderson, Kan Li, Michael W. Broadley, Veronique Le Roux, Forrest Horton, Joshua Curtice, Mark D. Kurz, John Sinton, Peter H. Barry",
+    "source": "ScienceDirect Publication: Geochimica et Cosmochimica Acta",
+    "date": "2026-12-23",
+    "sent": true
+  },
+  {
     "id": "https://www.nature.com/articles/s41586-026-11555-8",
     "title": "Author Correction: Persistent neuronal stress signalling underlies Angelman syndrome phenotypes",
     "link": "https://www.nature.com/articles/s41586-026-11555-8",
