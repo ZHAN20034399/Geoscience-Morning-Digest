@@ -1,5 +1,629 @@
 [
   {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aek9760?af=R",
+    "title": "A bestiary of our new familiars",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aek9760?af=R",
+    "authors": [
+      "Diane Ackerman"
+    ],
+    "summary": "Science, Volume 394, Issue 6831, Page 1413-1413, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-24",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.ael5829?af=R",
+    "title": "The rise of Latin American development theory",
+    "link": "https://www.science.org/doi/abs/10.1126/science.ael5829?af=R",
+    "authors": [
+      "Roger Atwood"
+    ],
+    "summary": "Science, Volume 394, Issue 6831, Page 1414-1414, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-24",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.adv9181?af=R",
+    "title": "Emergence of Chern metal in a moiré Kondo lattice",
+    "link": "https://www.science.org/doi/abs/10.1126/science.adv9181?af=R",
+    "authors": [
+      "Wenjin Zhao, Zui Tao, Yichi Zhang, Bowen Shen, Zhongdong Han, Patrick Knüppel, Yihang Zeng, Zhengchao Xia, Kenji Watanabe, Takashi Taniguchi, Jie Shan, Kin Fai Mak"
+    ],
+    "summary": "Science, Volume 394, Issue 6831, Page 1485-1490, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-10-29",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aee0655?af=R",
+    "title": "High-resolution nerve bioelectronics for monitoring and control of pelvic organ function",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aee0655?af=R",
+    "authors": [
+      "Alejandro Carnicer-Lombarte, Salim El Hadwe, Alexander J. Boys, Amparo Güemes, Anton Banta, Alice Giannotti, Tobias E. Naegele, Jiyoon Kim, Kesi Liang, Matthew K. Hogan, Jay Lesny Drake, Zixuan Lu, Philip J. Horner, Silvestro Micera, Damiano G. Barone, George G. Malliaras"
+    ],
+    "summary": "Science, Volume 394, Issue 6831, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-24",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aef2946?af=R",
+    "title": "Templating and confining calcium phosphate mineralization within designed protein assemblies",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aef2946?af=R",
+    "authors": [
+      "Le Tracy Yu, Xinqi Li, Harley Pyles, Anjali P. Patni, Andrew J. Borst, Neville P. Bethel, Paul S. Kwon, Connor Weidle, Ryan D. Kibler, Kenneth D. Carr, Yulai Liu, Dongsheng Li, Stanislav Moroz, Hannele Ruohola-Baker, Shuai Zhang, James De Yoreo, David Baker"
+    ],
+    "summary": "Science, Volume 394, Issue 6831, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-24",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aef4193?af=R",
+    "title": "Programmed mineralization of metal oxides by de novo–designed protein templates",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aef4193?af=R",
+    "authors": [
+      "Amijai Saragovi, Harley Pyles, Evelyn B. Huddy, Andrew J. Borst, Nikita Hanikel, Paul S. Kwon, Fátima A. Dávila-Hernández, Xinqi Li, Alexis Courbet, Ryan D. Kibler, Wenzhao Dai, Lukasz Goldschmidt, Dionne K. Vafeados, Aza Allen, Kenneth D. Carr, Asim K. Bera, Alex Kang, Evans Brackenbrough, Sakshi Yadav Schmid, Yuna Bae, Lance Stewart, Shuai Zhang, James J. De Yoreo, David Baker"
+    ],
+    "summary": "Science, Volume 394, Issue 6831, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-24",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aeh5191?af=R",
+    "title": "Whispers of aftershocks in the seismically prolific San Jacinto Fault Zone, California",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aeh5191?af=R",
+    "authors": [
+      "Valeria Villa, Zachary E. Ross, Nadia Lapusta"
+    ],
+    "summary": "Science, Volume 394, Issue 6831, Page 1475-1479, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-24",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aej1679?af=R",
+    "title": "Long-term local circulation of an Andes virus lineage in northern Patagonia is linked to the M/V Hondius outbreak",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aej1679?af=R",
+    "authors": [
+      "Carla M. Bellomo, Sebastian D. Kehl, Daniel O. Alonso, Natalia Periolo, Andrea Gaweda, Santiago Vidal-Freire, Hade Ramos, Martín Lammel, Ailin Rollie, Maria Kaczmarek, Ana Hoxha, Paula Castro, Jazmín Gilszlak, Julian Pighin, Marion P. G. Koopmans, Isabella Eckerle, Jacqueline Weyer, Moussa Moïse Diagne, Juan Stupka, María Fernanda Martin Aragón, Norberto Simboli, Carlos Giovacchini, Daniel M. Cisterna, Jens H. Kuhn, Nicole D. Tischler, Natalia Casas, Cecilia Gonzalez Lebrero, International Consortium Investigating the M/V Hondius Outbreak, Olivier Le Polain de Waroux, Claudia Perandones, Jenniffer Angulo, Gustavo Palacios, Valeria P. Martínez"
+    ],
+    "summary": "Science, Volume 394, Issue 6831, Page 1436-1441, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-11-12",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aej3009?af=R",
+    "title": "Zero-shot de novo design of a metalloenzyme",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aej3009?af=R",
+    "authors": [
+      "Gina El Nesr, Simon L. Dürr, Irimpan I. Mathews, Qi Wen, Kewei Zhao, Ritimukta Sarangi, Ursula Rothlisberger, Fanny Sunden, Po-Ssu Huang"
+    ],
+    "summary": "Science, Volume 394, Issue 6831, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-24",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aef5636?af=R",
+    "title": "The cryosphere beyond a planetary safe operating space",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aef5636?af=R",
+    "authors": [
+      "Bo Su, Johan Rockström, Deliang Chen, Ingo Fetzer, Haipeng Feng, Gustaf Hugelius, Ricarda Winkelmann, Albert V. Norström, Cunde Xiao, Edward Hanna, Keith Alverson, Jason E. Box, Dahe Qin, Martin Sommerkorn, Liss M. Andreassen, Petra Heil, Tandong Yao, Katherine Richardson, Steven J. Lade, Xuemei Bai, Joyeeta Gupta, Ben Stewart-Koster, Zhihan Zheng, John Pomeroy, Andrew Mackintosh, Taikan Oki, Aditi Mukherji, Miriam Jackson, Juan C. Rocha, Jonathan F. Donges, Lan Wang-Erlandsson"
+    ],
+    "summary": "Science, Volume 394, Issue 6831, Page 1467-1474, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-11-12",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aej9605?af=R",
+    "title": "Remote entanglement of solid-state spin qubits integrated in broadband waveguides",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aej9605?af=R",
+    "authors": [
+      "Christopher Waas, Timo Dolné, Hans K. C. Beukers, Alexander M. Stramma, Nina Codreanu, Noé Mathieu, Ronald Hanson"
+    ],
+    "summary": "Science, Volume 394, Issue 6831, Page 1480-1484, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-24",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aeg3532?af=R",
+    "title": "Methylome-derived m6-dAMP triggers nucleotide-depleting PUA-Cal+HAD filaments for phage defense",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aeg3532?af=R",
+    "authors": [
+      "Zhiying Zhang, Yi Wu, Yan-Jiun Lee, Gianlucca G. Nicastro, Arpita Chakravarti, Hui Fang, Daniela Taverner, Chengliang Liu, James A. Milton, Matthew J. Cooper, Peter R. Weigele, L. Aravind, Dinshaw J. Patel, Franklin L. Nobrega"
+    ],
+    "summary": "Science, Volume 394, Issue 6831, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-24",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aeh3926?af=R",
+    "title": "Bayer process redistribution of rare earths in red mud unlocks selective mineral extraction",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aeh3926?af=R",
+    "authors": [
+      "Xiaoxu Li, Ping Chen, Yuan Jiang, Yifu Feng, Xiaodong Zhao, Juejing Liu, Ravi Kukkadapu, Nikita Basilyan, Dawn Raja Somu, Liming Huang, Daniel E. Perea, Mark G. Wirth, Hsin-Mei Kao, Zihua Zhu, Chris B. Young, Xiang Wang, Marie L. Mortensen, Lili Liu, Wei Wang, Ajith Pattammattel, Hanfei Yan, Evan J. Musterman, Andrew M. Kiss, Yang Yang, Lu Ma, Dali Yang, Luxi Li, Tianyi Li, Xingzhi Wang, Qian Chen, Xiaofeng Guo, Roberto A. Colina-Ruiz, Alexandra Navrotsky, Zheming Wang, Kevin M. Rosso, Xin Zhang"
+    ],
+    "summary": "Science, Volume 394, Issue 6831, Page 1454-1460, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-24",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.ael6556?af=R",
+    "title": "Abandonment of safe medical advice by large language models under patient resistance",
+    "link": "https://www.science.org/doi/abs/10.1126/science.ael6556?af=R",
+    "authors": [
+      "Aakash Reddy, Taeil Matthew Kim, Liam G. McCoy, Ashwin Ramaswamy, Xucheng Wang, Brian Eiss, Anita Ganti, Nonyerem Acholonu-Fomin, Alexander Fortenko, Sowmya Sanapala, Sung Eun Kim, Shruti Gupta, Girish Nadkarni, Nigam H. Shah, Eric Topol, Luyang Luo, Pranav Rajpurkar"
+    ],
+    "summary": "Science, Volume 394, Issue 6831, Page 1461-1466, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-24",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aei7982?af=R",
+    "title": "Electric-field homogenized self-assembled molecules for efficient, durable perovskite modules",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aei7982?af=R",
+    "authors": [
+      "Yangyang Liu, Zhen-Yang Suo, Jian-An Li, Yaoyao Zhang, Xiaowei Li, Lingyuan Wang, Tianxiao Liu, Jing Cao, Zijia Li, Wei Wang, Feng Gao, Shangshang Chen"
+    ],
+    "summary": "Science, Volume 394, Issue 6831, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-24",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aej4586?af=R",
+    "title": "Early epidemiological and spatial assessment of the Bundibugyo virus outbreak 2026",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aej4586?af=R",
+    "authors": [
+      "Dav M. Ebengo, Pierre Akilimali, Tania Bishola Tshitenge, Ciara Judge, Bernardo Gutierrez, Ellie Bourgikos, Olivier le Polain de Waroux, Eddy Kinganda-Lusamaki, Tony Wawina-Bokalanga, Adrienne Aziza-Amuri, Jean Claude Makangara, Joel Kosianza, Abdi Mahamud, John O. Otshudiema, Benjamin Kanku, Roger Buju, Bien-aime Mandja, Eric Kamangu, Deby Mukendi, Etien Koua, Olga Ntumba, Lorenzo Subissi, Nicksy Gumede, Marie Roseline Darnycka Belizaire, Otim Patrick Cossy Ramadan, Pablo N. Perez-Guzman, Christian Morgenstern, Victoria M. Cox, Ruth McCabe, Anne Cori, Neil M. Ferguson, Linus Bengtsson, Benjamin Reddy, Simon Cauchemez, Joseph L.-H. Tsui, Justus Nsio, Yap Boum, Jeanine Nkakulu, Yenew Kebede, Collins Tanui, Mosoka Fallah, Didier Bompangue Nkoko, Francine Ntoumi, Jean-Jacques Muyembe Tamfum, Micheline Magapa-Chuma, Pascal Adroba Tandele, Cathal Mills, Samuel V. Scarpino, Moritz U. G. Kraemer, Christian Ngandu, Dieudonne Mwamba Kazadi, Placide Mbala-Kingebeni"
+    ],
+    "summary": "Science, Volume 394, Issue 6831, Page 1442-1447, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-11-12",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aej1376?af=R",
+    "title": "Hantavirus pulmonary syndrome outbreak linked to cruise ship travel in April–May 2026",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aej1376?af=R",
+    "authors": [
+      "Bas B. Oude Munnink, Samuel Cordey, Moussa Moïse Diagne, Jonathan Featherstone, Anabel Negredo, Sarah Temmam, Jenniffer Angulo, Carla M. Bellomo, Ana Hoxha, Santiago Vidal-Freire, Lorenzo Subissi, Margreet te Wierik, David F. Nieuwenhuijse, Jonathan Audet, Ndeye Awa Ndiaye, Laurent Dacheux, Safiétou Sankhe, Jens H. Kuhn, Florian Laubscher, Mouhamed Kane, Jean-Claude Manuguerra, Jessica Vanhomwegen, International Consortium Investigating the M/V Hondius Outbreak, David Safronetz, Olivier Le Polain de Waroux, Tjalling Leenstra, Valeria P. Martínez, Nicole D. Tischler, Boris I. Pavlin, Jacqueline Weyer, Isabella Eckerle, Ibrahima Socé Fall, Marion P. G. Koopmans, María Paz Sánchez-Seco, Virginie Sauvage, Gustavo Palacios"
+    ],
+    "summary": "Science, Volume 394, Issue 6831, Page 1448-1453, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-11-12",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aej0882?af=R",
+    "title": "The vigilant ribosome: A molecular rheostat for cell fate decisions",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aej0882?af=R",
+    "authors": [
+      "Niladri K. Sinha and Rachel Green"
+    ],
+    "summary": "Science, Volume 394, Issue 6831, Page 1417-1426, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-24",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aep1974?af=R",
+    "title": "In Other Journals",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aep1974?af=R",
+    "authors": [
+      "Corinne Simonti, and Jesse Smith, Di Jiang, Priscilla N. Kelly, Cheri Sirois, Bianca Lopez, Jelena Stajic, Keith T. Smith, and Yury Suleymanov"
+    ],
+    "summary": "Science, Volume 394, Issue 6831, Page 1428-1429, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-24",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aep1975?af=R",
+    "title": "The joy of teaching",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aep1975?af=R",
+    "authors": [
+      "Motunrayo Oladele"
+    ],
+    "summary": "Science, Volume 394, Issue 6831, Page 1494-1494, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-24",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aem8745?af=R",
+    "title": "Chetverikov’s century of genetics",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aem8745?af=R",
+    "authors": [
+      "Ilya Ruvinsky, Joshua M. Akey, and Stanislav Y. Shvartsman"
+    ],
+    "summary": "Science, Volume 394, Issue 6831, Page 1402-1404, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-24",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aen8485?af=R",
+    "title": "Engineered proteins grow minerals",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aen8485?af=R",
+    "authors": [
+      "Aitziber L. Cortajarena and Mantas Liutkus"
+    ],
+    "summary": "Science, Volume 394, Issue 6831, Page 1406-1407, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-24",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aen8494?af=R",
+    "title": "Implantable bioelectronic medicine for spinal cord injury",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aen8494?af=R",
+    "authors": [
+      "Aaron A. Phillips and Gregoire Courtine"
+    ],
+    "summary": "Science, Volume 394, Issue 6831, Page 1405-1406, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-24",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aen7008?af=R",
+    "title": "Why some infections spark outbreaks",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aen7008?af=R",
+    "authors": [
+      "Ana I. Bento and Raina K. Plowright"
+    ],
+    "summary": "Science, Volume 394, Issue 6831, Page 1407-1408, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-24",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aen4668?af=R",
+    "title": "A restorative walk through nature",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aen4668?af=R",
+    "authors": [
+      "Zishan Ahmad Wani"
+    ],
+    "summary": "Science, Volume 394, Issue 6831, Page 1416-1416, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-24",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aen2439?af=R",
+    "title": "Climate change imperils noncharismatic species",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aen2439?af=R",
+    "authors": [
+      "Jiangwei Zhu, Li Fu, Min Wang, and Meixia Guo"
+    ],
+    "summary": "Science, Volume 394, Issue 6831, Page 1415-1416, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-24",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aen4515?af=R",
+    "title": "Emerging pollutant risks in urban floods",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aen4515?af=R",
+    "authors": [
+      "Licheng Peng, Yanping Fan, Hanxu Bu, and Yifei Sun"
+    ],
+    "summary": "Science, Volume 394, Issue 6831, Page 1415-1415, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-24",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aeo5076?af=R",
+    "title": "Erratum for the Research Article “Ultrathin polymer membranes with locked intrinsic microporosity for hydrocarbon fractionation”",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aeo5076?af=R",
+    "authors": [],
+    "summary": "Science, Volume 394, Issue 6831, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-24",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aeo9981?af=R",
+    "title": "Erratum for the Research Article “Device-independent quantum key distribution over 100 km with single atoms”",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aeo9981?af=R",
+    "authors": [],
+    "summary": "Science, Volume 394, Issue 6831, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-24",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aep0985?af=R",
+    "title": "Erratum for the Research Article “Homing pigeon navigation relies on superparamagnetic macrophages under overcast conditions”",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aep0985?af=R",
+    "authors": [],
+    "summary": "Science, Volume 394, Issue 6831, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-24",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aep2560?af=R",
+    "title": "U.S. firm aims to fix sickle cell gene inside patients",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aep2560?af=R",
+    "authors": [
+      "Jocelyn Kaiser"
+    ],
+    "summary": "Science, Volume 394, Issue 6831, Page 1388-1389, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-24",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aep2561?af=R",
+    "title": "New approach could create richer vision for blind people",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aep2561?af=R",
+    "authors": [
+      "Sara Reardon"
+    ],
+    "summary": "Science, Volume 394, Issue 6831, Page 1389-1390, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-24",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aep2562?af=R",
+    "title": "Meet the scientists testing peptide health claims",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aep2562?af=R",
+    "authors": [
+      "Sara Talpos"
+    ],
+    "summary": "Science, Volume 394, Issue 6831, Page 1391-1392, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-24",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aep2563?af=R",
+    "title": "After AI backlash, U.K. funder returns to human reviewers",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aep2563?af=R",
+    "authors": [
+      "Catherine Offord"
+    ],
+    "summary": "Science, Volume 394, Issue 6831, Page 1392-1393, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-24",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aep2564?af=R",
+    "title": "Human pathogen takes ‘violent’ approach to invading the nucleus",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aep2564?af=R",
+    "authors": [
+      "Catherine Offord"
+    ],
+    "summary": "Science, Volume 394, Issue 6831, Page 1394-1394, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-24",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aep2565?af=R",
+    "title": "PET detects ‘zombie’ cells linked to aging and cancer",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aep2565?af=R",
+    "authors": [
+      "Mitch Leslie"
+    ],
+    "summary": "Science, Volume 394, Issue 6831, Page 1395-1395, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-24",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aep2566?af=R",
+    "title": "The shapeshifter",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aep2566?af=R",
+    "authors": [
+      "Joshua Sokol"
+    ],
+    "summary": "Science, Volume 394, Issue 6831, Page 1396-1401, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-24",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aep2559?af=R",
+    "title": "‘Giant experiment’ to let fish through century-old dike",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aep2559?af=R",
+    "authors": [
+      "Richard Stone"
+    ],
+    "summary": "Science, Volume 394, Issue 6831, Page 1386-1387, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-24",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aeo0635?af=R",
+    "title": "The skills that must not be lost",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aeo0635?af=R",
+    "authors": [
+      "Effy Vayena"
+    ],
+    "summary": "Science, Volume 394, Issue 6831, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-24",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aen5026?af=R",
+    "title": "More AI requires more mathematicians",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aen5026?af=R",
+    "authors": [
+      "Jesse Wolfson and Jeffrey Streets"
+    ],
+    "summary": "Science, Volume 394, Issue 6831, Page 1385-1385, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-24",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aep2567?af=R",
+    "title": "2026 AAAS Kavli Science Journalism Award winners named",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aep2567?af=R",
+    "authors": [],
+    "summary": "Science, Volume 394, Issue 6831, Page 1491-1492, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-24",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aei8981?af=R",
+    "title": "Governance constructs for space diplomacy",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aei8981?af=R",
+    "authors": [
+      "S. M. Pekkanen"
+    ],
+    "summary": "Science, Volume 394, Issue 6831, Page 1409-1412, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-24",
+    "sent": true
+  },
+  {
+    "id": "https://www.science.org/doi/abs/10.1126/science.aep1973?af=R",
+    "title": "In Science Journals",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aep1973?af=R",
+    "authors": [
+      "Michael Funk, and Jesse Smith, Ian S. Osborne, Yevgeniya Nusinovich, Angela Hessler, Jelena Stajic, Leslie Ferrarelli, Seth Thomas Scanlon, Mattia Maroso, Michael A. Funk, L. Bryan Ray, Stella M. Hurtley, Phil Szuromi, Di Jiang, and Cheri Sirois"
+    ],
+    "summary": "Science, Volume 394, Issue 6831, Page 1427-1429, December 2026. <br />",
+    "source": "AAAS: Science: Table of Contents",
+    "date": "2026-12-24",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012825226004344",
+    "title": "Coupling of the nitrogen and sulfur cycles in coastal groundwater systems",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012825226004344?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: Available online 23 December 2026<b>Source:</b> Earth-Science ReviewsAuthor(s): Kaicheng Liu, Zhenwei Sun, Mengdi Li, Haiming Li",
+    "source": "ScienceDirect Publication: Earth-Science Reviews",
+    "date": "2026-12-25",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012825226004149",
+    "title": "Numerical modelling of salt tectonics",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012825226004149?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: Available online 23 December 2026<b>Source:</b> Earth-Science ReviewsAuthor(s): Mingwen Wang, Risheng Chu, Gang Luo",
+    "source": "ScienceDirect Publication: Earth-Science Reviews",
+    "date": "2026-12-25",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012825226004368",
+    "title": "Mechanics of natural fracturing in layered rocks: Numerical and experimental modeling",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012825226004368?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: Available online 23 December 2026<b>Source:</b> Earth-Science ReviewsAuthor(s): Alexandre I. Chemenda",
+    "source": "ScienceDirect Publication: Earth-Science Reviews",
+    "date": "2026-12-25",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012825226004356",
+    "title": "Sedimentary PAH records reveal the mid-20th-century emergence of a globally synchronized Anthropocene signal distinct from previous Holocene variability",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012825226004356?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: Available online 23 December 2026<b>Source:</b> Earth-Science ReviewsAuthor(s): Jun Li, Quanwen Chen, Jiping Li, Guo-Li Yuan",
+    "source": "ScienceDirect Publication: Earth-Science Reviews",
+    "date": "2026-12-25",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012825226004320",
+    "title": "N<sub>2</sub>O source partitioning and reduction progress quantified with isotopocule datasets – a review of modelling strategies and best practices using the FRAME model",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012825226004320?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: Available online 23 December 2026<b>Source:</b> Earth-Science ReviewsAuthor(s): Dominika Lewicka-Szczebak, Maciej Piotr Lewicki, Caroline Buchen-Tschiskale, Reinhard Well",
+    "source": "ScienceDirect Publication: Earth-Science Reviews",
+    "date": "2026-12-25",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012821X26007211",
+    "title": "New insights into rift evolution from data-constrained burial and thermal histories at the northern South China Sea margin",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012821X26007211?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: 1 March 2027<b>Source:</b> Earth and Planetary Science Letters, Volume 701Author(s): Andrea Schito, Geoffroy Mohn, Zhibin Wen, Sveva Corrado, Michael Nirrengarten, Laura Gutiérrez-García, Stephen A. Bowden",
+    "source": "ScienceDirect Publication: Earth and Planetary Science Letters",
+    "date": "2026-12-25",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GC013340",
+    "title": "Discovery of a Displaced Oligocene Forearc Fragment Off the Banda Sea: Evidence for Recurrent Accretion–Extension at Convergent Margins",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GC013340?af=R",
+    "authors": [
+      "Yu‐Chin Lin, \nChien‐Che Huang, \nSun‐Lin Chung, \nHao‐Yang Lee, \nShigenori Maruyama, \nAde Kadarusman"
+    ],
+    "summary": "Geochemistry, Geophysics, Geosystems, Volume 27, Issue 12, December 2026.",
+    "source": "Wiley: Geochemistry, Geophysics, Geosystems: Table of Contents",
+    "date": "2026-12-23",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GC013364",
+    "title": "High‐Resolution Tracking of Transcrustal Magma Dynamics and Its Rare‐Metal Budget",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GC013364?af=R",
+    "authors": [
+      "Zi‐Yi Wang, \nHao Yang, \nGuan‐Ying Yu, \nZheng Ji, \nYu‐Sheng Zhu, \nHao‐Ran Wu, \nZhi‐Chao Zhang, \nWen‐Chun Ge"
+    ],
+    "summary": "Geochemistry, Geophysics, Geosystems, Volume 27, Issue 12, December 2026.",
+    "source": "Wiley: Geochemistry, Geophysics, Geosystems: Table of Contents",
+    "date": "2026-12-23",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026JB034828",
+    "title": "Fate of Pre‐Existing Lithospheric Remnants Beneath Subducting Slabs: Implications for Subslab Seismic Velocity Anomalies",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB034828?af=R",
+    "authors": [
+      "Di Wang, \nLiming Dai, \nLiangliang Wang, \nGideon Rosenbaum, \nShenda Liu, \nTianyi Yang, \nZihao Hu, \nZhu Li, \nJiaqing Liu, \nLiheng Sun, \nYang Yi, \nSanzhong Li"
+    ],
+    "summary": "Journal of Geophysical Research: Solid Earth, Volume 131, Issue 12, December 2026.",
+    "source": "Wiley: Journal of Geophysical Research: Solid Earth: Table of Contents",
+    "date": "2026-12-23",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0016703726008173",
+    "title": "Hemispheric-scale asthenospheric mantle heterogeneity: insights from highly siderophile elements and Re-Os isotopes in mantle peridotites",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0016703726008173?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: Available online 24 December 2026<b>Source:</b> Geochimica et Cosmochimica ActaAuthor(s): Yang Xu, Chuan-Zhou Liu, Yin-Zheng Lin, Wei-Qi Zhang",
+    "source": "ScienceDirect Publication: Geochimica et Cosmochimica Acta",
+    "date": "2026-12-25",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0016703726008124",
+    "title": "Highly alkaline, hydrogen- and ammonia-rich fluids from Hadean komatiite-hosted hydrothermal systems",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0016703726008124?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: Available online 23 December 2026<b>Source:</b> Geochimica et Cosmochimica ActaAuthor(s): Manabu Nishizawa, Takuya Saito, Takazo Shibuya, Akiko Makabe, Hisahiro Ueda, Ken Takai",
+    "source": "ScienceDirect Publication: Geochimica et Cosmochimica Acta",
+    "date": "2026-12-25",
+    "sent": true
+  },
+  {
     "id": "https://www.nature.com/articles/d41586-026-03924-0",
     "title": "Squeaky sneakers and a big Schrödinger’s cat — the <i>Nature Podcast</i> highlights of 2026",
     "link": "https://www.nature.com/articles/d41586-026-03924-0",
