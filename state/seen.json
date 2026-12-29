@@ -1,5 +1,417 @@
 [
   {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012821X26007247",
+    "title": "Continental crust rheology control on orogenic growth: new insights from 2D numerical modelling",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012821X26007247?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: 1 March 2027<b>Source:</b> Earth and Planetary Science Letters, Volume 701Author(s): Nuno Rodrigues, Filipe M. Rosas, Nicolas Riel, Jaime Almeida, Afonso Gomes, Boris Kaus, João C. Duarte",
+    "source": "ScienceDirect Publication: Earth and Planetary Science Letters",
+    "date": "2026-12-29",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL128239",
+    "title": "Low‐Latitude Anomalous VHF Radar Echoes Traced as Ground/Sea Scatters Under Intense Es Activity and the Retrieved Es Vertical Morphology",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL128239?af=R",
+    "authors": [
+      "Wenjie Sun, \nGuozhu Li, \nYuichi Otsuka, \nTatsuhiro Yokoyama, \nGuofeng Dai, \nHaiyong Xie, \nLianhuan Hu, \nBiqiang Zhao, \nJianfei Liu, \nXiukuan Zhao, \nYi Li, \nBaiqi Ning"
+    ],
+    "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-28",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126384",
+    "title": "Pushing the Envelope: Rossby Wave Packets Slow Down and Amplify During the Onset of Most Severe U.S. Heatwaves",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126384?af=R",
+    "authors": [
+      "Valentina Castañeda, \nLei Wang, \nYuan‐Bing Zhao"
+    ],
+    "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-28",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL127009",
+    "title": "Temperature‐Enhanced Slip Strengthening of Chlorite‐Rich Faults Under Hydrothermal Conditions",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL127009?af=R",
+    "authors": [
+      "Weifeng Qin, \nLu Yao, \nWei Feng, \nJianye Chen, \nShengli Ma"
+    ],
+    "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-27",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126261",
+    "title": "Probing Jupiter's Io‐Related S‐Burst Radio Sources With Juno",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126261?af=R",
+    "authors": [
+      "Masafumi Imai, \nWilliam S. Kurth, \nChris W. Piker, \nScott J. Bolton, \nJohn E. P. Connerney"
+    ],
+    "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-27",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL125886",
+    "title": "Topology‐Aware Correction of Phase Ambiguity Errors in SWOT Inland Water Elevations: Insights From the Three Gorges Reservoir",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125886?af=R",
+    "authors": [
+      "Yue Xu, \nGuoqiang Tang, \nBaojian Liu, \nTing Ye, \nFrédéric Frappart, \nHong Yang"
+    ],
+    "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-27",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126858",
+    "title": "The Global Color Space of Inland Waters",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126858?af=R",
+    "authors": [
+      "Jingning Lv, \nXianghan Sun, \nR. Iestyn Woolway, \nYan Zheng, \nLian Feng"
+    ],
+    "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-27",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL127309",
+    "title": "Seismic Evidence for Extensive Deep Mantle Serpentinization of the Semail Ophiolite Belt: Implications for Obduction",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL127309?af=R",
+    "authors": [
+      "M. Ismaiel, \nM. Rishal"
+    ],
+    "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-27",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126018",
+    "title": "The Role of Magnetic Mineralogy and Domain State in Lunar Crustal Magnetism",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126018?af=R",
+    "authors": [
+      "Sonia M. Tikoo"
+    ],
+    "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-27",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL125854",
+    "title": "Evaluating the Eastern Equatorial Pacific as a Source or Sink for Atmospheric pCO2 Over the Last 25 kyr",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125854?af=R",
+    "authors": [
+      "Lenzie G. Ward, \nMatthew W. Schmidt, \nJennifer E. Hertzberg, \nFranco Marcantonio"
+    ],
+    "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-27",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126418",
+    "title": "Connecting Microscopic Particle Dynamics and Macroscopic Energy Conversion in Mirror Instability",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126418?af=R",
+    "authors": [
+      "Yifan Wu, \nXudong Guo, \nJinsong Zhao, \nXin Tao"
+    ],
+    "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-27",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126779",
+    "title": "Convective Initiation Relative to Precipitation Features: Terrain Dependence and Environmental Contrasts Over Northern China",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126779?af=R",
+    "authors": [
+      "Jiaxin Zhang, \nLili Wang, \nYi Huang, \nBo Hu, \nXin Lv, \nTingting Li, \nJinyuan Xin"
+    ],
+    "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-27",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/e613/801471/Rising-productivity-drove-marine-euxinia-during",
+    "title": "Rising productivity drove marine euxinia during the Late Devonian mass extinctions: COMMENT",
+    "link": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/e613/801471/Rising-productivity-drove-marine-euxinia-during",
+    "authors": [],
+    "summary": "",
+    "source": "Geology Current Issue",
+    "date": "2027-01-01",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/e614/801470/Rising-productivity-drove-marine-euxinia-during",
+    "title": "Rising productivity drove marine euxinia during the Late Devonian mass extinctions: REPLY",
+    "link": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/e614/801470/Rising-productivity-drove-marine-euxinia-during",
+    "authors": [],
+    "summary": "",
+    "source": "Geology Current Issue",
+    "date": "2027-01-01",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/e612/801468/Climbing-ripple-strata-on-Mars-instead-record",
+    "title": "Climbing ripple strata on Mars instead record flowing water between ancient dunes: REPLY",
+    "link": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/e612/801468/Climbing-ripple-strata-on-Mars-instead-record",
+    "authors": [],
+    "summary": "",
+    "source": "Geology Current Issue",
+    "date": "2027-01-01",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/e611/659582/Climbing-ripple-strata-on-Mars-instead-record",
+    "title": "Climbing ripple strata on Mars instead record flowing water between ancient dunes: COMMENT",
+    "link": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/e611/659582/Climbing-ripple-strata-on-Mars-instead-record",
+    "authors": [],
+    "summary": "",
+    "source": "Geology Current Issue",
+    "date": "2027-01-01",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/8/786169/Tropical-Indo-Pacific-intermediate-waters-remain",
+    "title": "Tropical Indo-Pacific intermediate waters remain in a Little Ice Age cold state",
+    "link": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/8/786169/Tropical-Indo-Pacific-intermediate-waters-remain",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>Model simulations predict that the deep Pacific Ocean still harbors cooling from the Little Ice Age (LIA; ca. 1450 to 1850 CE), implying vast unrealized heat uptake. Yet proxy records capable of testing this prediction at intermediate depths over the past millennium remain scarce across the Pacific. We address this gap using Li/Mg thermometry on a living cold-water coral from 1345 m in the South China Sea, with U-Th dating confirming continuous growth from the Medieval Climate Anomaly (MCA; ca. 850 to 1250 CE) to present. Li/Mg data reveal a cooling of 1.0 ± 0.2 °C from the MCA to the LIA, with the trend persisting at a reduced rate into the early Current Warm Period (ca. 1850 CE to present) and no recovery to MCA levels, a pattern also captured by Community Earth System Model (CESM) Last Millennium Ensemble simulations. In contrast, sea-surface temperatures have recovered from LIA levels, revealing a pronounced vertical thermal decoupling. These results demonstrate that deeper intermediate waters beneath the Indo-Pacific Warm Pool remain in a LIA cold state, implying that the ocean interior’s heat uptake capacity is far from exhausted and that recent increases in intermediate-depth heat content likely mark the onset of a protracted equilibration process rather than the approach to a new steady state.</span>",
+    "source": "Geology Current Issue",
+    "date": "2026-09-30",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/118/786102/CO2-flux-distribution-at-Grindavik-and-Sundhnukur",
+    "title": "CO 2  flux distribution at Grindavík and Sundhnúkur craters prior to the August 2024 eruption at Reykjanes, SW Iceland",
+    "link": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/118/786102/CO2-flux-distribution-at-Grindavik-and-Sundhnukur",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>Diffuse volcanic degassing reflects subsurface magma and fluid transport, but its spatio-temporal relationship to seismicity and eruptions remains poorly constrained. Here, we present ground- and drone-based CO<sub>2</sub> flux measurements acquired prior to the August 2024 eruption on the Reykjanes Peninsula, Iceland, together with seismic observations. The study focused on the highly fractured Grindavík and Sundhnúkur areas. A transect through Grindavík reveals a bimodal distribution of CO<sub>2</sub> fluxes with values between 0.1 and 28 g·m<sup>−2</sup>·d<sup>−1</sup>, reflecting heterogeneous near-surface permeability and local correlations to fractures. Using a new drone-based gas flux detection system, measurements at the inaccessible Sundhnúkur fissure system were possible, identifying elevated CO<sub>2</sub> fluxes, with up to 4400 g·m<sup>−2</sup>·d<sup>−1</sup> close to the location where the next eruption initiated. A comparison with seismicity suggests (1) distributed pressurization with localized enhanced gas escape restricted to the Sundhnúkur area prior to the eruption, and (2) strongly focused seismicity in the Sundhnúkur area during the eruption.</span>",
+    "source": "Geology Current Issue",
+    "date": "2026-09-28",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/123/785965/Evaluating-evaporative-peritidal-dolomite",
+    "title": "Evaluating evaporative peritidal dolomite formation and its potential as seawater archives with subrecent (younger than 7 ka) records",
+    "link": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/123/785965/Evaluating-evaporative-peritidal-dolomite",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>Early marine diagenetic dolomites in peritidal settings are geologically abundant and regarded as promising seawater archives, yet their application is hindered by the still-enigmatic processes governing their formation. We investigate subrecent (&lt;7 ka) dolomites extracted from classical evaporative peritidal carbonates near Abu Dhabi, United Arab Emirates, one of the few settings documenting (sub)recent dolomite formation. The results are inconsistent with direct seawater precipitation or reflux dolomitization. Instead, we identify syndepositional dolomitization linked to organic-driven manganese redox cycling within a very shallow, hydrologically open system. Such dolomites as seawater archives are favored by the formation conditions, but they exhibit negative shifts of δ<sup>13</sup>C and δ<sup>18</sup>O relative to bulk carbonates and large deviations of δ<sup>26</sup>Mg from that of coeval open seawater. This paradox may be attributed to ineffective seawater–pore water exchange in the peritidal setting, where tidal forcing drives pore-water oscillation rather than efficient seawater replenishment. Together with previous studies, this subrecent case provides more direct and detailed insights into syndepositional dolomitization. It highlights the complex interplay among early diagenetic redox zones, seawater connectivity, and pore-water circulation that influences peritidal dolomites as seawater archives.</span>",
+    "source": "Geology Current Issue",
+    "date": "2026-09-24",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/52/785953/A-fossil-subduction-system-preserved-beneath-Sri",
+    "title": "A fossil subduction system preserved beneath Sri Lanka",
+    "link": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/52/785953/A-fossil-subduction-system-preserved-beneath-Sri",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>The long-term fate of lithosphere subducted during supercontinent assembly remains uncertain. Sri Lanka, located near the center of Gondwana and underlain by Precambrian basement, provides an ideal setting in which to search for remnants of ancient subduction. Using teleseismic tomography, we imaged upper-mantle velocity structure beneath Sri Lanka to test whether oceanic lithosphere subducted during Gondwana assembly has been preserved at depth. Our results revealed previously unrecognized mantle structure consistent with ancient subduction. A steep, coherent high-velocity body extends from ~100 to ~200 km depth, rooted near the Highland-Vijayan shear-thrust boundary and extending westward under the Wanni Complex. A localized uppermost-mantle low-velocity anomaly overlies its shallow portion, consistent with a fossil serpentinized mantle wedge above a former subduction zone. The geometry, amplitude, and depth continuity of the high-velocity anomaly suggest a relic oceanic slab emplaced during late Precambrian–Cambrian convergence along the Highland–southern India margin, marking a major suture associated with East Gondwana assembly. Coexisting slab and mantle-wedge signatures imply limited mantle reworking beneath central Gondwana since the early Paleozoic. These results provide the first seismic evidence for a fossil subduction system beneath Sri Lanka and new constraints on East Gondwana assembly.</span>",
+    "source": "Geology Current Issue",
+    "date": "2026-09-23",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/102/785925/On-the-age-of-the-Cretaceous-Paleogene-boundary",
+    "title": "On the age of the Cretaceous–Paleogene boundary event and millennial-scale climate variability during its aftermath at Elles, Tunisia",
+    "link": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/102/785925/On-the-age-of-the-Cretaceous-Paleogene-boundary",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>The Cretaceous–Paleogene boundary (KPB) marks one of the most abrupt environmental crises of the Phanerozoic, driven primarily by the Chicxulub asteroid impact, yet the pace of climate variability in its aftermath remains poorly constrained at millennial resolution, and its age is still debated. Here, we present a high-resolution coarse-fraction (&gt;32 µm) record from the expanded shallow-marine Elles I section, Tunisia, revealing a clear precession signal and its modulation by short eccentricity across the boundary. Our results place the KPB close to a short-eccentricity minimum, with a preferred astrochronological age of 65.967 ± 0.011 Ma and a sensitivity range across all tested solutions of 66.065–65.956 Ma. The earliest Danian shows robust millennial-scale climate variability with periodicities at ~4.0 k.y. and ~2.5 k.y. The ~4.0 k.y. band exhibits amplitude modulation by precession and obliquity, indicating that astronomical forcing continued to structure climate variability down to suborbital time scales after the impact. These results provide a new benchmark for the KPB age and reveal pervasive rapid climate variability during the earliest postimpact recovery.</span>",
+    "source": "Geology Current Issue",
+    "date": "2026-09-21",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/113/785924/Chromium-isotope-evidence-for-recycled-anoxic",
+    "title": "Chromium isotope evidence for recycled anoxic sediments in the circum-Mediterranean mantle",
+    "link": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/113/785924/Chromium-isotope-evidence-for-recycled-anoxic",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>Subduction delivers variable sediment components to convergent margins and plays a critically important role in governing mantle oxygen fugacity (<span style=\"font-style: italic;\">f</span>O<sub>2</sub>), but the redox states of recycled sediments are difficult to track and remain poorly quantified. Here, we present stable chromium (Cr) isotope data for mafic potassic lavas from the circum-Mediterranean to evaluate sediment redox impacts on the mantle. These lavas display elevated δ<sup>53</sup>Cr values relative to mid-ocean ridge basalts, indicating mantle metasomatism by melts derived from organic-rich, anoxic sediments. Western Mediterranean lavas show systematically higher δ<sup>53</sup>Cr values than their eastern counterparts. Crucially, at a given MgO content, western lavas also feature higher Cr concentrations. Because Cr (II) is more incompatible than Cr (III) during mantle melting, these elevated Cr abundances and higher δ<sup>53</sup>Cr directly demonstrate a more reduced mantle source in the west, driven by a greater mass fraction of subducted anoxic sediments. This mantle <span style=\"font-style: italic;\">f</span>O<sub>2</sub> contrast provides an insightful regional redox context for the sparse porphyry mineralization in the west. Chromium isotopes provide a new proxy for tracing sediment recycling and regional porphyry mineralization in convergent margins.</span>",
+    "source": "Geology Current Issue",
+    "date": "2026-09-21",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/92/785879/Titanium-rich-phase-stability-in-subducting",
+    "title": "Titanium-rich phase stability in subducting oceanic crust and implications for molybdenum and water cycles",
+    "link": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/92/785879/Titanium-rich-phase-stability-in-subducting",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>Titanium-rich phases in subducting oceanic crust are key hosts for high field strength elements (HFSEs) and molybdenum, and potential carriers of water to the deep mantle. We constrained their stability through high-pressure experiments (4–12 GPa, 1000–1200 °C) on anhydrous and hydrous basaltic compositions. Rutile transforms to an α-PbO<sub>2</sub>-type Fe–Ti oxyhydroxide (α-phase) above ~6 GPa, and Ti-bearing ε-FeOOH (ε-phase) appears at 12 GPa and 1000 °C in hydrous systems. At 1200 °C, the α-phase appears at 6 GPa in hydrous mid-ocean ridge basalt (MORB), but only at 8 GPa in anhydrous MORB. Mo compatibility decreases in the sequence rutile &gt; α-phase &gt; ε-phase (D<sub>Mo</sub><sup>α/rutile</sup> = 0.2–1, D<sub>Mo</sub><sup>ε/α</sup> = 0.2; D<sub>Mo</sub>—Mo partition coefficient), consistent with mineral–melt partitioning (D<sub>Mo</sub><sup>rutile/melt</sup> = 1.3–27, D<sub>Mo</sub><sup>α/melt</sup> = 0.8–3.5), indicating progressive Mo release during subduction. Both α- and ε-phases incorporate significant H<sub>2</sub>O, enabling deep water transport beyond lawsonite stability. These phase relations and partitioning data provide essential constraints for modeling coupled HFSEs, Mo, and H<sub>2</sub>O cycling through subduction zones.</span>",
+    "source": "Geology Current Issue",
+    "date": "2026-09-17",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/87/785878/Carbon-isotopic-evidence-for-ecological",
+    "title": "Carbon isotopic evidence for ecological restructuring of carbonate platforms across the Great Oxidation Event",
+    "link": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/87/785878/Carbon-isotopic-evidence-for-ecological",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>The Lomagundi-Jatuli Event (LJE; ca. 2.2–2.0 Ga) is the largest-magnitude and longest-duration positive carbonate carbon isotope excursion recorded in the sedimentary record. Of the globally deposited locations that express the LJE, exceptionally high δ<sup>13</sup>C<sub>carb</sub> values (up to +28‰) in the Nash Fork Formation in Wyoming (United States) have been interpreted as evidence for extreme organic carbon burial and possible atmospheric O<sub>2</sub> overshoot during the Great Oxidation Event (GOE; ca. 2.4 Ga). We present new high-resolution, phase-specific isotope data from shallow-water dolostones of the Nash Fork Formation. In the basal 22 m, δ<sup>13</sup>C<sub>carb</sub> values vary from 21.9‰ to 30.5‰ with no systematic stratigraphic trends, and exhibit texturally controlled heterogeneity of up to 5‰ at sub-decimeter scale. Up section, both the magnitude and spatial variability of δ<sup>13</sup>C<sub>carb</sub> values decrease, despite consistent shallow-water peritidal carbonate facies. These patterns are inconsistent with a well-mixed global carbon reservoir and instead indicate strong local controls on dissolved inorganic carbon composition. We interpret these extreme and heterogeneous δ<sup>13</sup>C<sub>carb</sub> values to reflect microbial carbon cycling dominated by methanogenesis during the LJE, rather than exceptionally high rates of global organic carbon burial. Subsequent dampening of both δ<sup>13</sup>C<sub>carb</sub> values and variability within similar facies may reflect a secular increase in the contribution of oxic respiration across the GOE.</span>",
+    "source": "Geology Current Issue",
+    "date": "2026-09-17",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/97/785877/The-iron-III-imprint-on-the-Ediacaran-Shuram",
+    "title": "The iron (III) imprint on the Ediacaran Shuram carbon isotope excursion",
+    "link": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/97/785877/The-iron-III-imprint-on-the-Ediacaran-Shuram",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>The Ediacaran Shuram Excursion marks the largest negative carbonate carbon isotope (δ<sup>13</sup>C<sub>carb</sub>) anomaly in Earth’s history and has been attributed to sulfate-driven oxidation of a large marine organic carbon reservoir. However, growing evidence suggests that multiple electron acceptors—beyond O<sub>2</sub> and SO42−—were likely operative in the sulfate-limited Precambrian oceans. Here, we combined carbonate-associated Fe(II) and Mn(II) contents with Mo isotopes from a stratigraphically representative section of the Ediacaran Doushantuo Formation in South China. Geochemical and mineralogical evidence indicates a shift from manganous to ferruginous conditions, with sulfate reduction confined to pore waters. Redox reconstructions further suggest that the δ<sup>13</sup>C<sub>carb</sub> anomaly was partly overprinted by syndepositional diagenetic processes involving Fe(III) reduction. These findings highlight the role of authigenic carbonate formation in shaping ancient δ<sup>13</sup>C<sub>carb</sub> records without requiring the extensive global oxidation proposed by previous models. Hence, we hypothesize that enhanced Fe(III) oxide input might have buffered CH<sub>4</sub> and H<sub>2</sub>S toxicity in benthic environments, favoring Ediacaran biological innovations.</span>",
+    "source": "Geology Current Issue",
+    "date": "2026-09-17",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/107/785876/Taiwan-uplift-drove-the-organic-carbon-sink-in-the",
+    "title": "Taiwan uplift drove the organic carbon sink in the northern South China Sea since the late Pliocene",
+    "link": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/107/785876/Taiwan-uplift-drove-the-organic-carbon-sink-in-the",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>Petrogenic organic carbon (OC<sub>petro</sub>), a critical geological reservoir, plays a vital role in long-term carbon cycling and global climate dynamics. Active orogenic regions serve as hotspots of OC<sub>petro</sub> oxidation because of high bedrock denudation rates and substantial OC<sub>petro</sub> reserves within the crust. However, limited data and proxies have hindered a comprehensive understanding of the temporal evolution of OC<sub>petro</sub> oxidation during orogeny. We semi-quantified the OC<sub>petro</sub> oxidation intensity and flux in Taiwan, an active orogen in East Asia, since the late Miocene. Raman spectroscopy and organic carbon-nitrogen (including δ<sup>13</sup>C and ratio of C/N) were employed to analyze OC<sub>petro</sub> in abyssal sediment deposited in the northern South China Sea. The OC<sub>petro</sub> oxidation intensity was higher than 50% before 3 Ma, while it sharply declined from ~50% to ~20% over the past 3 m.y. Conversely, the OC<sub>petro</sub> oxidation flux rose from 0.12 ± 0.03–0.19 ± 0.04 Mt/yr before 3 Ma to 0.23 ± 0.04–0.35 ± 0.07 Mt/yr after 3 Ma. The accelerated uplift of the Taiwan orogen increased erosion rates, which shortened the residence time of OC<sub>petro</sub> in the weathering zone and increased the supply of OC<sub>petro</sub> for oxidation. As a result, the OC<sub>petro</sub> oxidation pattern in Taiwan transitioned from “less supply with high oxidation intensity” to “more supply with low oxidation intensity.” Combined with the flux of the biosphere-immobilized OC, Taiwan transformed from an OC source to a sink during the orogeny. Our study highlights the significant influence of orogenic activity on the preservation and oxidation of OC.</span>",
+    "source": "Geology Current Issue",
+    "date": "2026-09-17",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/81/767627/Coseismic-dilatancy-controlling-thermal",
+    "title": "Coseismic dilatancy controlling thermal pressurization efficiency and fluid redistribution in clay-rich fault gouge",
+    "link": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/81/767627/Coseismic-dilatancy-controlling-thermal",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>Thermal pressurization driven by frictional heating is a potentially important dynamic weakening mechanism in low-permeability clay-rich fault gouge, producing reduced frictional resistance with limited temperature rise. However, geological evidence of high-temperature coseismic processes recorded in such fault rocks suggests that mechanisms capable of reducing the effectiveness of thermal pressurization have also operated. Here, we report coseismic dilatancy in foliated gouge from the Yangsan fault, a large strike-slip fault in southeastern Korea, and discuss its implications for thermal pressurization efficiency and fluid redistribution. Our observations include gouge injection structures (IV type) penetrating into the surrounding rock, foliation opening structures (F type) within the gouge, and calcite aggregates precipitated within these structures. The IV type is interpreted to record coseismic extension fracturing of the surrounding rock under fault-parallel dynamic tension, whereas the F type is inferred to reflect the opening of foliation driven by thermal pressurization. The formation of these structures may have caused a rapid drop in fluid pressure, potentially diminishing the effectiveness of thermal pressurization and promoting fluid redistribution. Our findings suggest that gouge foliation, while acting as a fluid flow barrier that promotes thermal pressurization, may simultaneously serve as a mechanically weak plane that, once opened during seismic slip, reduces its efficiency by providing a pathway for fluid flow. Notably, the postseismically precipitated calcite aggregates within these coseismic opening structures may represent promising targets for directly constraining the timing of past seismic slip using U-Pb or U-series dating.</span>",
+    "source": "Geology Current Issue",
+    "date": "2026-09-04",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/75/767594/Tectonic-escape-from-the-Pangean-megamonsoon-via",
+    "title": "Tectonic escape from the Pangean megamonsoon via oceanic isolation modulated low-latitude hydroclimate",
+    "link": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/75/767594/Tectonic-escape-from-the-Pangean-megamonsoon-via",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>The assembly of the Pangea supercontinent during the late Paleozoic ice age drove Earth’s most intense megamonsoon. Although climate models predict a humid low-latitude eastern Pangean margin, widespread red-bed records indicate extreme seasonal oxidation, creating a conspicuous “model-sediment” paradox. Located directly on this margin, the Xilinhot-Songliao block captures a “red-gray-red” sedimentary cycle that physically toggled between these conflicting arid and humid states. Here, we report ca. 315 Ma high-quality paleomagnetic data from the block to reconstruct its full drift trajectory (315–265 Ma). Integrated with geological proxies, the block is inferred to have maintained a close tectonic affinity with the Pangean margin initially (ca. 315 Ma), hosting megamonsoon-dominated red beds. Following the expansion of the Hegenshan Ocean to a N-S width of ~2300 km by ca. 300 Ma, the block underwent “tectonic decoupling,” transitioning into a stable zonal climate depositing pure carbonates. Subsequent reattachment to the supercontinent (280–265 Ma) triggered a rapid reversion to arid megamonsoonal conditions. Occurring under a constant global icehouse, this “red-gray-red” oscillation demonstrates that tectonic distance to the supercontinent acted as the primary switch modulating land-sea thermal feedback. Our findings challenge paradigms relying solely on global climate cycles, highlighting how ocean basin evolution independently reshapes regional climatic landscapes.</span>",
+    "source": "Geology Current Issue",
+    "date": "2026-09-03",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/69/767593/A-segmented-high-Gangdese-arc-before-the-India",
+    "title": "A segmented high Gangdese arc before the India–Eurasia collision from triple oxygen isotope paleoaltimetry",
+    "link": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/69/767593/A-segmented-high-Gangdese-arc-before-the-India",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>Quantifying the paleoelevation of the Tibetan Plateau is critical for understanding its tectonic evolution, yet direct quantitative constraints on the past elevations of high mountain ranges remain sparse. We applied triple oxygen isotope (Δ′<sup>17</sup>O) paleoaltimetry to hydrothermal quartz from the Gangdese arc in southern Tibet to reconstruct Late Cretaceous–Paleogene meteoric water composition. Our results indicate that elevations of ~3.2–4.7 km were already established along the Gangdese arc between ca. 77 Ma and 59 Ma, prior to the India–Eurasia collision. Integrated with previous isotope-based paleoelevation records, our data reveal that the pre-collisional Gangdese evolved as a segmented mountain belt, with elevated and comparatively lower sectors coexisting along strike rather than forming either a laterally uniform arc or a simple east-west topographic gradient. By providing direct constraints on surface elevation, our study offers a revised framework for reconstructing pre-collisional Gangdese topography and demonstrates the value of Δ′<sup>17</sup>O paleoaltimetry for resolving spatial variations in ancient mountain belts.</span>",
+    "source": "Geology Current Issue",
+    "date": "2026-09-03",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/63/765277/Transition-to-hot-wet-crust-and-the-flattening-of",
+    "title": "Transition to hot, wet crust and the flattening of the Tibetan Plateau",
+    "link": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/63/765277/Transition-to-hot-wet-crust-and-the-flattening-of",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>In the late Oligocene–Miocene, Tibet underwent a topographic transformation from high-relief mountains to its high but flat plateau of today. However, the associated deep crust–mantle evolution remains unknown. Here, we used a combination of geochemistry and thermodynamic and geodynamic modeling to address this issue. Our geochemical data reveal both high-temperature dehydration melting and low-temperature water-fluxed melting occurring within the Lhasa middle to lower crust at 30–15 Ma. This crustal state reflects a marked change from the prior magmatic gap associated with India’s flat-slab subduction and Lhasa’s cold-and-dry crust during the preceding interval from 45 to 30 Ma. Notably, this transition to hot-and-wet crust was synchronous with Tibet’s topographic transformation. Our modeling further validates crustal flow—due to the hot, wet, and weak crust—as the primary mechanism for the flattening of the Tibetan Plateau, as well as demonstrating that ongoing subduction of India has been able to maintain the elevation of the high, flat plateau since then.</span>",
+    "source": "Geology Current Issue",
+    "date": "2026-09-01",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/57/765276/Incipient-capture-of-an-endoreic-system",
+    "title": "Incipient capture of an endoreic system: Geomorphology and numerical simulation of the Okavango mega-fan, Botswana",
+    "link": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/57/765276/Incipient-capture-of-an-endoreic-system",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>Subtropical endoreic wetlands are major water and biodiversity resources. Their existence relies on a subtle balance between internal and external factors. Understanding the effects of each of these factors is key to forecasting the evolution of endoreic basins worldwide. The Okavango Delta (Botswana) is emblematic of such systems. Situated in the Kalahari desert, its dynamics rely on an annual flood sourced from Angola. We show from geomorphological observation of the drainage system that capture of the Okavango River network through late Holocene regressive erosion from the Cuando river is incipient, likely initiating the loss of endoreism. Numerical simulations of such capture provide insights on the potentially upcoming reorganization of the river network that will modify the distribution of water resources and ecosystems.</span>",
+    "source": "Geology Current Issue",
+    "date": "2026-09-01",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/46/755984/Coseismic-dislocation-creep-and-recrystallization",
+    "title": "Coseismic dislocation creep and recrystallization in a shallow carbonate-hosted active fault",
+    "link": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/46/755984/Coseismic-dislocation-creep-and-recrystallization",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>Identifying coseismic deformation along shallow faults is crucial for assessing seismic hazards associated with surface rupture and ground shaking, yet unequivocal evidence of seismic slip in carbonate-hosted faults remains uncertain. Active normal faults on Miyako Island in the southern Ryukyu arc (Japan) are hosted in Middle to Late Pleistocene carbonate rocks derived from uplifted coral reefs and are considered capable of generating magnitude-7-class earthquakes. Field observations of one of these faults show that the ~50-m-thick fault zone contains multiple ~2-mm-thick narrow slip zones characterized by mirror-like, striated slip surfaces and limestone fragments embedded in an ultrafine-grained calcite matrix. Microstructural analyses indicate that calcite grains within these zones experienced localized dislocation creep and recrystallization at temperatures &gt;400 °C, substantially higher than the ambient temperature of ~25 °C. These microstructural features provide compelling evidence of coseismic frictional heating at shallow crustal levels, providing key constraints on paleoseismicity and the seismic hazards of carbonate-hosted faults.</span>",
+    "source": "Geology Current Issue",
+    "date": "2026-08-28",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/35/753327/Formation-of-gaseous-molecular-water-in-coesite",
+    "title": "Formation of gaseous molecular water in coesite: From OH –  to H 2 O cluster",
+    "link": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/35/753327/Formation-of-gaseous-molecular-water-in-coesite",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>Water, either as hydroxyl (OH<sup>–</sup>) or molecular water (H<sub>2</sub>O), plays a key role in numerous geological processes. The mechanism for water to enter or leave the silicate structures was uncertain. Here, we show how OH<sup>–</sup> water leaves coesite (Coe) by conducting a systematic in situ high-temperature infrared (IR) spectroscopic study supplemented with transmission electron microscopy (TEM) analysis. The used Coe contained ~96(32) wt ppm water and showed IR peaks for OH<sup>–</sup> only. Heating up to ~1473 K at 1 atm, a new IR band developed at ~3659 cm<sup>−1</sup>, and was likely caused by gaseous H<sub>2</sub>O water nanoclusters. This attribution has been supported by our TEM observation, which exhibited numerous nanobeads of H<sub>2</sub>O water ubiquitously and evenly distributing in the sample. It is thus clear that OH<sup>–</sup> exceeding the Coe water solubility transformed into gaseous H<sub>2</sub>O water and left the Coe structure. This implies that nanoclusters of H<sub>2</sub>O water and even larger water-rich fluid inclusions in natural Coe and other silicates with unusual H and O isotopes can be intrinsic in origin and not necessarily a result of micro-fractural infiltration of external fluids.</span>",
+    "source": "Geology Current Issue",
+    "date": "2026-08-26",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/40/753326/The-N-kob-Biota-Middle-Ordovician-Morocco-An",
+    "title": "The N’kob Biota (Middle Ordovician, Morocco): An exceptional window into high-latitude marine ecosystems",
+    "link": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/40/753326/The-N-kob-Biota-Middle-Ordovician-Morocco-An",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>The Great Ordovician Biodiversification Event represents one of the most important diversifications of marine life. Konservat-Lagerstätten (localities that yield exceptionally preserved fossils of lightly and non-biomineralized organisms) present a unique opportunity to understand the full scope of such an event, yet they are somewhat limited in the Ordovician compared to the Cambrian. We report the N’kob Biota, a new Middle Ordovician Konservat-Lagerstätte from Morocco. The assemblage contains articulated echinoderms, trilobites, brachiopods, hyoliths, mollusks, cnidarians, graptolites, and lightly biomineralized organisms, including paleoscolecids, marrellomorphs, and other weakly sclerotised arthropods. This site fills a critical temporal gap in exceptionally preserved biotas between the Early Ordovician Fezouata Biota and the Late Ordovician Tafilalt Biota. The N’kob Biota retains few Cambrian-type holdovers while showcasing the rapid diversification of typical Ordovician suspension feeders. This suggests that the replacement of the Cambrian-type fauna by the Paleozoic-type fauna was more gradual in high-latitude Gondwana than previously thought.</span>",
+    "source": "Geology Current Issue",
+    "date": "2026-08-26",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/18/749339/Ultra-fast-slab-break-off-at-the-Ionian-oceanic",
+    "title": "Ultra-fast slab break-off at the Ionian oceanic-continental margin",
+    "link": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/18/749339/Ultra-fast-slab-break-off-at-the-Ionian-oceanic",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>By severing the negative buoyancy of the sinking lithosphere from the surface plate and triggering regional orogenic uplift and upwelling of buoyant asthenosphere, slab detachment becomes a key driver of geodynamic processes. Here, we present a new model for the Ionian subduction that reveals a diachronous transition in slab morphology, with a coherent, steeply dipping high-velocity body in the southern sector that becomes increasingly fragmented toward the north. In the south, the slab maintains vertical continuity to depths of ~500 km, supported by a well-defined Wadati-Benioff zone. Conversely, northern profiles exhibit a clear seismicity gap and significant reduction in high-velocity anomalies at intermediate depths, indicative of progressive slab detachment or lithospheric tearing. These observations suggest that the gravitational pull of the sinking slab has exceeded its mechanical strength during the past 1 m.y., initiating a lateral ultra-fast break-off process that zips along the subduction system north to south for a total length of at least 150 km.</span>",
+    "source": "Geology Current Issue",
+    "date": "2026-08-25",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/23/739048/Zircon-petrochronology-fingerprints-mantle-sources",
+    "title": "Zircon petrochronology fingerprints mantle sources of magmatic rare earth element deposits",
+    "link": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/23/739048/Zircon-petrochronology-fingerprints-mantle-sources",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>The mantle sources of carbonatite and alkaline magmatic systems that host rare earth element (REE) deposits are difficult to constrain because whole-rock compositions are commonly altered. Alteration-resistant zircon trace-element compositions are used to fingerprint mantle sources at Mountain Pass, California, the largest REE deposit in the United States, and extend this approach to a global carbonatite–alkaline rock dataset. Autocrystic zircon samples from the Mountain Pass intrusive suite record subduction-like U-Sc-Nb-Yb compositions, oxidized <span style=\"font-style: italic;\">f</span>O<sub>2</sub> (0.8–2.4 relative to fayalite-magnetite-quartz buffer [ΔFMQ]), and Ti-in-zircon temperatures up to ~970 °C, indicating a lithospheric mantle source enriched and oxidized by Paleoproterozoic subduction and subsequently tapped during Mesoproterozoic postcollisional lithospheric thinning. This contrasts with the ocean island basalt–like enriched mantle recorded by Mesoproterozoic zircon from the Bayan Obo carbonatite complex, China, demonstrating that world-class REE deposits of comparable age can reflect fundamentally different mantle sources. New classifiers separate subduction-metasomatized from non-subduction-enriched mantle domains with ~90% accuracy, providing a zircon-based tool for fingerprinting the mantle source regions of magmatic REE deposits.</span>",
+    "source": "Geology Current Issue",
+    "date": "2026-08-19",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/13/734969/Exhumation-of-Grand-Canyon-s-basement-along-the",
+    "title": "Exhumation of Grand Canyon’s basement along the Great Escarpment of Laurentia",
+    "link": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/13/734969/Exhumation-of-Grand-Canyon-s-basement-along-the",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>The Grand Canyon encompasses two billion years of Earth history, but more than half this record is absent across a regionally extensive erosional surface known as the Great Unconformity. This enigmatic surface has been linked to multi-phase regional tectonics accompanying supercontinent assembly and breakup and to Cryogenian glacial erosion. Although rift-related uplift during the breakup of Rodinia has long been implicated in erosion associated with the Great Unconformity, we argue that exhumation in the Grand Canyon region was focused along a continent-scale rift-flank escarpment. This “Great Escarpment of Laurentia,” initiated ca. 800–750 Ma, occupied a position analogous to major escarpments generated during Mesozoic Gondwana breakup and experienced similar magnitudes of exhumation. Our landscape evolution models simulating rift-driven topography suggest that rocks within several hundred kilometers of this feature endured substantial erosion, reaching 8 km near the escarpment and decreasing to ≤2 km at lateral distances of ~200 km from its peak. Such differential erosion, evidenced in prior thermochronology models, necessitates exhumation of mid-crustal basement lithologies including along reactivated crustal fault blocks. This model helps explain the variable magnitude of erosion associated with the Great Unconformity in the southwestern United States.</span>",
+    "source": "Geology Current Issue",
+    "date": "2026-08-17",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/3/734594/Slower-erosion-in-carbonate-landscapes-due-to",
+    "title": "Slower erosion in carbonate landscapes due to partitioning of energy between surface and groundwater flow",
+    "link": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/3/734594/Slower-erosion-in-carbonate-landscapes-due-to",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>Most widely used fluvial landscape evolution models infer discharge from a power-law scaling with drainage area. In settings with high permeability, this assumption can break down. Karst systems can drain whole rivers through the subsurface, sometimes against local topographic gradients. It is unclear how such large-scale groundwater drainage affects landscape evolution. We introduce a framework for landscape evolution in response to base-level lowering that accounts for the dissipation of the potential energy of precipitation along surface and subsurface flow paths, responding to hydraulic head gradients. The framework explains how large carbonate plateaus like the Swabian Alb in southern Germany can persist and stall drainage capture despite a large river-profile asymmetry between the Rhine and Danube catchments. Finally, we suggest a simple approach for examining the combined controls of permeability and rock strength on landscape evolution.</span>",
+    "source": "Geology Current Issue",
+    "date": "2026-08-04",
+    "sent": true
+  },
+  {
+    "id": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/29/734592/Insight-into-building-a-classification-sequence",
+    "title": "Insight into building a classification sequence for defining monogenetic volcanic field allocations: The case of Negros de Aras and El Negrillar in northern Chile",
+    "link": "https://pubs.geoscienceworld.org/gsa/geology/article/55/1/29/734592/Insight-into-building-a-classification-sequence",
+    "authors": [],
+    "summary": "<span class=\"paragraphSection\"><div class=\"boxTitle\">Abstract</div>The distinction between nearby groups of volcanic monogenetic centers (MCs) is often unclear, yet it is crucial for understanding the formation and evolution of monogenetic volcanic fields (MVFs). This uncertainty is illustrated by the Negros de Aras and El Negrillar volcanic groups—located south of the Salar de Atacama (northern Chile)—that have been variously identified as a single MVF or two separate ones. This issue becomes especially significant when MC groups show contrasting features—such as distribution patterns, eruptive timelines, or morphological and geochemical traits—that make it difficult to define clear volcanic field allocations. We analyzed the spatial distribution patterns of 88 MCs over an area of 187 km<sup>2</sup>, along with morphometric parameters, structural controls, and whole-rock geochemistry (165 samples) associated with Negros de Aras and El Negrillar groups, to determine whether they form a single MVF or two different fields. Multiple factor analysis results reveal differences between the two groups. Based on these findings, we define two distinct MVFs: the Negros de Aras MVF and the El Negrillar MVF. Our results emphasize the importance of using a multi-parameter approach when mapping MVF allocations, especially in tectonically active regions. This case study and our integrated approach help advance efforts to better define MVF allocations at both local and regional levels, opening the challenge of the concept of monogenetic, or distributed, volcanic fields for future research.</span>",
+    "source": "Geology Current Issue",
+    "date": "2026-08-04",
+    "sent": true
+  },
+  {
     "id": "https://www.sciencedirect.com/science/article/pii/S0012821X26007326",
     "title": "Transient ultrahigh-temperature metamorphism in the early Precambrian revealed by garnet-zircon diffusion chronometry",
     "link": "https://www.sciencedirect.com/science/article/pii/S0012821X26007326?dgcid=rss_sd_all",
