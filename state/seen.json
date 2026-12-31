@@ -1,5 +1,63 @@
 [
   {
+    "id": "https://www.pnas.org/doi/abs/10.1073/pnas.2626042124?af=R",
+    "title": "Self-amplifying transport–structure feedback in evolving porous media",
+    "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2626042124?af=R",
+    "authors": [
+      "Mohammad NooraiepourMohammad MasoudiNima ShokriHelge Hellevangahttps://ror.org/01xtthb56Environmental Geosciences, Department of Geosciences, University of Oslo, Blindern, Oslo 0316, Norwaybhttps://ror.org/0422tvz87Applied Geoscience, SINTEF Industry, Trondheim 7465, Norwaychttps://ror.org/04bs1pb34Institute of Geo-Hydroinformatics, Hamburg University of Technology, 21073 Hamburg, GermanydUnited Nations University Hub on Engineering to Face Climate Change at the Hamburg University of Technology, United Nations University Institute for Water, Environment and Health, 21073 Hamburg, Germany"
+    ],
+    "summary": "Proceedings of the National Academy of Sciences, Volume 124, Issue 1, January 2027. <br />SignificanceNatural systems continuously build the structures that subsequently control their own evolution. This feedback is particularly important in porous materials, where growing solids reshape the pore networks through which mass is transported. ...",
+    "source": "Proceedings of the National Academy of Sciences: Earth, Atmospheric, and Planetary Sciences",
+    "date": "2026-12-29",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012821X26007387",
+    "title": "Oscillatory paleoredox conditions in early Paleozoic oceans",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012821X26007387?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: 1 March 2027<b>Source:</b> Earth and Planetary Science Letters, Volume 701Author(s): Y. Datu Adiatma, Anders Lindskog, Mackenzie S. Fravel, Josh T. Crissey, Merid Schwartz, Gary A. White, Per Ahlberg, Rachel E.B. Reid, Timothy W. Lyons, Nevin P. Kozik, Benjamin C. Gill, Jeremy D. Owens, Seth A. Young",
+    "source": "ScienceDirect Publication: Earth and Planetary Science Letters",
+    "date": "2026-12-31",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL125726",
+    "title": "Decoupling Driving Features and Air–Sea Interactions in Large AI‐Based Weather Models",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125726?af=R",
+    "authors": [
+      "Longhao Wang, \nYongqiang Zhang, \nXuanze Zhang, \nZixuan Tang, \nXian Wang"
+    ],
+    "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-29",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126912",
+    "title": "Changes in the Seasonal Migration of Atlantic Intertropical Convergence Zone Under Global Warming",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126912?af=R",
+    "authors": [
+      "Yunqi Huang, \nLu Dong, \nFengfei Song, \nShichu Liu"
+    ],
+    "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-29",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL122094",
+    "title": "Marine Cold Air Outbreaks Along the Gulf Stream and Kuroshio Current in a Warmer Climate",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL122094?af=R",
+    "authors": [
+      "Nina Fieldhouse, \nFranziska Schnyder, \nJacopo Riboldi"
+    ],
+    "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-29",
+    "sent": true
+  },
+  {
     "id": "https://www.nature.com/articles/s41467-026-80922-w",
     "title": "Prioritizing healthcare workers for Lassa fever vaccination in Nigeria",
     "link": "https://www.nature.com/articles/s41467-026-80922-w",
