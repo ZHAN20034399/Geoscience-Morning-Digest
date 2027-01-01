@@ -1,5 +1,161 @@
 [
   {
+    "id": "https://www.pnas.org/doi/abs/10.1093/pnasnexus/pgag427?af=R",
+    "title": "Hydrothermal iron and manganese drive metalliferous sediment distributions across the Pacific Basin",
+    "link": "https://www.pnas.org/doi/abs/10.1093/pnasnexus/pgag427?af=R",
+    "authors": [
+      "Katherine R SquiresAnn G DunleaTaylor R LeeMaureen A L WaltonKassandra M CostaChristopher R GermanAnne L LealSune G NielsenVictoria SilvermanLogan A TeglerXiyuan BaoBarbara Romanowicz"
+    ],
+    "summary": "PNAS Nexus, Volume 6, Issue 1, December 2026. <br />Through their roles in marine primary production and metal cycling, iron (Fe) and manganese (Mn) influence the carbon cycle and affect the chemical composition of seawater and underlying sediment. In ocean budgets, the ultimate sink of Fe and Mn is ...",
+    "source": "Proceedings of the National Academy of Sciences: Earth, Atmospheric, and Planetary Sciences",
+    "date": "2026-12-15",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S001282522600437X",
+    "title": "Organic geochemical responses of the Permian Tarim Large Igneous Province: A review of molecular impacts on Paleozoic petroleum systems",
+    "link": "https://www.sciencedirect.com/science/article/pii/S001282522600437X?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: Available online 30 December 2026<b>Source:</b> Earth-Science ReviewsAuthor(s): Rongzhen Qiao, Meijun Li, Donglin Zhang, Wang Zhang, Mu Liu, Huajian Wang, Wenyang Wang",
+    "source": "ScienceDirect Publication: Earth-Science Reviews",
+    "date": "2027-01-01",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012821X26007302",
+    "title": "Altered cosmic organics as Venus’ ultraviolet absorbers",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012821X26007302?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: 1 March 2027<b>Source:</b> Earth and Planetary Science Letters, Volume 701Author(s): Rakesh Mogul, Mikhail Yu. Zolotov, Michael J. Way, Sanjay S. Limaye",
+    "source": "ScienceDirect Publication: Earth and Planetary Science Letters",
+    "date": "2027-01-01",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012821X26007260",
+    "title": "Inferring palaeostress and apparent burial depth in columnar basalts from magnetic anisotropy",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012821X26007260?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: 1 March 2027<b>Source:</b> Earth and Planetary Science Letters, Volume 701Author(s): Banusha R. Kugabalan, Adrian R. Muxworthy, Thomas M. Mitchell, Luis Salinas-Farran, David P. Dobson, John Browning, Philip G. Meredith",
+    "source": "ScienceDirect Publication: Earth and Planetary Science Letters",
+    "date": "2027-01-01",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0012821X2600734X",
+    "title": "Slow slip modulation by atmospheric pressure loading",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0012821X2600734X?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: 1 March 2027<b>Source:</b> Earth and Planetary Science Letters, Volume 701Author(s): Anna E.R. Pearson, David A. Schmidt",
+    "source": "ScienceDirect Publication: Earth and Planetary Science Letters",
+    "date": "2027-01-01",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL126263",
+    "title": "Statistical Evidence on the Impact of Foreshock Effects on the Kelvin‐Helmholtz Waves at the Earth's Magnetopause",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126263?af=R",
+    "authors": [
+      "N. Grimmich, \nS. Kavosi, \nM. O. Archer, \nH. K. Nykyri, \nB. Grison, \nA. Pöppelwerth, \nA. Settino, \nO. Santolík, \nJ. Souček"
+    ],
+    "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-30",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026GL125130",
+    "title": "Uniting Physical Climate and Carbon Cycle Feedbacks as Earth System Resistance",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125130?af=R",
+    "authors": [
+      "Felix Jäger, \nAndrew H. MacDougall, \nGergana Gyuleva, \nDa Nian, \nChris Smith, \nJonathan F. Donges"
+    ],
+    "summary": "Geophysical Research Letters, Volume 54, Issue 1, 16 January 2027.",
+    "source": "Wiley: Geophysical Research Letters: Table of Contents",
+    "date": "2026-12-30",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026JB036063",
+    "title": "Influence of Grain Size Polydispersity on Seismic Spectra of Geophysical Granular Flows: Combined Experimental and Numerical Insights",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB036063?af=R",
+    "authors": [
+      "Yihan Wang, \nLinyong Cui, \nClarence Edward Choi"
+    ],
+    "summary": "Journal of Geophysical Research: Solid Earth, Volume 132, Issue 1, January 2027.",
+    "source": "Wiley: Journal of Geophysical Research: Solid Earth: Table of Contents",
+    "date": "2026-12-30",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026JB034486",
+    "title": "Decoding Seismic Damage Evolution Using Foundation Models",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB034486?af=R",
+    "authors": [
+      "Sadegh Karimpouli, \nPatricia Martínez‐Garzón, \nFrederik Tilmann, \nSebastián Núñez‐Jara, \nGeorg Dresen, \nMarco Bohnhoff"
+    ],
+    "summary": "Journal of Geophysical Research: Solid Earth, Volume 132, Issue 1, January 2027.",
+    "source": "Wiley: Journal of Geophysical Research: Solid Earth: Table of Contents",
+    "date": "2026-12-30",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2025JB033744",
+    "title": "Seismoelectric Coupling in Ice Sheets and Glaciers: Finite‐Element Modeling and Field Validation for Characterizing Subglacial Environments",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JB033744?af=R",
+    "authors": [
+      "J. Li, \nC. Yin, \nA. Revil, \nB. Kulessa"
+    ],
+    "summary": "Journal of Geophysical Research: Solid Earth, Volume 132, Issue 1, January 2027.",
+    "source": "Wiley: Journal of Geophysical Research: Solid Earth: Table of Contents",
+    "date": "2026-12-30",
+    "sent": true
+  },
+  {
+    "id": "10.1029/2026JB035272",
+    "title": "Experimental Deformation of Plagioclase–Clinopyroxene Aggregates",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB035272?af=R",
+    "authors": [
+      "M. Bystricky, \nS. Mackwell, \nF. Heidelbach"
+    ],
+    "summary": "Journal of Geophysical Research: Solid Earth, Volume 132, Issue 1, January 2027.",
+    "source": "Wiley: Journal of Geophysical Research: Solid Earth: Table of Contents",
+    "date": "2026-12-30",
+    "sent": true
+  },
+  {
+    "id": "10.1029/jgrb.70756",
+    "title": "Issue Information",
+    "link": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/jgrb.70756?af=R",
+    "authors": [
+      null
+    ],
+    "summary": "Journal of Geophysical Research: Solid Earth, Volume 132, Issue 1, January 2027.",
+    "source": "Wiley: Journal of Geophysical Research: Solid Earth: Table of Contents",
+    "date": "2026-12-30",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0016703726008409",
+    "title": "Isotopic leverage in the Critical zone: Mineral-controlled neodymium divergence during intense weathering",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0016703726008409?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: Available online 31 December 2026<b>Source:</b> Geochimica et Cosmochimica ActaAuthor(s): Long Han, Bin Lü, Zhaojie Yu, Xiuxiu Zhao, Xuechao Wu, Yafei Zou, Jianlei Gao, Zhilin He, Qingzhen Hao, Yan Zheng",
+    "source": "ScienceDirect Publication: Geochimica et Cosmochimica Acta",
+    "date": "2027-01-01",
+    "sent": true
+  },
+  {
+    "id": "https://www.sciencedirect.com/science/article/pii/S0016703726008392",
+    "title": "First large-<em>n</em> rutile U–Pb geochronology constraint on dust sources of the Chinese Loess Plateau and implications for sedimentary provenance research",
+    "link": "https://www.sciencedirect.com/science/article/pii/S0016703726008392?dgcid=rss_sd_all",
+    "authors": [],
+    "summary": "Publication date: Available online 30 December 2026<b>Source:</b> Geochimica et Cosmochimica ActaAuthor(s): Yantong Feng, Junsheng Nie, Maotong Li, Tao Luo, Zhaochu Hu, Hejiu Hui",
+    "source": "ScienceDirect Publication: Geochimica et Cosmochimica Acta",
+    "date": "2027-01-01",
+    "sent": true
+  },
+  {
     "id": "https://www.pnas.org/doi/abs/10.1073/pnas.2626042124?af=R",
     "title": "Self-amplifying transport–structure feedback in evolving porous media",
     "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2626042124?af=R",
